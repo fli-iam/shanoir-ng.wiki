@@ -1,9 +1,13 @@
 # Release planning
 (put latest release always on top of the page)
 
-## Release Notes v2.6.5?, 2025-05- (upcoming)
+## Release Notes v2.6.5?, 2025-06-03 (upcoming)
+- 
+
+## Release Notes v2.6.5?, 2025-05-20 (upcoming)
+- Security: Keycloak update from 25.0.4 to **26.2.1**
+- Pseudonymization: update to [new version of DICOM standard](https://dicom.nema.org/medical/dicom/current/output/chtml/part15/chapter_E.html)
 - Better logs serieID folder duplicate issue
-- Bring back mass quality cards
 
 # Release notes
 (put latest release always on top of the page)
