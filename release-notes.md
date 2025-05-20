@@ -4,13 +4,16 @@
 ## Release Notes v2.6.5?, 2025-06-03 (upcoming)
 - 
 
-## Release Notes v2.6.5?, 2025-05-20 (upcoming)
+# Release notes
+(put latest release always on top of the page)
+
+
+## Release Notes v2.6.5, 2025-05-20
 - Security: Keycloak update from 25.0.4 to **26.2.1**
 - Pseudonymization: update to [new version of DICOM standard](https://dicom.nema.org/medical/dicom/current/output/chtml/part15/chapter_E.html)
 - Better logs serieID folder duplicate issue
+More info: https://github.com/fli-iam/shanoir-ng/releases/tag/NG_v2.6.5
 
-# Release notes
-(put latest release always on top of the page)
 
 ## Release Notes v2.6.4, 2025-04-29
 - **Roadmap:** Configurable study cards, web import only (ShUp coming in the next weeks)
