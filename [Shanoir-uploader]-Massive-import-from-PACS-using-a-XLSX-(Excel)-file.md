@@ -9,6 +9,9 @@ Than you are able to choose the study you want to import to, and to click on the
 
 ![mass_import](https://github.com/user-attachments/assets/86692170-f63f-4453-9851-c5b8a15508c0)
 
+The uploads are automatically starting one after the other in the "Import" tab.
+Once the upload is FINISHED the DICOM files are deleted from the /workfolder to avoid using too much space.
+
 The Excel file must respect the Shanoir format detailed below.
 You can [download the .xlsx template file](mass_import_template.xlsx) to have a template to fill.
 
