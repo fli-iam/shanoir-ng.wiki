@@ -1,11 +1,11 @@
-# Mass import from a PACS using a CSV file
+# Mass import from a PACS using a XLSX (Excel) file
 
-It is now possible to import multiple datasets at once from a PACS using a configured CSV file.
-In order to do this, got to import -> from a CSV File
+It is now possible to import multiple datasets at once from a PACS using a configured Excel file.
+In order to do this, got to Mass Import -> From PACS with Excel
 
-![image](https://user-images.githubusercontent.com/7604176/224770666-fd54f55d-49cb-44b9-874c-1419353c36cd.png)
+<img width="339" alt="Capture d’écran 2025-05-20 à 09 34 48" src="https://github.com/user-attachments/assets/3f2ed50d-b8ab-415f-a533-1f31c395eda8" />
 
-Then select a CSV file, respecting this format:
+Then select a XLSX file, respecting this format:
 - IPP : The unique identifier of the patient we want to load data. If the IPP is set, NAME and SURNAME aren't necessary
 - Patient name : Patient name as it appears in the pacs (can vary -> less reliable than IPP)
 - Patient surname : Patient surname as it appears in the pacs (can vary -> less reliable than IPP)
