@@ -1,5 +1,7 @@
 # Mass import from a PACS using a XLSX (Excel) file
 
+A French version of this page is available [here](https://github.com/fli-iam/shanoir-ng/wiki/%5BShanoir-uploader%5D-Import-en-masse-d'examens-DICOM-depuis-un-PACS-à-partir-d'un-fichier-XLSX-(Excel)).
+
 It is now possible to import multiple datasets at once from a PACS using a configured Excel file.
 In order to do this, got to Mass Import -> From PACS with Excel
 
