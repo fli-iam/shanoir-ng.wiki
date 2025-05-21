@@ -1,6 +1,6 @@
 ShanoirUploader is a desktop client for the Shanoir server (see screenshot).
 
-<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShanoirUploader_Screenshot.png" width="640">
+<img width="1103" alt="Capture d’écran 2025-05-21 à 10 40 01" src="https://github.com/user-attachments/assets/197fa8d6-42b1-4a85-b8c2-4fe05e08014c" />
 
 It can query a PACS, download images from the PACS and pseudonymise the images before sending them to a Shanoir server.
 It can access images on the file system too, with or without DICOMDIR.
@@ -13,7 +13,6 @@ This page summarizes all documentation on ShanoirUploader.
 * [Release Notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes)
 * [Profiles](https://github.com/fli-iam/shanoir-ng/wiki/Profiles)
 * [Mass import from PACS via Excel](https://github.com/fli-iam/shanoir-ng/wiki/mass-import)
-* [Massive upload from CSV](https://github.com/fli-iam/shanoir-ng/wiki/%5BShanoir-uploader%5D-Massive-import-from-PACS-using-a-CSV)
 * [System Center Configuration Manager (SCCM) Packaging Guide](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-SCCM)
 * [Datasets Download (old: ShanoirToolKit/ShanoirTK)](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Download)
 * [Frequently Asked Questions](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
