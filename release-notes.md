@@ -10,6 +10,7 @@
 
 ## Release Notes v2.6.5, 2025-05-20
 - Security: Keycloak update from 25.0.4 to **26.2.1**
+- Angular update to 19.2.10
 - Pseudonymization: update to [new version of DICOM standard](https://dicom.nema.org/medical/dicom/current/output/chtml/part15/chapter_E.html)
 - Better logs serieID folder duplicate issue
 
