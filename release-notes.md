@@ -2,7 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.6.5?, 2025-06-03 (upcoming)
-- 
+- Fix for VIP execs tracking : cutting list of dataset names to 66 max length 
 
 # Release notes
 (put latest release always on top of the page)
