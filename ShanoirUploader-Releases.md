@@ -3,6 +3,7 @@ that is mandatory for OFSEP usage. Please contact OFSEP to receive their dedicat
 With the below version the profiles Neurinfo, Neurinfo-Qualif, OFSEP-VHD and dev are operational.
 
 # LAST RELEASE
+- [test](https://mybox.inria.fr/f/91dc82d9e8f94a5891bd/?dl=1)
 - [v9.0.0 - 04.03.2025](https://mybox.inria.fr/f/d52a985fabc440a887e5/?dl=1)
 
 # PREVIOUS RELEASES
