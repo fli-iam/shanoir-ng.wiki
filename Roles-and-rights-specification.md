@@ -76,11 +76,11 @@ We assume that an ADMIN has every right
 |                  | Delete            | ✗                                        | CAN_ADMINISTRATE                           |
 |                  |                   |                                          |                                            |
 |                  | View details      | ✔                                        | ✔                                          |
-|    CENTER        | Create            | ✗ (✔, if via ShUp, either Excel mass import or single-exam import into studies without a study card, requires CAN_IMPORT)| ✔                                          |
+|    CENTER        | Create            | ✗ (✔, if via ShUp InstitutionDicom, either Excel mass import or single-exam import into studies without a study card, requires CAN_IMPORT)| ✔                                          |
 |                  | Edit / Delete     | ✗                                        | ✔                                          |
 |                  |                   |                                          |                                            |
 |                  | View details      | ✔                                        | ✔                                          |
-|    EQUIPMENT     | Create            | ✗(✔, if via ShUp, either Excel mass import or single-exam import into studies without a study card, requires CAN_IMPORT)| ✔                                          |
+|    EQUIPMENT     | Create            | ✗(✔, if via ShUp EquipmentDicom, either Excel mass import or single-exam import into studies without a study card, requires CAN_IMPORT)| ✔                                          |
 |                  | Edit / Delete     | ✗                                        | ✔                                          |
 |                  |                   |                                          |                                            |
 |                  | View details      | ✔                                        | CAN_SEE_ALL                                |
