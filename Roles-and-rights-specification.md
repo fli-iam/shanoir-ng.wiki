@@ -1,7 +1,7 @@
 # Roles and rights in Shanoir
 
 There are two levels of rights in Shanoir : 
-* General roles : apply globally to a user 
+* General roles : apply globally to an user 
 * Study rights : apply to a user for a specific study
 
 ## General roles
