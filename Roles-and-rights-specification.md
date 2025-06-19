@@ -80,7 +80,7 @@ We assume that an ADMIN has every right
 |                  | Edit / Delete     | ✗                                        | ✔                                          |
 |                  |                   |                                          |                                            |
 |                  | View details      | ✔                                        | ✔                                          |
-|    EQUIPMENT     | Create            | ✗                                        | ✔                                          |
+|    EQUIPMENT     | Create            | ✗(✔, if via ShUp, either Excel mass import or single-exam import into studies without a study card, requires CAN_IMPORT)| ✔                                          |
 |                  | Edit / Delete     | ✗                                        | ✔                                          |
 |                  |                   |                                          |                                            |
 |                  | View details      | ✔                                        | CAN_SEE_ALL                                |
