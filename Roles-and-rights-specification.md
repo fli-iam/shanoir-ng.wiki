@@ -10,7 +10,7 @@ There are four categories of persons that uses Shanoir. Depending of their funct
 
 * **USER :** Depending on his rights on a study a user can be a researcher that want to use the collected data or an MRI operator / doctor that collects and organize the data in Shanoir. The main reason for this role is that despite his rights on any study, he is prevented from doing some operations in Shanoir that could alter the data quality (he cannot create studies or edit datasets, centers, coils, manufacturers, equipment, etc).
 * **EXPERT :** The expert works with operators and doctors and administrate his studies. He is a trusted user that can create new studies, configure them and can edit the imported data more precisely. He can also create new entities like centers, coils, etc.
-* **ADMIN :** This role is reserved to the technical support members and give the possibility to do almost everything in Shanoir.
+* **ADMIN :** The system (server instance) administrator: this role is reserved to the technical support members and give the possibility to do almost everything in Shanoir.
 
 ## Study rights
 
