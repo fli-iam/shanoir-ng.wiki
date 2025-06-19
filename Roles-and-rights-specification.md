@@ -76,6 +76,10 @@ We assume that an ADMIN has every right
 |                  | Delete            | ✗                                        | CAN_ADMINISTRATE                           |
 |                  |                   |                                          |                                            |
 |                  | View details      | ✔                                        | ✔                                          |
+|    CENTER        | Create            | ✗ (✔, if via ShUp mass imports and no SCs)| ✔                                          |
+|                  | Edit / Delete     | ✗                                        | ✔                                          |
+|                  |                   |                                          |                                            |
+|                  | View details      | ✔                                        | ✔                                          |
 |    EQUIPMENT     | Create            | ✗                                        | ✔                                          |
 |                  | Edit / Delete     | ✗                                        | ✔                                          |
 |                  |                   |                                          |                                            |
