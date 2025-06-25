@@ -7,6 +7,9 @@
 # Release notes
 (put latest release always on top of the page)
 
+## Release Notes v2.6.5, 2025-06-25 (Hotfix)
+- fix import form https://github.com/fli-iam/shanoir-ng/pull/2895
+
 
 ## Release Notes v2.6.5, 2025-05-20
 - Security: Keycloak update from 25.0.4 to **26.2.1**
