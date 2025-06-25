@@ -15,8 +15,8 @@ it runs on Windows, MacOS and Linux.
 * ShanoirUploader 7.0.1 requires Java 8 or 11 (depending on date).
 * ShanoirUploader 6.0.0 requires Java 8.
 * Until today the choice of the Java Runtime
-Environment (JRE) of one specific vendor did not make a difference. See here an example how to
-install: [Oracle Installation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html).
+Environment (JRE) from OpenJDK is recommended as it supports our SSL certificates provider. See here an example how to
+install: [OpenJDK Installation](https://openjdk.org/install/).
 * **ATTENTION**: for the **[OFSEP project](https://ofsep.org)**, using version **"shanoir-uploader-v7.0.1_2021_04_13"** of ShanoirUploader PLEASE INSTALL **Java 8**!!!
 Java 21 is required for the latest version on GitHub. The OFSEP version will not work with Java 11; and require extra
 configuration with Java 9 or Java 10 ("--add-modules java.xml.bind"). This is related to the evolution of Java:
@@ -107,8 +107,8 @@ il fonctionne sur Windows, MacOS et Linux.
 * ShanoirUploader 8.0.0 nécessite **Java 17**.
 * ShanoirUploader 7.0.1 nécessite Java 8 ou 11 (en fonction de date).
 * ShanoirUploader 6.0.0 nécessite Java 8.
-* Jusqu'à aujourd'hui le choix du Java Runtime Environement (JRE) d'un fournisseur spécifique n'a pas fait de différence.
-Voir ici un exemple comment installer: [Oracle Installation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html).
+* JIl est recommandé d'installer un Java Runtime Environement (JRE) [OpenJDK](https://jdk.java.net/archive/) car il supporte nativement notre fournisseur de certificats SSL.
+Voir ici un exemple comment installer: [OpenJdk Installation](https://openjdk.org/install/).
 * **ATTENTION** : pour le [projet OFSEP](https://ofsep.org), en utilisant la version **"shanoir-uploader-v7.0.1_2021_04_13"** de ShanoirUploader VEUILLEZ INSTALLER **Java 8** !!! Java 17 est requis pour la dernière version sur GitHub. La version OFSEP ne fonctionnera pas avec Java 11 ; et nécessitent une configuration supplémentaire avec Java 9 ou Java 10 ("--add-modules java.xml.bind"). Ceci est lié à l'évolution de Java : les bibliothèques JAXB, utilisées par ShUp, ont été désactivées par défaut dans Java 9 et Java 10 et entièrement supprimées dans Java 11+.
 * Veuillez définir votre **JAVA_HOME** (System Preferences - Env variables) vers le dossier d'installation de Java.
 * Veuillez vérifier, par ex. avec _**java -version**_, que vous utilisez la bonne version
