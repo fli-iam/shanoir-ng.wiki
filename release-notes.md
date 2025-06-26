@@ -1,15 +1,15 @@
-# Release planning
+# Release **planning (upcoming)**
 (put latest release always on top of the page)
 
-## Release Notes v2.6.5?, 2025-06-03 (upcoming)
+
+# Release notes (done, released)
+(put latest release always on top of the page)
+
+## Release Notes v2.6.7, 2025-06-25 (Hotfix)
+- Fix delete subject from edit study (sync issue) https://github.com/fli-iam/shanoir-ng/pull/2895
+
+## Release Notes v2.6.6, 2025-06-03
 - Fix for VIP execs tracking : cutting list of dataset names to 66 max length 
-
-# Release notes
-(put latest release always on top of the page)
-
-## Release Notes v2.6.5, 2025-06-25 (Hotfix)
-- fix import form https://github.com/fli-iam/shanoir-ng/pull/2895
-
 
 ## Release Notes v2.6.5, 2025-05-20
 - Security: Keycloak update from 25.0.4 to **26.2.1**
