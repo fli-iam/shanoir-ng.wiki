@@ -1,6 +1,8 @@
 # Release **planning (upcoming)**
 (put latest release always on top of the page)
 
+## Release Notes v2.6.8?, 2025-06-xx (Upcoming)
+- Performance optimizations on multiple levels
 
 # Release notes (done, released)
 (put latest release always on top of the page)
