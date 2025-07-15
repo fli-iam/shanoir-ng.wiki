@@ -1,8 +1,13 @@
 ## Release **planning (upcoming)**
 (what is in planning, but not yet released)
 
-### Release Notes v2.6.8?, 2025-06-xx (Upcoming)
+### Release Notes v2.6.8?, 2025-07-xx (Upcoming)
 - Performance optimizations on multiple levels
+- Import form fixes: create subject/equipment etc.
+- Import: multi-exam: adapt study card policy (mandatory or disabled)
+- VIP executions/processing: get output datasets for examId
+- ShanoirUploader: no study cards code
+- ShanoirUploader: order imports tab by columns
 
 # Release notes (done, released)
 (put latest release always on top of the page)
