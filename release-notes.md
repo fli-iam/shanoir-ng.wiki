@@ -6,6 +6,7 @@
 - Import form fixes: create subject/equipment etc.
 - Import: multi-exam: adapt study card policy (mandatory or disabled)
 - VIP executions/processing: get output datasets for examId
+- Fix for issue MrScanningSequence.DERIVED mapping
 - ShanoirUploader: no study cards code
 - ShanoirUploader: order imports tab by columns
 
