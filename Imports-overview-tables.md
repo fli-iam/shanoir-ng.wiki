@@ -115,3 +115,22 @@ Examinations and subject are automatically created, using data from the dicom in
 The fields to select are:
 - Study in which we import the data
 - Default study card that will be used during the import.
+
+# Import with study_card_policy
+Studies have a field called "study card policy" which can be either 'MANDATORY' or 'DISABLED'. The idea is to remove the needs for user to create a study card if it is not going to be used.
+
+The import form changes like this, when the study card is mandatory, the user selects a study card which is configured with a center and an equipment (left of the image). When the study card is disabled, the user doesn't have to select a study card but needs to select a center and an equipment (right of the image):
+
+<img width="1190" height="417" alt="430366584-85554ae6-f2b3-4df5-840f-3c0076833647" src="https://github.com/user-attachments/assets/983bf22f-2986-4028-9d43-bf3968fb59e2" />
+
+Here is a table to sum up:
+
+|    | **Policy**          | Mandatory          | Disabled     |
+|--- | --------------- | ------------------ | ---------------- |
+| **Modality** |       |                    |                  |
+| MR           |       |  select studycard  | select center/eq |
+| CT           |       |  select center/eq  | select center/eq |
+| PT           |       |  select center/eq  | select center/eq |
+| Bruker       |       |  select studycard  | select center/eq | 
+| EEG          |       |  select center/eq  | select center/eq |
+| XA           |       |  select center/eq  | select center/eq |
