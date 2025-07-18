@@ -97,7 +97,7 @@ We do NOT import the /sourcedata and not import the /derivates folder, but the r
 | 10. | Web GUI (Angular) | From EEG     |  VHDR   | Upload: ZIP with Brainvision format       | EEG as vhdr file|
 | 11. | Web GUI (Angular) | From BIDS   |  NIfTI  | Upload: ZIP with BIDS (one subject)       | Brain Imaging Data Structure|
 | 12. | Web GUI (Angular) | From Processed Dataset |  NIfTI   | Upload: NIfTI file            ||
-| 13. | ShanoirUploader   | From PACS    |  DICOM  | CSV file MASS IMPORT with DICOM Q/R to PACS: PACS<->ShUp<->ShServer | c-move activated|
+| 13. | ShanoirUploader   | From PACS    |  DICOM  | Excel file (.xlsx) MASS IMPORT with DICOM Q/R to PACS: PACS<->ShUp<->ShServer | c-move activated|
 
 
 PACS<->ShServer: a direct network connection needs to exist between the PACS and the Shanoir server.
