@@ -13,6 +13,9 @@
 # Release notes (done, released)
 (put latest release always on top of the page)
 
+## Release Notes v2.6.8, 2025-07-24 (Hotfix)
+- Some fixes for VIP : https://github.com/fli-iam/shanoir-ng/pull/2923 , https://github.com/fli-iam/shanoir-ng/pull/2891
+
 ## Release Notes v2.6.7, 2025-06-25 (Hotfix)
 - Fix delete subject from edit study (sync issue) https://github.com/fli-iam/shanoir-ng/pull/2895
 
