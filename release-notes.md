@@ -9,6 +9,7 @@
 - Fix for issue MrScanningSequence.DERIVED mapping
 - ShanoirUploader: no study cards code
 - ShanoirUploader: order imports tab by columns
+- Single-study subject, exist in parallel
 
 # Release notes (done, released)
 (put latest release always on top of the page)
