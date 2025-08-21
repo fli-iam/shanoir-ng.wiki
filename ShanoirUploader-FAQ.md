@@ -2,6 +2,16 @@ This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
 
 ***
+## java.io.IOException: Failed to rename C:
+Caused by: java.io.IOException: Failed to rename C:\Users\xxx\.su_v9.0.0\workFolder\tmp\1.2.55.555555.55.555.55555.2866186.5555.55555.555 to C:\Users\xxx\.su_v9.0.0\workFolder\1.2.5555.0.1.555.2.455.40.11.555.5555\1.2.840.555555.2.3588.5555.2866186.15686.555.555\1.2.55555.55555.2.388.155555.5555.55555.55555.751.dcm
+	at org.dcm4che3.tool.storescp.StoreSCP.renameTo(StoreSCP.java:195)
+	at org.dcm4che3.tool.storescp.StoreSCP$1.store(StoreSCP.java:127)
+	... 13 common frames omitted
+
+This exception can been seen sometimes under Windows usage.
+**Solution:** the exception is wrong and misleading, the DICOM files are copied and arrive. TO IGNORE!
+
+***
 ## PKIX path error
 
 The error is PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
