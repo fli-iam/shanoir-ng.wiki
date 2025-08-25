@@ -5,12 +5,12 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.7.0, 2025-08-26
+- ShanoirUploader: option "no study cards" implemented
 - Performance optimizations on multiple levels
 - Import form fixes: create subject/equipment etc.
 - Import: multi-exam: adapt study card policy (mandatory or disabled)
 - VIP executions/processing: get output datasets for examId
 - Fix for issue MrScanningSequence.DERIVED mapping
-- ShanoirUploader: no study cards code
 - ShanoirUploader: order imports tab by columns
 - Single-study subject, exist in parallel
 
