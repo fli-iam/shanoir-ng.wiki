@@ -5,14 +5,16 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.7.0, 2025-08-26
+- ShanoirUploader: all now released on Github (own workflow), packaging
+with Java included to run on all OS (no Java installation necessary anymore)
 - ShanoirUploader: option "no study cards" implemented
-- Performance optimizations on multiple levels
+- Single-study subject: first big step: backend switched to single-study
+- Performance optimizations on multiple levels (tree and security checks)
 - Import form fixes: create subject/equipment etc.
-- Import: multi-exam: adapt study card policy (mandatory or disabled)
 - VIP executions/processing: get output datasets for examId
-- Fix for issue MrScanningSequence.DERIVED mapping
 - ShanoirUploader: order imports tab by columns
-- Single-study subject, exist in parallel
+- Bug fix: OFSEP, more than 1.000 centers: subjectName auto-create fix 
+- Bug fix: for issue MrScanningSequence.DERIVED mapping
 
 ## Release Notes v2.6.9, 2025-07-29 (Hotfix)
 - Hot fix for VIP processing
