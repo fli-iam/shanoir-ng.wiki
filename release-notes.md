@@ -1,7 +1,10 @@
 ## Release **planning (upcoming)**
 (what is in planning, but not yet released)
 
-### Release Notes v2.6.8?, 2025-07-xx (Upcoming)
+# Release notes (done, released)
+(put latest release always on top of the page)
+
+## Release Notes v2.7.0, 2025-08-26
 - Performance optimizations on multiple levels
 - Import form fixes: create subject/equipment etc.
 - Import: multi-exam: adapt study card policy (mandatory or disabled)
@@ -11,8 +14,8 @@
 - ShanoirUploader: order imports tab by columns
 - Single-study subject, exist in parallel
 
-# Release notes (done, released)
-(put latest release always on top of the page)
+## Release Notes v2.6.9, 2025-07-29 (Hotfix)
+- Hot fix for VIP processing
 
 ## Release Notes v2.6.8, 2025-07-24 (Hotfix)
 - Some fixes for VIP : https://github.com/fli-iam/shanoir-ng/pull/2923 , https://github.com/fli-iam/shanoir-ng/pull/2891, https://github.com/fli-iam/shanoir-ng/pull/2937
