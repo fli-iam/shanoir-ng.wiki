@@ -1,13 +1,13 @@
 # Virtual Imaging Platform  (VIP)
 [VIP](https://vip.creatis.insa-lyon.fr/) is a web portal for medical imaging applications. It allows access to scientific applications as a service, as well as distributed computing resources available in the biomed virtual organization of the EGI e-infrastructure. VIP is developed and maintained by the [CREATIS](https://www.creatis.insa-lyon.fr/site7/fr) team of INSA Lyon.
 
-Shanoir allow an authenticated user to process datasets on VIP platform pipelines. The resulting data is reintegrated into Shanoir as _processed datasets_.
+Shanoir allows an authenticated user to process datasets on VIP platform pipelines. The resulting data is reintegrated into Shanoir as _processed datasets_.
 
 # How to deploy your pipeline on VIP
 
 Access VIP user documentation here : https://vip.creatis.insa-lyon.fr/documentation/
 
-## Containerizing you pipeline
+## Containerizing your pipeline
 
 Your pipeline (i.e. script, executable) needs to be packaged into a docker container.
 For that you need to :
@@ -18,7 +18,7 @@ For that you need to :
 
 You can follow this step-by-step official tutorial : https://docs.docker.com/guides/workshop/
 
-## Describing you pipeline
+## Describing your pipeline
 
 In order to be integrated into VIP, your pipeline needs to be described following the Boutiques specification : https://github.com/boutiques/boutiques/tree/master/boutiques/schema
 
