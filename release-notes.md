@@ -2,7 +2,7 @@
 (what is in planning, but not yet released)
 ## Release Notes v2.7.1?, 2025-08-xx
 - Bug fix for multi-exam import and no study card option
-- 
+- Single-study subject: MS Import migrated (cleaned from SubjectStudy)
 
 # Release notes (done, released)
 (put latest release always on top of the page)
