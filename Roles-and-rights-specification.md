@@ -66,8 +66,8 @@ We assume that an ADMIN has every right
 |                  | Delete            | ✗                                        | CAN_ADMINISTRATE                           |
 |                  |                   |                                          |                                            |
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL or only names                  |
-|                  | Create            | CAN_IMPORT                               | CAN_IMPORT                                 |
-|   EXAMINATION    | Edit              | CAN_IMPORT                               | CAN_IMPORT                                 |
+|   EXAMINATION    | Create            | CAN_IMPORT                               | CAN_IMPORT                                 |
+|                  | Edit              | CAN_IMPORT                               | CAN_IMPORT                                 |
 |                  | Delete            | ✗                                        | CAN_ADMINISTRATE                           |
 |                  |                   |                                          |                                            |
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL                                |
