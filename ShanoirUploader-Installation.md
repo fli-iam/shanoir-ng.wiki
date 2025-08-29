@@ -2,7 +2,7 @@
 
 # Installation Guide
 This page describes the installation of ShanoirUploader,
-starting from version **v6.0.3** (includes v6.0.4 + v7.0.0 + v7.0.1 + v8.0.0 and v9.0.0).
+starting from version **v6.0.3** (includes v6.0.4, v7.0.0, v7.0.1, v8.0.0, v9.0.0 and later versions 2.6+).
 
 ## Introduction
 ShanoirUploader is written in Java. Following the slogan of Java, write once run everywhere,
@@ -10,6 +10,9 @@ it runs on Windows, MacOS and Linux.
 
 ## Requirements
 * You may require Administrator rights on your machine to do the installation.
+* If you use executables files (.exe, .dmg, or .deb) you do not have to install Java as it is already contained by the executable package.
+
+**Otherwise**
 * ShanoirUploader 9.0.0 requires **Java 21** installed.
 * ShanoirUploader 8.0.0 requires **Java 17** installed.
 * ShanoirUploader 7.0.1 requires Java 8 or 11 (depending on date).
@@ -33,6 +36,15 @@ ShanoirUploader is shared in the file: **shanoir-uploader-x.x.x.zip**. The zip f
 
 ## Installation Procedure
 The installation procedure is very easy and does normally not require administration rights.
+
+### Using the executables files
+Download one of the ShanoirUploader-x.x.x file corresponding to your system (.exe for Windows, .deb for Linux/Debian and .dmg for Mac OS) from the [release page](https://github.com/fli-iam/shanoir-ng/releases).
+
+Run the executable file and follow the instructions.
+
+**ATTENTION**: The .exe and .dmg executables are not yet signed by INRIA, on Windows systems, if Microsoft Defender Smartscreen shows a warning pop-up you may need to click on "More info" and then "Run anyway".
+
+### Using the .zip archive
 Just copy the folder with the 3 files to any place on your machine, as examples:
 - Windows: _**C:∖Users∖your_user∖**_
 - MacOS: _**/Applications**_
@@ -95,7 +107,7 @@ otherwise.
 configuration. In that case please edit the file dicom_server.properties and test with querying the pacs directly.
 
 # Guide d'installation
-Cette page décrit l'installation de ShanoirUploader, à partir de la version **v6.0.3**  (v6.0.4 + v7.0.0 + v7.0.1 + v8.0.0 + v9.0.0 inclus).
+Cette page décrit l'installation de ShanoirUploader, à partir de la version **v6.0.3**  (v6.0.4, v7.0.0, v7.0.1, v8.0.0, v9.0.0 et les versions les plus récentes 2.6+ incluses).
 
 ## Introduction
 ShanoirUploader est écrit en Java. Suivant le slogan de Java, "write once run everywhere",
@@ -103,6 +115,9 @@ il fonctionne sur Windows, MacOS et Linux.
 
 ## Prérequis
 * Vous pouvez avoir besoin des droits d'administrateur sur votre machine pour effectuer l'installation
+* Si vous utilisez les fichiers exécutables (.exe, .dmg, or .deb) vous n'avez pas besoin d'installer Java car il est installé avec ShanoirUploader.
+
+**Sinon**
 * ShanoirUploader 9.0.0 nécessite maintenant **Java 21** installé.
 * ShanoirUploader 8.0.0 nécessite **Java 17**.
 * ShanoirUploader 7.0.1 nécessite Java 8 ou 11 (en fonction de date).
@@ -114,7 +129,7 @@ Voir ici un exemple comment installer: [OpenJdk Installation](https://openjdk.or
 * Veuillez vérifier, par ex. avec _**java -version**_, que vous utilisez la bonne version
 
 ## Package d'installation (x.x.x à remplacer avec la version)
-ShanoirUploader est envoyé dans le fichier: **shanoir-uploader-x.x.x.zip**. Le fichier zip contient 3 fichiers:
+ShanoirUploader est contenu dans le fichier: **shanoir-uploader-x.x.x.zip**. Le fichier zip contient 3 fichiers:
 * shanoir-uploader-x.x.x-jar-with-dependencies.jar
 * start-shup-**linux-mac**-java.sh
 * start-shup-**windows**-java.bat
@@ -122,6 +137,15 @@ ShanoirUploader est envoyé dans le fichier: **shanoir-uploader-x.x.x.zip**. Le 
 
 ## Procédure d'installation
 La procédure d'installation est très simple et ne nécessite normalement pas de droits d'administration.
+
+### Via les fichiers exécutables
+Téléchargez un des fichiers ShanoirUploader-x.x.x correspondant à votre système d'exploitation (.exe pour Windows, .deb pour Linux/Debian et .dmg pour Mac OS) depuis la [page des releases](https://github.com/fli-iam/shanoir-ng/releases).
+
+Lancez l'exécutable et suivez les instructions.
+
+**ATTENTION**: Les fichiers .exe and .dmg ne sont pas encore signés par l'INRIA, sur Windows, si Microsoft Defender Smartscreen vous met en garde lors de l'installation vous devez cliquer sur "Informations complémentaires" puis sur "Exécuter quand même".
+
+### Via l'archive .zip
 Copiez simplement le dossier contenant les 3 fichiers à n'importe quel endroit de votre machine, comme exemples:
 - Windows: _**C:∖Users∖nom_de_utilisateur∖**_
 - MacOS: _**/Applications**_
