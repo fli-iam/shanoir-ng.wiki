@@ -4,7 +4,8 @@
 - Bug fix for multi-exam import and no study card option
 - Single-study subject: MS Import migrated (cleaned from SubjectStudy)
 - Single-study subject: MS Datasets migrated (cleaned from SubjectStudy)
-- Front-end refactoring on lists (exam, study, dataset): faster as reuse studyIds 
+- Front-end refactoring on lists (exam, study, dataset): faster as reuse studyIds
+- ShanoirUploader: pseudonymus key now from server (not locally anymore)
 
 # Release notes (done, released)
 (put latest release always on top of the page)
