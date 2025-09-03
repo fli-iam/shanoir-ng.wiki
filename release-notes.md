@@ -6,6 +6,7 @@
 - Single-study subject: MS Datasets migrated (cleaned from SubjectStudy)
 - Front-end refactoring on lists (exam, study, dataset): faster as reuse studyIds
 - ShanoirUploader: pseudonymus key now from server (not locally anymore)
+- ShanoirUploader: DICOM tree view: disable multi-patient selections (PACS or ZIP)
 
 # Release notes (done, released)
 (put latest release always on top of the page)
