@@ -1,15 +1,19 @@
 ## Release **planning (upcoming)**
 (what is in planning, but not yet released)
-## Release Notes v2.7.1?, 2025-08-xx
+
+## Release Notes v2.7.?, 2025-09-xx
+
+
+# Release notes (done, released)
+(put latest release always on top of the page)
+
+## Release Notes v2.7.1, 2025-09-12
 - Bug fix for multi-exam import and no study card option
 - Single-study subject: MS Import migrated (cleaned from SubjectStudy)
 - Single-study subject: MS Datasets migrated (cleaned from SubjectStudy)
 - Front-end refactoring on lists (exam, study, dataset): faster as reuse studyIds
 - ShanoirUploader: pseudonymus key now from server (not locally anymore)
 - ShanoirUploader: DICOM tree view: disable multi-patient selections (PACS or ZIP)
-
-# Release notes (done, released)
-(put latest release always on top of the page)
 
 ## Release Notes v2.7.0, 2025-08-26
 - ShanoirUploader: all now released on Github (own workflow), packaging
