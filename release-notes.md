@@ -7,7 +7,7 @@
 # Release notes (done, released)
 (put latest release always on top of the page)
 
-## Release Notes v2.7.1, 2025-09-12
+## Release Notes v2.7.1, 2025-09-15
 - Bug fix for multi-exam import and no study card option
 - Single-study subject: MS Import migrated (cleaned from SubjectStudy)
 - Single-study subject: MS Datasets migrated (cleaned from SubjectStudy)
