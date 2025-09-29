@@ -13,7 +13,7 @@ it runs on Windows, MacOS and Linux.
 * If you use executables files (.exe, .dmg, or .deb) you do not have to install Java as it is already contained by the executable package.
 
 **Otherwise**
-* ShanoirUploader 9.0.0 requires **Java 21** installed.
+* ShanoirUploader 9.0.0 or later v2.6.+ requires **Java 21** installed.
 * ShanoirUploader 8.0.0 requires **Java 17** installed.
 * ShanoirUploader 7.0.1 requires Java 8 or 11 (depending on date).
 * ShanoirUploader 6.0.0 requires Java 8.
@@ -118,7 +118,7 @@ il fonctionne sur Windows, MacOS et Linux.
 * Si vous utilisez les fichiers exécutables (.exe, .dmg, or .deb) vous n'avez pas besoin d'installer Java car il est installé avec ShanoirUploader.
 
 **Sinon**
-* ShanoirUploader 9.0.0 nécessite maintenant **Java 21** installé.
+* ShanoirUploader 9.0.0 ou les versions plus récentes 2.6.+ nécessitent maintenant **Java 21** installé.
 * ShanoirUploader 8.0.0 nécessite **Java 17**.
 * ShanoirUploader 7.0.1 nécessite Java 8 ou 11 (en fonction de date).
 * ShanoirUploader 6.0.0 nécessite Java 8.
