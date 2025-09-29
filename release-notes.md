@@ -14,6 +14,7 @@
 - unused imports in shanoir-ng-back by @julien-louis in https://github.com/fli-iam/shanoir-ng/pull/3058
 - Laurent shup modify query tooltip by @LaurentPV in https://github.com/fli-iam/shanoir-ng/pull/3060
 - #2502 : mass nifti deletion update by @DuckflipXYZ in https://github.com/fli-iam/shanoir-ng/pull/2534
+- Allow users to type in the study's name at import by @pierrehenri-dauvergne in https://github.com/fli-iam/shanoir-ng/pull/3041
 
 ## Release Notes v2.7.1, 2025-09-15
 - Bug fix for multi-exam import and no study card option
