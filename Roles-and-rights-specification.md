@@ -56,7 +56,7 @@ We assume that an ADMIN has every right
 |                  |                   |                                          |                                            |
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL                                |
 |     DATASET      | Download          | CAN_DOWNLOAD                             | CAN_DOWNLOAD                               |
-|                  | Delete NIfTIs     | ✗                                        | ✗                                           |
+|                  | Delete all NIfTIs | ✗                                        | ✗                                           |
 |   DATASET ACQ    | Create (ds acq)   | CAN_IMPORT                               | CAN_IMPORT                                 |
 |                  | Execute a pipeline| ✗                                        | CAN_ADMINISTRATE                           | 
 |                  | Edit / Delete     | ✗                                        | CAN_ADMINISTRATE                           | 
