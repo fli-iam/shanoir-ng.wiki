@@ -11,6 +11,7 @@
 - Feature: DUA assistant
 - Feature: Allow users to type in the study's name at import
 - Fix: Mass nifti deletion per study is now available
+- Fix: Java heap space issue for big exams into backup PACS in Shanoir
 - Code cleanup
 
 ## Release Notes v2.7.1, 2025-09-15
