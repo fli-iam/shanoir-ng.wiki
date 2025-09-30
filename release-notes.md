@@ -7,14 +7,11 @@
 # Release notes (done, released)
 (put latest release always on top of the page)
 
-## Release Notes v2.7.2, 2025-09-29
-- Add linter to the front code by @julien-louis in https://github.com/fli-iam/shanoir-ng/pull/3028
-- Fix Github issue #3036 by @michaelkain in https://github.com/fli-iam/shanoir-ng/pull/3037
-- Fix for Github issue #3012: no study card: how equipments are matched by @michaelkain in https://github.com/fli-iam/shanoir-ng/pull/3056
-- unused imports in shanoir-ng-back by @julien-louis in https://github.com/fli-iam/shanoir-ng/pull/3058
-- Laurent shup modify query tooltip by @LaurentPV in https://github.com/fli-iam/shanoir-ng/pull/3060
-- #2502 : mass nifti deletion update by @DuckflipXYZ in https://github.com/fli-iam/shanoir-ng/pull/2534
-- Allow users to type in the study's name at import by @pierrehenri-dauvergne in https://github.com/fli-iam/shanoir-ng/pull/3041
+## Release Notes v2.7.2, 2025-09-30
+- Feature: DUA assistant
+- Feature: Allow users to type in the study's name at import
+- Fix: Mass nifti deletion per study is now available
+- Code cleanup
 
 ## Release Notes v2.7.1, 2025-09-15
 - Bug fix for multi-exam import and no study card option
