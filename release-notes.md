@@ -1,8 +1,8 @@
 ## Release **planning (upcoming)**
 (what is in planning, but not yet released)
 
-## Release Notes v2.7.?, 2025-09-xx
-
+## Release Notes v2.7.3, 2025-10-xx
+- OHIF viewer update to v3.11.0
 
 # Release notes (done, released)
 (put latest release always on top of the page)
