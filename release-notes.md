@@ -3,6 +3,7 @@
 
 ## Release Notes v2.7.3, 2025-10-xx
 - OHIF viewer update to v3.11.0
+- Fix for Edit study, search something, DUA opens
 
 # Release notes (done, released)
 (put latest release always on top of the page)
