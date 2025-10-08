@@ -4,6 +4,9 @@
 ## Release Notes v2.7.3, 2025-10-xx
 - OHIF viewer update to v3.11.0
 - Fix for Edit study, search something, DUA opens
+- Fix for OFSEP - Create exam issue on existing subject
+- Fix for eCAN - Attach processing outputs into tree
+- Checkstyle and linter changes (many)
 
 # Release notes (done, released)
 (put latest release always on top of the page)
@@ -14,6 +17,8 @@
 - Fix: Mass nifti deletion per study is now available
 - Fix: Java heap space issue for big exams into backup PACS in Shanoir
 - Code cleanup
+- **db-changes**:
+1. studies/ etc.
 
 ## Release Notes v2.7.1, 2025-09-15
 - Bug fix for multi-exam import and no study card option
@@ -22,6 +27,8 @@
 - Front-end refactoring on lists (exam, study, dataset): faster as reuse studyIds
 - ShanoirUploader: pseudonymus key now from server (not locally anymore)
 - ShanoirUploader: DICOM tree view: disable multi-patient selections (PACS or ZIP)
+- **db-changes**:
+1. studies/ etc.
 
 ## Release Notes v2.7.0, 2025-08-26
 - ShanoirUploader: all now released on Github (own workflow), packaging
@@ -34,6 +41,8 @@ with Java included to run on all OS (no Java installation necessary anymore)
 - ShanoirUploader: order imports tab by columns
 - Bug fix: OFSEP, more than 1.000 centers: subjectName auto-create fix 
 - Bug fix: for issue MrScanningSequence.DERIVED mapping
+- **db-changes**:
+1. studies/ etc.
 
 ## Release Notes v2.6.9, 2025-07-29 (Hotfix)
 - Hot fix for VIP processing
