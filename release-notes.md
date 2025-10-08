@@ -7,6 +7,8 @@
 - Fix for OFSEP - Create exam issue on existing subject
 - Fix for eCAN - Attach processing outputs into tree
 - Checkstyle and linter changes (many)
+- **db-changes**:
+1. /datasets/0059_single-study_subject_fix.sql
 
 # Release notes (done, released)
 (put latest release always on top of the page)
