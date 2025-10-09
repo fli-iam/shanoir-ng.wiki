@@ -7,8 +7,9 @@
 - Fix for OFSEP - Create exam issue on existing subject
 - Fix for eCAN - Attach processing outputs into tree
 - Checkstyle and linter changes (many)
-- **db-changes**:
-1. /datasets/0059_single-study_subject_fix.sql
+- **db-changes**: Single-Study Subject Fix
+    * A synchronization fix was applied to align subject information between the studies and datasets databases.
+    * Updated datasets.subject entries with the corresponding study_id, subject_type, and quality_tag values from studies.subject when missing or outdated.
 
 # Release notes (done, released)
 (put latest release always on top of the page)
@@ -29,8 +30,11 @@
 - Front-end refactoring on lists (exam, study, dataset): faster as reuse studyIds
 - ShanoirUploader: pseudonymus key now from server (not locally anymore)
 - ShanoirUploader: DICOM tree view: disable multi-patient selections (PACS or ZIP)
-- **db-changes**:
-1. studies/ etc.
+- **db-changes**: Refactoring of Subject–Study Relationship (Phase 2)
+    * Extended the subject table with study_id, subject_type, and quality_tag columns.
+    * Migrated data from subject_study and subject_study_tag into the updated schema.
+    * Cleaned up obsolete tables (subject_study and subject_study_tag).
+    * Test and import scripts were updated to the new fields.
 
 ## Release Notes v2.7.0, 2025-08-26
 - ShanoirUploader: all now released on Github (own workflow), packaging
@@ -43,8 +47,12 @@ with Java included to run on all OS (no Java installation necessary anymore)
 - ShanoirUploader: order imports tab by columns
 - Bug fix: OFSEP, more than 1.000 centers: subjectName auto-create fix 
 - Bug fix: for issue MrScanningSequence.DERIVED mapping
-- **db-changes**:
-1. studies/ etc.
+- **db-changes**: Refactoring of Subject–Study Relationship (Phase 1)
+    * Subjects are now directly linked to studies (new study_id column).
+    * Obsolete subject grouping tables were removed.
+    * A new subject_tag table was introduced to manage subject tags.
+    * Data from subject_study was merged into the subject table, ensuring consistency across studies and datasets.
+    * Test and import scripts were updated to the new fields.
 
 ## Release Notes v2.6.9, 2025-07-29 (Hotfix)
 - Hot fix for VIP processing
