@@ -37,6 +37,7 @@ Find general information and news on our website:
 
 ### Virtual Imaging Platform (VIP)
 * [VIP processing through Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/VIP-processing-through-Shanoir)
+* [VIP local setup](https://github.com/fli-iam/shanoir-ng/wiki/VIP-local-setup)
 
 ### Derived studies
 * [Copy of datasets](https://github.com/fli-iam/shanoir-ng/wiki/Copy-of-datasets)
