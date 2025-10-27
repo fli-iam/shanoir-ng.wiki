@@ -54,6 +54,7 @@ XXX is your VIP apikey, accessible in your VIP account settings :
  - In ExecutionServiceImpl file, in the init() method, if you don't see a " "local" " occurrence, change the SHANOIR_URI_SCHEME assignation to : 
 ```
 SHANOIR_URI_SCHEME = "local";
+```
 
 # VIP usage introduction
 
