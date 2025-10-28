@@ -6,11 +6,11 @@
 # Release notes (done, released)
 (put latest release always on top of the page)
 
-## Release Notes v2.7.5, 2025-10-21
+## Release Notes v2.7.5, 2025-10-21 (Hotfix)
 - [Hotfix] Fix download bug for some datasets
 - Change the "concact" mail address on the Shanoir public front page to : developers_shanoir@inria.fr
 
-## Release Notes v2.7.4, 2025-10-20
+## Release Notes v2.7.4, 2025-10-20 (Hotfix)
 - [Hotfix] Fix Shanoir Downloader bug with some Solr requests
 
 ## Release Notes v2.7.3, 2025-10-17
