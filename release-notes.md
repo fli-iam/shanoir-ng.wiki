@@ -1,6 +1,10 @@
 ## Release **planning (upcoming)**
 (what is in planning, but not yet released)
 
+- Coming soon
+
+# Release notes (done, released)
+(put latest release always on top of the page)
 
 ## Release Notes v2.7.5, 2025-10-21
 - [Hotfix] Fix download bug for some datasets
@@ -19,9 +23,6 @@
 - Fix unit test in Shanoir Uploader
 - Add mandatory syntax rules for the web app code (eslint) 
 - Web app code refactoring to meet the new standards of the framework (ngModel)
-
-# Release notes (done, released)
-(put latest release always on top of the page)
 
 ## Release Notes v2.7.2, 2025-09-30
 - Feature: DUA assistant
