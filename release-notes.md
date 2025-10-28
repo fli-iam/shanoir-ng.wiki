@@ -1,14 +1,24 @@
 ## Release **planning (upcoming)**
 (what is in planning, but not yet released)
 
-## Release Notes v2.7.3, 2025-10-xx
-- OHIF viewer update to v3.11.0
-- Fix for Edit study, search something, DUA opens
-- Fix for OFSEP - Create exam issue on existing subject
-- Fix for eCAN - Attach processing outputs into tree
-- Checkstyle and linter changes (many)
-- **db-changes**:
-  - docker-compose/database/db-changes/datasets/0059_single-study_subject_fix.sql
+
+## Release Notes v2.7.5, 2025-10-21
+- [Hotfix] Fix download bug for some datasets
+- Change the "concact" mail address on the Shanoir public front page to : developers_shanoir@inria.fr
+
+## Release Notes v2.7.4, 2025-10-20
+- [Hotfix] Fix Shanoir Downloader bug with some Solr requests
+
+## Release Notes v2.7.3, 2025-10-17
+- Fix loading of prefilled values in dataset processing creation form
+- Fix missing study name in subject details
+- Better detection of compatible download formats for a given datasets selection
+- Fix processings download bug
+- clean up the database from deprecated references of origin study for a subject
+- Fix VIP output extraction failing over bad hibernate set up
+- Fix unit test in Shanoir Uploader
+- Add mandatory syntax rules for the web app code (eslint) 
+- Web app code refactoring to meet the new standards of the framework (ngModel)
 
 # Release notes (done, released)
 (put latest release always on top of the page)
