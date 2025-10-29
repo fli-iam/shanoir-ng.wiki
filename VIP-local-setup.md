@@ -41,7 +41,7 @@ INSERT INTO VIPExternalPlatforms
 
 ## Shanoir setup
 
-At the bottom of the .env file of the shanoir-ng project, replace the VIP_URL_HOST value with the VIP container name.
+At the bottom of the .env file of the shanoir-ng project, replace the VIP_URL_HOST value with the VIP container name, and turn VIP_URL_SCHEME from "https" to "http"
 Unfortunately, changes in code managed by git (contrary to .env) are required (for the moment). Here they are :
 - In the applications.yml of shanoir-ng-datasets module, replace vip:uri: with "${VIP_URL_SCHEME}://${VIP_URL_HOST}:8080/rest" (we can not add :8080 directly in the .env file due to syntax rules).
 - In the KeycloakUtil.java, in the getKeycloakHeader() method, add the line below (it might change in the futur, I did not achieve to connect without apikey yet): 
