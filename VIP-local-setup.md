@@ -48,7 +48,7 @@ Unfortunately, changes in code managed by git (contrary to .env) are required (f
 ```
 headers.add("apikey",  String.valueOf(XXX));
 ```
-where XXX is the value of uour VIP API key. It's accessible here : 
+where XXX is the value of your VIP API key. It's accessible here : 
 
 <img width="365" height="944" alt="clipboard-import-2925090662" src="https://github.com/user-attachments/assets/75f0b584-d355-4487-8149-ef0b34c047cd" />
 
