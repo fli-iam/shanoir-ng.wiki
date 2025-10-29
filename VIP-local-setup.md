@@ -39,7 +39,7 @@ INSERT INTO VIPExternalPlatforms
 ```  
 6. Modify the unique user present in VIPUsers table according to your Shanoir information (mail address must be synchronized).
 
-## Shanoir setup
+## Shanoir setup
 
 At the bottom of the .env file of the shanoir-ng project, replace the VIP_URL_HOST value with the VIP container name.
 Unfortunately, changes in code managed by git (contrary to .env) are required (for the moment). Here they are :
@@ -51,5 +51,7 @@ headers.add("apikey",  String.valueOf(XXX));
 where XXX is the value of uour VIP API key. It's accessible here : 
 
 <img width="365" height="944" alt="clipboard-import-2925090662" src="https://github.com/user-attachments/assets/75f0b584-d355-4487-8149-ef0b34c047cd" />
+
+## How to set up pipeline
 
 
