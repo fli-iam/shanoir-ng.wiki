@@ -2,7 +2,7 @@
 
 That paper explains how to setup VIP in a local environnement, and how to connect the VIP instance to the local Shanoir.
 
-## VIP installation
+## VIP installation
 
 First of all, you need to pull the VIP docker image and build/run it. You can have access to the VIP doc [here](https://hub.docker.com/r/viplatform/vip-portal). More images version [here](https://hub.docker.com/r/viplatform/vip-portal/tags).
 
