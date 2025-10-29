@@ -1,8 +1,3 @@
-## Release **planning (upcoming)**
-(what is in planning, but not yet released)
-
-- Coming soon
-
 # Release notes (done, released)
 (put latest release always on top of the page)
 
