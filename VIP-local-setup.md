@@ -37,7 +37,7 @@ INSERT INTO VIPExternalPlatforms
      'https://shanoir-ng-nginx', 'https://upload-shanoir-ng-nginx', 'uploader',
      'https://shanoir-ng-nginx/token');
 ```  
-6. Modify the unique user present in VIPUsers table according to your Shanoir information (mail address must be synchronized).
+6. Modify the unique user present in VIPUsers table according to your Shanoir information (mail address must be synchronized). Your initial password is "admin", feel free to change it.
 
 ## Shanoir setup
 
