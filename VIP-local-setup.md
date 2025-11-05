@@ -21,7 +21,7 @@ Now that your VIP container is running, you have to configure it. You can find a
 {
   "servers": [
     {
-      "url": "https://shanoir-ng-nginx"
+      "url": "https://shanoir-ng-nginx/auth/realms/shanoir-ng";
     }
   ]
 }
@@ -34,7 +34,7 @@ INSERT INTO VIPExternalPlatforms
     (identifier, type, description, url, upload_url, keycloak_client_id, refresh_token_url)
     VALUES
     ('local', 'SHANOIR', 'Shanoir local',
-     'https://shanoir-ng-nginx', 'https://upload-shanoir-ng-nginx', 'uploader',
+     'https://shanoir-ng-nginx', 'https://upload-shanoir-ng-nginx', 'shanoir-uploader',
      'https://shanoir-ng-nginx/token');
 ```  
 6. Modify the unique user present in VIPUsers table according to your Shanoir information (mail address must be synchronized). Your initial password is "admin", feel free to change it.
