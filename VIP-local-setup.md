@@ -21,7 +21,7 @@ Now that your VIP container is running, you have to configure it. You can find a
 {
   "servers": [
     {
-      "url": "https://shanoir-ng-nginx/auth/realms/shanoir-ng";
+      "url": "http://shanoir-ng-nginx/auth/realms/shanoir-ng";
     }
   ]
 }
