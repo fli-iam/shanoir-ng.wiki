@@ -3,7 +3,7 @@
 
 ## Release Notes v2.8.0, 2025-12-09
 - Angular update (v19 to v20)
-- Checkstyle (code quality) introduction + increased check levels (really many files)
+- Checkstyle (code quality) introduction + increased check levels (touches really many files)
 - New import: DICOMWeb STOW-RS
 - Download refactoring (processed datasets) + bug fix for tree download
 - Neurobagel interoperability: participants.tsv (existed, but much better now)
