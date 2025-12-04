@@ -27,15 +27,15 @@ All data are exported from `datasets` microservice database.
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `patient_id` | Subject unique id | `subject.id`| generated (sequence) | number | :x: | |
 | `shanoir_name` | Subject full name | `subject.name`| DICOM : (0010,0010) PatientName  | string | :x: | |
-| `double_hash` | TODO | `subject.identifier`| TODO | Hash | :x: | |
-| `birthname1..3` | TODO | `subject.birth_name_hash1..3`| TODO | Hash | :x: | |
-| `lastname1..3` | TODO | `subject.last_name_hash1..3`| TODO | Hash | :x: | |
-| `firstname1..3` | TODO | `subject.first_name_hash1..3`| TODO | Hash | :x: | |
+| `double_hash` | Hash in db | `subject.identifier`| 2 algos of hash creation (Neurinfo and OFSEP) | Hash | :x: | |
+| `birthname1..3` | Entered by user in ShUp | `subject.birth_name_hash1..3`| Spec by OFSEP | Hash | :x: | |
+| `lastname1..3` | Entered by user in ShUp | `subject.last_name_hash1..3`| Spec by OFSEP | Hash | :x: | |
+| `firstname1..3` | Entered by user in ShUp | `subject.first_name_hash1..3`| Spec by OFSEP | Hash | :x: | |
 | `birthdate1` | Subject date of birth | `subject.birth_date_hash`| (Hashed) | Hash | :x: | always at first day of the month (01) |
 | `sex` | Subject sex | `subject.sex`| DICOM : (0010,0040) PatientSex | `M` or `F` | :x: |  |
 | `birthyear` | Subject birth year | year(`subject.birthdate`)| Extracted from birth date | `YYYY` | :x: | |
 | `study_id` | Study unique id | `study.id`| generated (sequence) | number | :x: | |
-| `study_name` | Study name | `study.name`| TODO | string | :heavy_check_mark: | |
+| `study_name` | Study name | `study.name`| User: create study, give name | string | :heavy_check_mark: | |
 | `sequence_id` | Dataset unique id | `dataset.id`| generated (sequence) | number | :x: | |
 | `norm_sequence_name` | Dataset name | `dataset_metadata.name`| TODO | string | :heavy_check_mark: | |
 | `sequence_name` | Dataset comment | `dataset_metadata.comment`| TODO | string | :heavy_check_mark: | |
