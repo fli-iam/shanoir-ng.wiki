@@ -13,6 +13,9 @@
 - Fix for BIDS imports
 - Fix for Copy datasets (in projection to OLDEP-TBS)
 - Many more smaller bug fixes and performance optimizations
+- **db-changes to apply**:
+- docker-compose/database/db-changes/datasets/0060_ecc.sql
+- docker-compose/database/db-changes/datasets/0061_stowrs.sql
 
 ## Release Notes v2.7.5, 2025-10-21 (Hotfix)
 - [Hotfix] Fix download bug for some datasets
