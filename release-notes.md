@@ -1,6 +1,19 @@
 # Release notes (done, released)
 (put latest release always on top of the page)
 
+## Release Notes v2.8.0, 2025-12-09
+- Angular update (v19 to v20)
+- Checkstyle (code quality) introduction + increased check levels (really many files)
+- New import: DICOMWeb STOW-RS
+- Download refactoring (processed datasets) + bug fix for tree download
+- Neurobagel interoperability: participants.tsv (existed, but much better now)
+- Single-study subject: final frontend refactoring
+- Examinations consistency check (on server)
+- Fix for OHIF viewer: same exam, 2. import with new series
+- Fix for BIDS imports
+- Fix for Copy datasets (in projection to OLDEP-TBS)
+- Many more smaller bug fixes and performance optimizations
+
 ## Release Notes v2.7.5, 2025-10-21 (Hotfix)
 - [Hotfix] Fix download bug for some datasets
 - Change the "concact" mail address on the Shanoir public front page to : developers_shanoir@inria.fr
