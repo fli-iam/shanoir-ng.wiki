@@ -40,8 +40,8 @@ All data are exported from `datasets` microservice database.
 | `norm_sequence_name` | Dataset name | `dataset_metadata.name`| DICOM seriesDescription + index | string | :heavy_check_mark: | |
 | `sequence_name` | Dataset comment | `dataset_metadata.comment`| DICOM seriesDescription | string | :heavy_check_mark: | |
 | `center_id` | Acquisition center unique id | `center.id`| generated (sequence) | number | :x: | |
-| `center` | Acquisition center name | `center.name`| User: entered | string | :heavy_check_mark: | |
-| `center_postcode` | Acquisition center postcode | `center.postal_code`| User: entered | string | :heavy_check_mark: | |
+| `center` | Acquisition center name | `center.name`| User: entered or DICOM InstitutionName | string | :heavy_check_mark: | |
+| `center_postcode` | Acquisition center postcode | `center.postal_code`| User: entered or DICOM InstitutionAddress | string | :heavy_check_mark: | |
 | `center_city` | Acquisition center city name | `center.city`| User: entered | string | :heavy_check_mark: | |
 | `device_manufacturer` | Acquisition equipment name | `manufacturer.name`| User: entered or DICOM Manufacturer | string | :heavy_check_mark: | |
 | `device_model` | Acquisition equipment model name | `manufacturer_model.name`| User: entered or DICOM ManModelName | string | :heavy_check_mark: | |
