@@ -37,20 +37,20 @@ All data are exported from `datasets` microservice database.
 | `study_id` | Study unique id | `study.id`| generated (sequence) | number | :x: | |
 | `study_name` | Study name | `study.name`| User: create study, give name | string | :heavy_check_mark: | |
 | `sequence_id` | Dataset unique id | `dataset.id`| generated (sequence) | number | :x: | |
-| `norm_sequence_name` | Dataset name | `dataset_metadata.name`| TODO | string | :heavy_check_mark: | |
-| `sequence_name` | Dataset comment | `dataset_metadata.comment`| TODO | string | :heavy_check_mark: | |
+| `norm_sequence_name` | Dataset name | `dataset_metadata.name`| DICOM seriesDescription + index | string | :heavy_check_mark: | |
+| `sequence_name` | Dataset comment | `dataset_metadata.comment`| DICOM seriesDescription | string | :heavy_check_mark: | |
 | `center_id` | Acquisition center unique id | `center.id`| generated (sequence) | number | :x: | |
-| `center` | Acquisition center name | `center.name`| TODO | string | :heavy_check_mark: | |
-| `center_postcode` | Acquisition center postcode | `center.postal_code`| TODO | string | :heavy_check_mark: | |
-| `center_city` | Acquisition center city name | `center.city`| TODO | string | :heavy_check_mark: | |
-| `device_manufacturer` | Acquisition equipment name | `manufacturer.name`| TODO | string | :heavy_check_mark: | |
-| `device_model` | Acquisition equipment model name | `manufacturer_model.name`| TODO | string | :heavy_check_mark: | |
-| `device_field_strength` | Acquisition equipment field strength | `manufacturer_model.magnetic_field` | TODO | number (float) | :heavy_check_mark: | In Tesla (T) |
-| `device_serial_number` | Acquisition equipment serial number | `acquisition_equipment.serial_number`| TODO | string | :heavy_check_mark: | |
+| `center` | Acquisition center name | `center.name`| User: entered | string | :heavy_check_mark: | |
+| `center_postcode` | Acquisition center postcode | `center.postal_code`| User: entered | string | :heavy_check_mark: | |
+| `center_city` | Acquisition center city name | `center.city`| User: entered | string | :heavy_check_mark: | |
+| `device_manufacturer` | Acquisition equipment name | `manufacturer.name`| User: entered or DICOM Manufacturer | string | :heavy_check_mark: | |
+| `device_model` | Acquisition equipment model name | `manufacturer_model.name`| User: entered or DICOM ManModelName | string | :heavy_check_mark: | |
+| `device_field_strength` | Acquisition equipment field strength | `manufacturer_model.magnetic_field` | User: entered or DICOM MagFieldStrength | number (float) | :heavy_check_mark: | In Tesla (T) |
+| `device_serial_number` | Acquisition equipment serial number | `acquisition_equipment.serial_number`| User: entered or DICOM DeviceSerialNumber | string | :heavy_check_mark: | |
 | `examination_id` | Examination unique id | `examination.id`| generated (sequence) | number | :x: | |
-| `examination_date` | Examination date | `examination.examination_date`| TODO | `YYYY-MM-DD` | :heavy_check_mark: | |
-| `import_date` | Acquisition import date | `dataset_acquisition.import_date`| TODO | `YYYY-MM-DD` | :x: | |
-| `creation_date` | Dataset/sequence creation date | `dataset.creation_date`| TODO | `YYYY-MM-DD` | :heavy_check_mark: | |
+| `examination_date` | Examination date | `examination.examination_date`| DICOM studyDate | `YYYY-MM-DD` | :heavy_check_mark: | |
+| `import_date` | Acquisition import date | `dataset_acquisition.import_date`| Date of import | `YYYY-MM-DD` | :x: | |
+| `creation_date` | Dataset/sequence creation date | `dataset.creation_date`| DICOM acquisition date | `YYYY-MM-DD` | :heavy_check_mark: | |
 | `series_number` | Acquisition series number | `dataset_acquisition.sorting_index`| DICOM : (0020,0011) Series number | number | :x: | |
 | `protocol_type` | Acquisition protocol name | `mr_protocol_metadata.name`| DICOM : (0018,1030) Protocol name | string | :x: | |
 | `dicom_size_mo` | Dataset DICOM files size on Shanoir PACS | sum(`dataset_expression.size`) | calculated | number | :x: | In megabyte (MB) |
