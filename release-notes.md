@@ -44,8 +44,6 @@
 - Fix: Mass nifti deletion per study is now available
 - Fix: Java heap space issue for big exams into backup PACS in Shanoir
 - Code cleanup
-- **db-changes**:
-1. studies/ etc.
 
 ## Release Notes v2.7.1, 2025-09-15
 - Bug fix for multi-exam import and no study card option
@@ -54,7 +52,7 @@
 - Front-end refactoring on lists (exam, study, dataset): faster as reuse studyIds
 - ShanoirUploader: pseudonymus key now from server (not locally anymore)
 - ShanoirUploader: DICOM tree view: disable multi-patient selections (PACS or ZIP)
-- **db-changes**:
+- **db-changes to apply**:
   - docker-compose/database/db-changes/datasets/0058_single-study_subject.sql
   - docker-compose/database/db-changes/studies/0024_single-study_subject.sql
   - docker-compose/database/db-changes/studies/0025_pseudonymus_key.sql
@@ -70,7 +68,7 @@ with Java included to run on all OS (no Java installation necessary anymore)
 - ShanoirUploader: order imports tab by columns
 - Bug fix: OFSEP, more than 1.000 centers: subjectName auto-create fix 
 - Bug fix: for issue MrScanningSequence.DERIVED mapping
-- **db-changes**:
+- **db-changes to apply**:
   - docker-compose/database/db-changes/studies/0024_single-study_subject.sql
 
 ## Release Notes v2.6.9, 2025-07-29 (Hotfix)
