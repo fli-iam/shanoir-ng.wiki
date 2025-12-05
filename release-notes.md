@@ -14,6 +14,7 @@
 - Fix for OHIF viewer: same exam, 2. import with new series
 - Fix for BIDS imports
 - Fix for Copy datasets (in projection to OLDEP-TBS)
+- Performance optimization: faster Solr indexation (end of each import)
 - Many more smaller bug fixes and performance optimizations
 - **db-changes to apply**:
 - docker-compose/database/db-changes/datasets/0060_ecc.sql
