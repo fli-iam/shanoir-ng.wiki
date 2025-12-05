@@ -4,7 +4,8 @@
 ## Release Notes v2.8.0, 2025-12-09 (Christmas release)
 - Angular update (v19 to v20)
 - Checkstyle (code quality) introduction + increased check levels (touches really many files)
-- New import: DICOMWeb STOW-RS
+- Roadmap: New import: DICOMWeb STOW-RS
+- Roadmap: Extend new rights for execution
 - Download refactoring (processed datasets) + bug fix for tree download
 - Neurobagel interoperability: participants.tsv (existed, but much better now)
 - Single-study subject: final frontend refactoring
