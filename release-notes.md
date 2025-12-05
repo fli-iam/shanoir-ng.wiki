@@ -9,6 +9,7 @@
 - Neurobagel interoperability: participants.tsv (existed, but much better now)
 - Single-study subject: final frontend refactoring
 - Examinations consistency check (on server)
+- Fix for create subject and use defined: center prefix
 - Fix for OHIF viewer: same exam, 2. import with new series
 - Fix for BIDS imports
 - Fix for Copy datasets (in projection to OLDEP-TBS)
