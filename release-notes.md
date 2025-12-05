@@ -58,7 +58,6 @@
   - docker-compose/database/db-changes/datasets/0058_single-study_subject.sql
   - docker-compose/database/db-changes/studies/0024_single-study_subject.sql
   - docker-compose/database/db-changes/studies/0025_pseudonymus_key.sql
-  - shanoir-ng-datasets/src/main/resources/scripts/test-data-h2.sql
 
 ## Release Notes v2.7.0, 2025-08-26
 - ShanoirUploader: all now released on Github (own workflow), packaging
@@ -73,8 +72,6 @@ with Java included to run on all OS (no Java installation necessary anymore)
 - Bug fix: for issue MrScanningSequence.DERIVED mapping
 - **db-changes**:
   - docker-compose/database/db-changes/studies/0024_single-study_subject.sql
-  - shanoir-ng-studies/src/main/resources/scripts/import.sql
-  - shanoir-ng-studies/src/main/resources/scripts/test-data-h2.sql
 
 ## Release Notes v2.6.9, 2025-07-29 (Hotfix)
 - Hot fix for VIP processing
