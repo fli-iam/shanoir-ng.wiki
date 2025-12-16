@@ -1,6 +1,9 @@
 # Release notes (done, released)
 (put latest release always on top of the page)
 
+## Release Notes v2.8.1, 2025-12-10 (Hot fix)
+- Fix download bug with NIfTI files
+
 ## Release Notes v2.8.0, 2025-12-09 (Christmas release)
 - Angular update (v19 to v20)
 - Checkstyle (code quality) introduction + increased check levels (touches really many files)
