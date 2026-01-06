@@ -2,9 +2,9 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.8.2, ?2026-01-13? (Feature release) UPCOMING SOON
-- Roadmap: Update password policies (12 chars etc.)
+- Roadmap: **Update password policies** (12 chars etc.)
 - SMTP configuration (.env from outside, THX! to Axel and Anthony)
-- Upgrade and fix on Copy datasets feature (former Derived study)
+- Upgrade and fix on **copy datasets** feature (former Derived study)
 - **db-changes to apply**:
 - docker-compose/database/db-changes/studies/0027_equipment_unicity.sql
 
