@@ -1,4 +1,4 @@
-# Release notes (done, released)
+# Release notes
 (put latest release always on top of the page)
 
 ## Release Notes v2.8.2, ?2026-01-13? (Feature release) UPCOMING SOON
