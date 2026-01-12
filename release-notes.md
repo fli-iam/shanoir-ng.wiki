@@ -8,7 +8,7 @@
 - Equipment preparation for OLDEP-TBS
 - Preclinical import: a lot of bug-fixes
 
-- **db-changes to apply**:
+**db-changes to apply**:
 - docker-compose/database/db-changes/studies/0027_equipment_unicity.sql
 - docker-compose/database/db-changes/preclinical/0004_sync_subject_ids.sql
 - docker-compose/database/db-changes/preclinical/0005_rename_col_extradatatype.sql
