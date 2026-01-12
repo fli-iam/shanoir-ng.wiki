@@ -8,6 +8,9 @@
 - Equipment preparation for OLDEP-TBS
 - **db-changes to apply**:
 - docker-compose/database/db-changes/studies/0027_equipment_unicity.sql
+- docker-compose/database/db-changes/preclinical/0004_sync_subject_ids.sql
+- docker-compose/database/db-changes/preclinical/0005_rename_col_extradatatype.sql
+
 
 ## Release Notes v2.8.1, 2025-12-10 (Hot fix)
 - Fix download bug with NIfTI files
