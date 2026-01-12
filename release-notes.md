@@ -7,6 +7,7 @@
 - Upgrade and fix on **copy datasets** feature (former Derived study)
 - Equipment preparation for OLDEP-TBS
 - Preclinical import: a lot of bug-fixes
+- Single-study subject: final clean-up in frontend
 
 **db-changes to apply**:
 - docker-compose/database/db-changes/studies/0027_equipment_unicity.sql
