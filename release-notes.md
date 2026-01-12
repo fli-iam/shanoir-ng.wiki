@@ -1,7 +1,7 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.8.2, ?2026-01-13? (Feature release) UPCOMING SOON
+## Release Notes v2.8.2, ?2026-01-20? (Feature release) UPCOMING SOON
 - Roadmap: **Update password policies** (12 chars etc.)
 - SMTP configuration (.env from outside, THX! to Axel and Anthony)
 - Upgrade and fix on **copy datasets** feature (former Derived study)
