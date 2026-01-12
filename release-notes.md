@@ -5,6 +5,7 @@
 - Roadmap: **Update password policies** (12 chars etc.)
 - SMTP configuration (.env from outside, THX! to Axel and Anthony)
 - Upgrade and fix on **copy datasets** feature (former Derived study)
+- Equipment preparation for OLDEP-TBS
 - **db-changes to apply**:
 - docker-compose/database/db-changes/studies/0027_equipment_unicity.sql
 
