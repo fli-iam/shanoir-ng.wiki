@@ -8,6 +8,14 @@
 - Equipment preparation for OLDEP-TBS
 - Preclinical import: a lot of bug-fixes
 - Single-study subject: final clean-up in frontend
+- Unique subject name : better form validation
+- Remove button columns from csv table exports
+- Solr date filters : now specified dates are "included"
+- Better downloaded zip file name
+- Download options : 
+    - Mention 'only for dicoms datasets' whith nifti
+    - Propose granularity for ordering when downloading
+- Quality / Study Cards rules edition bug fixes
 
 **db-changes to apply**:
 - docker-compose/database/db-changes/studies/0027_equipment_unicity.sql
