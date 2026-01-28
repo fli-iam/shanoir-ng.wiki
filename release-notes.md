@@ -1,13 +1,15 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.9.1?, 2026-01-xx (Feature release) **UPCOMING**
+## Release Notes v2.9.2?, 2026-01-xx (Feature release) **UPCOMING**
 - OHIF viewer upgrade: much better segmentation tooling within OHIF v3.11.0
 - Security/Keycloak: option to active 2-Factor-Authentication (disabled by default).
 So now the shanoir-theme is ready for 2-Factor-Auth with OTP.
 - Maybe, we test: Instance/server statistics on the welcome page
 - Maybe, we test: Security: CSP-header fix
 
+## Release Notes v2.9.1, 2026-01-28 (Hot fix)
+- Fix bug with equipment modality type selection
 
 ## Release Notes v2.9.0, 2026-01-20 (Feature release)
 - Roadmap: **Update password policies** (12 chars etc.)
