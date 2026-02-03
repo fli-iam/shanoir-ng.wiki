@@ -13,7 +13,7 @@ Please, pay attention to that to ensure those changes are not pushed to the deve
 
 For the Dockerfile.vip, copy : 
 
-```
+``` Dockerfile
 ################ VIP ###############################################################
 
 FROM viplatform/vip-portal as vip
