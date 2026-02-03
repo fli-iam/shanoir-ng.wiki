@@ -8,10 +8,10 @@ The idea will be to add the vip docker management into the shanoir docker-compos
 
 Please, pay attention to that to ensure those changes are not pushed to the develop branch (you can add all of them in the .gitignore) : 
     - Create a new /docker-compose/Dockerfile called /docker-compose/Dockerfile.vip
-    - Create a new /docker-compose.yml called docker-compose-vip.yml
+    - Create a new /docker-compose.yml called docker-compose-vip.yml and copy the docker-compose.yml into it.
     - Create a directory /docker-compose/vip
 
-For the Dockerfile.vip, copy : 
+For the Dockerfile.vip, copy: 
 
 ``` Dockerfile
 ################ VIP ###############################################################
@@ -29,6 +29,191 @@ RUN mkdir /vip/storage/workflows/SharedData/groups/local/boutiques && mkdir /vip
 ENTRYPOINT ["/bin/entrypoint.sh"]
 ```
 
+For the docker-compose-vip.yml, add vip: in the volumes: part at the bottom to create a permanent volume, then add: 
+
+``` yml
+  vip:
+    container_name: "vip"
+    build:
+      context: docker-compose
+      dockerfile: Dockerfile.vip
+      target: vip
+    volumes:
+      - [path/to/some/work/directories]/VIP/vipvolume/outputs:/vip/storage/outputs
+      - [path/to/some/work/directories]/VIP/vipvolume/inputs:/vip/storage/workflows/SharedData/groups/local/inputs
+      - [path/to/some/work/directories]/VIP/vipvolume/boutiques:/vip/storage/workflows/SharedData/groups/local/boutiques
+      - certificate-share-data:/usr/share/pki/ca-trust-source/anchors:ro
+      - vip:/vip/data
+    stdin_open: true
+    tty: true
+    networks:
+      - shanoir_ng_network
+    ports:
+      - "8021:8080"
+      - "8022:443"
+```
+
+Then, in the /docker-compose/vip directory, create: 
+- A file named vip-oidc.json, and fill it with: 
+``` json
+{
+  "servers": [
+    {
+      "url": "https://shanoir-ng-nginx/auth/realms/shanoir-ng"
+    }
+  ]
+}
+
+```
+- A file named vip.conf, and fill it with: 
+```
+# This is a template for the vip.conf file. This should be changed for any new vip installation
+
+host.url = https://localhost
+dev = True
+
+# Admin information
+admin.first.name = admin
+admin.last.name = test
+admin.email = admin@example.com
+admin.institution = 
+admin.phone = 
+admin.pass = admin
+
+# VIP internal config
+simulation.max.beginner = 1
+simulation.max.platfrom = 35
+account.undesiredEmailDomains =
+account.undesiredCountries =
+last.publication.update = 6
+ssh.publickey = TOCHANGE
+
+# Gatelab Application config
+appletGatelab.classes = GateLab
+appletGatelabTest.classes = GateLab Test
+
+# SAML config
+#saml.trustedcertificate.ISSUERTOCHANGE = PATH_TO_CERT
+#saml.accounttype = TOCHANGE
+
+# Boutiques config for import and publication
+boutiques.upload.repository = /tmp/boutiques-cache
+boutiques.application.rootFolder = /vip/Support (group)/Applications
+boutiques.application.requirements =
+publication.system-command = bosh publish --no-int $FILE
+
+# External Storage : Girder
+girder.token.duration-in-days = 1.0
+
+# VO config
+vo.name = biomed
+vo.root = /workflows/SharedData
+
+# Grida / DFC config
+execution.input.local-files = True
+grida.server.host = localhost
+grida.server.port = 9006
+datamanager.path = /vip/grida
+datamanager.users.home = /workflows/SharedData/users
+datamanager.users.home.alternative =
+datamanager.groups.home = /workflows/SharedData/groups
+datamanager.groups.home.alternative =
+
+# MyProxy config
+myproxy.host = localhost
+myproxy.port = 9999
+myproxy.user =
+myproxy.pass =
+myproxy.lifetime = 86400
+myproxy.min.hours = 0
+myproxy.enabled = false
+
+# Mail config
+sma.enabled = False
+sma.host = localhost
+sma.port = 8084
+
+# Simulation runtime information
+workflows.directory = /workflows
+workflows.db.host = localhost
+moteurlite.enabled = True
+moteur.rest.enabled = true
+moteur.rest.password = pass
+
+# Truststore file
+truststore.file =
+truststore.password = changeit
+
+# Other Config (seems unused)
+cas.url = DEPRECATED
+
+apache.host = localhost
+apache.ssl.port = 80
+
+# Error cases
+
+# EGI OIDC client
+oidc.egi.client_id=TOCHANGE
+oidc.egi.client_secret=TOCHANGE
+oidc.egi.redirect_uri=https://localhost/login/oauth2/code/egi
+oidc.egi.authorization_uri=https://aai.egi.eu/oidc/authorize
+oidc.egi.token_uri=https://aai.egi.eu/oidc/token
+oidc.egi.user_info_uri=https://aai.egi.eu/oidc/userinfo
+oidc.egi.jwk_set_uri=https://aai.egi.eu/oidc/jwk
+
+keycloak.active = True
+
+cors.autorized-domains=https://shanoir-ng-nginx
+
+# General info stuff
+carmin.platform.name=VIP-dev
+carmin.platform.description= Virtual Imaging Platform - Developer instance
+carmin.platform.supported_transfer_protocols=HTTPS
+carmin.platform.supported_modules=PROCESSING,DATA
+carmin.platform.default_limit_list_execution=500
+carmin.platform.unsupported_methods=playExecution
+carmin.platform.supported_API_Version=0.3
+carmin.platform.email=vip-support@creatis.insa-lyon.fr
+
+carmin.platform.error_codes_and_message=
+
+# Authentication stuff
+carmin.authentication.apikey.header.name=apikey
+carmin.authentication.apikey.generate_new_key_on_each_authentication=false
+
+# DATA stuff
+carmin.data.path.download=/path
+carmin.data.mime_type.directory=text/directory
+carmin.data.mime_type.default=application/octet-stream
+carmin.data.download.retry=2
+carmin.data.download.timeout=45
+carmin.data.max_size=15000000
+
+# Pipeline stuff
+carmin.processing.pipelines.whitelist=
+
+# Shanoir exeption on API to create account
+shanoir.host.ip=127.0.0.1
+```
+- A file named entrypoint, and fill it with : 
+``` bash
+#!/bin/bash
+
+update-ca-trust
+
+shutdown() {
+    echo "Shutting down gracefully..."
+    exit 0
+}
+
+trap shutdown SIGTERM SIGINT
+
+echo "Container running..."
+while true; do
+    sleep 1 &
+    wait $!
+done
+```
 
 ## VIP configuration
 
