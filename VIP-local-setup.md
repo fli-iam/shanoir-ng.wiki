@@ -13,7 +13,8 @@ Please, pay attention to that to ensure those changes are not pushed to the deve
 
 For the Dockerfile.vip, copy : 
 
-`################ VIP ###############################################################
+`
+################ VIP ###############################################################
 
 FROM viplatform/vip-portal as vip
 
@@ -25,7 +26,8 @@ COPY --link vip/vip.conf /vip/.vip/vip.conf
 RUN mv /vip/storage/workflows/SharedData/groups/g1 /vip/storage/workflows/SharedData/groups/local
 RUN mkdir /vip/storage/workflows/SharedData/groups/local/boutiques && mkdir /vip/storage/workflows/SharedData/groups/local/inputs
 
-ENTRYPOINT ["/bin/entrypoint.sh"]`
+ENTRYPOINT ["/bin/entrypoint.sh"]
+`
 
 
 ## VIP configuration
