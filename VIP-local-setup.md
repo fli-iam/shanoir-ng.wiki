@@ -4,12 +4,29 @@ That paper explains how to setup VIP in a local environnement, and how to connec
 
 ## VIP installation
 
-First of all, you need to pull the VIP docker image and build/run it. You can have access to the VIP doc [here](https://hub.docker.com/r/viplatform/vip-portal). More images version [here](https://hub.docker.com/r/viplatform/vip-portal/tags).
+The idea will be to add the vip docker management into the shanoir docker-compose.yml.
 
-Please, pay attention to : 
-- VIP and Shanoir keycloak share the same 8080 port. It's not an issue in the docker context, but when you're trying to communicate with the container from your host. Try to add "-p XXXX:8080" to your run command (I personally use 8020).
-- In some docker configuration, you can lose your volumes with a "docker rm" command. Feel free to make a dump of the VIP DB in case of volumes loss. vip-oidc
-- To let VIP communicate with Shanoir, both have to be in the same docker network. You have to add "--network shanoir-ng_shanoir_ng_network" to the run command.
+Please, pay attention to that to ensure those changes are not pushed to the develop branch (you can add all of them in the .gitignore) : 
+    - Create a new /docker-compose/Dockerfile called /docker-compose/Dockerfile.vip
+    - Create a new /docker-compose.yml called docker-compose-vip.yml
+    - Create a directory /docker-compose/vip
+
+For the Dockerfile.vip, copy : 
+
+`################ VIP ###############################################################
+
+FROM viplatform/vip-portal as vip
+
+COPY vip/entrypoint      /usr/bin/
+
+COPY --link vip/vip-oidc.json /vip/.vip/vip-oidc.json
+COPY --link vip/vip.conf /vip/.vip/vip.conf
+
+RUN mv /vip/storage/workflows/SharedData/groups/g1 /vip/storage/workflows/SharedData/groups/local
+RUN mkdir /vip/storage/workflows/SharedData/groups/local/boutiques && mkdir /vip/storage/workflows/SharedData/groups/local/inputs
+
+ENTRYPOINT ["/bin/entrypoint.sh"]`
+
 
 ## VIP configuration
 
