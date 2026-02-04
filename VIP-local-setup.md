@@ -13,6 +13,9 @@ Please, pay attention to that to ensure those changes are not pushed to the deve
 
 For the Dockerfile.vip, copy: 
 
+<details>
+<summary><i><b>Dockerfile.vip code</b></i></summary>
+
 ``` Dockerfile
 ################ VIP ###############################################################
 
@@ -28,8 +31,12 @@ RUN mkdir /vip/storage/workflows/SharedData/groups/local/boutiques && mkdir /vip
 
 ENTRYPOINT ["/bin/entrypoint.sh"]
 ```
+</details>
 
-For the docker-compose-vip.yml, add vip: in the volumes: part at the bottom to create a permanent volume, then add: 
+For the docker-compose-vip.yml, add "vip:" in the "volumes:" part at the bottom to create a permanent vip volume, then add: 
+
+<details>
+<summary><i><b>docker-compose-vip.yml code</b></i></summary>
 
 ``` yml
   vip:
@@ -52,9 +59,14 @@ For the docker-compose-vip.yml, add vip: in the volumes: part at the bottom to c
       - "8021:8080"
       - "8022:443"
 ```
+</details>
 
 Then, in the /docker-compose/vip directory, create: 
-- A file named vip-oidc.json, and fill it with: 
+
+-A file named vip-oidc.json, and fill it with: 
+<details>
+<summary><i><b>vip-oidc.json</b></i></summary>
+
 ``` json
 {
   "servers": [
@@ -65,7 +77,11 @@ Then, in the /docker-compose/vip directory, create:
 }
 
 ```
-- A file named vip.conf, and fill it with: 
+</details>
+-A file named vip.conf, and fill it with: 
+<details>
+<summary><i><b>vip.conf code</b></i></summary>
+
 ```
 # This is a template for the vip.conf file. This should be changed for any new vip installation
 
@@ -195,7 +211,11 @@ carmin.processing.pipelines.whitelist=
 # Shanoir exeption on API to create account
 shanoir.host.ip=127.0.0.1
 ```
-- A file named entrypoint, and fill it with : 
+</details>
+-A file named entrypoint, and fill it with : 
+<details>
+<summary><i><b>entrypoint code</b></i></summary>
+
 ``` bash
 #!/bin/bash
 
@@ -214,34 +234,23 @@ while true; do
     wait $!
 done
 ```
+</details>
 
 ## VIP configuration
 
 Now that your VIP container is running, you have to configure it. You can find an additional doc from VIP [here](https://github.com/virtual-imaging-platform/VIP-portal/wiki/External-platforms).
 
-1. Create file /vip/.vip/vip-oidc.json.
-2. Insert into it : 
-```
-{
-  "servers": [
-    {
-      "url": "http://shanoir-ng-nginx/auth/realms/shanoir-ng";
-    }
-  ]
-}
-```
-3. Ensure that at the bottom of the /vip/.vip/vip.conf, keycloak.active is set to True.
-4. Connect to the VIP DB with "./mariadb/bin/mariadb vip" from /vip.
-5. Run that command : 
+1. Connect to the VIP DB with "./mariadb/bin/mariadb vip" from /vip.
+2. Run that command : 
 ```
 INSERT INTO VIPExternalPlatforms
     (identifier, type, description, url, upload_url, keycloak_client_id, refresh_token_url)
     VALUES
     ('local', 'SHANOIR', 'Shanoir local',
-     'https://shanoir-ng-nginx', 'https://upload-shanoir-ng-nginx', 'shanoir-uploader',
-     'https://shanoir-ng-nginx/token');
+     'https://shanoir-ng-nginx/shanoir-ng/datasets/carmin-data/path', 'https://shanoir-ng-nginx/shanoir-ng/import/carmin-data/ ', 'shanoir-uploader',
+     'https://shanoir-ng-nginx/auth/realms/shanoir-ng/protocol/openid-connect/token');
 ```  
-6. Modify the unique user present in VIPUsers table according to your Shanoir information (mail address must be synchronized). Your initial password is "admin", feel free to change it.
+3. Modify the unique user present in VIPUsers table according to your Shanoir information (mail address must be synchronized). Your initial password is "admin", feel free to change it.
 
 ## Shanoir setup
 
