@@ -212,8 +212,8 @@ For the docker-compose-vip.yml, first modify the datasets microservice by replac
 - VIP_URL_HOST
 
 With : 
-- VIP_URL_SCHEME=${VIP_URL_SCHEME:-http}
-- VIP_URL_HOST=${VIP_URL_HOST:-vip:8080}
+- VIP_URL_SCHEME=http
+- VIP_URL_HOST=vip:8080
 
 Then add "vip:" in the "volumes:" part at the bottom to create a permanent vip volume, then add: 
 
