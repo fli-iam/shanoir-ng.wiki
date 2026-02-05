@@ -6,10 +6,12 @@ That paper explains how to setup VIP in a local environnement, and how to connec
 
 The idea will be to add the vip docker management into the shanoir docker-compose.yml.
 
-Please, pay attention to that to ensure those changes are not pushed to the develop branch (you can add all of them in the .gitignore) : 
-    - Create a new /docker-compose/Dockerfile called /docker-compose/Dockerfile.vip
-    - Create a new /docker-compose.yml called docker-compose-vip.yml and copy the docker-compose.yml into it.
-    - Create a directory /docker-compose/vip
+Please, pay attention to that to ensure those changes are not pushed to the develop branch.
+
+Create those files, you can add all of them in the .gitignore: 
+- Create a new /docker-compose/Dockerfile called /docker-compose/Dockerfile.vip
+- Create a new /docker-compose.yml called docker-compose-vip.yml and copy the docker-compose.yml into it.
+- Create a directory /docker-compose/vip
 
 For the Dockerfile.vip, copy: 
 
@@ -21,47 +23,22 @@ For the Dockerfile.vip, copy:
 
 FROM viplatform/vip-portal as vip
 
-COPY vip/entrypoint      /usr/bin/
+COPY --link --chmod=0777 vip/entrypoint /usr/bin/
 
 COPY --link vip/vip-oidc.json /vip/.vip/vip-oidc.json
 COPY --link vip/vip.conf /vip/.vip/vip.conf
+#COPY --link vip/vipdocker.sh /vip/vipdocker.sh
 
 RUN mv /vip/storage/workflows/SharedData/groups/g1 /vip/storage/workflows/SharedData/groups/local
 RUN mkdir /vip/storage/workflows/SharedData/groups/local/boutiques && mkdir /vip/storage/workflows/SharedData/groups/local/inputs
 
-ENTRYPOINT ["/bin/entrypoint.sh"]
+USER root
+
+ENTRYPOINT ["/usr/bin/entrypoint"]
 ```
 </details>
 
-For the docker-compose-vip.yml, add "vip:" in the "volumes:" part at the bottom to create a permanent vip volume, then add: 
-
-<details>
-<summary><i><b>docker-compose-vip.yml code</b></i></summary>
-
-``` yml
-  vip:
-    container_name: "vip"
-    build:
-      context: docker-compose
-      dockerfile: Dockerfile.vip
-      target: vip
-    volumes:
-      - [path/to/some/work/directories]/VIP/vipvolume/outputs:/vip/storage/outputs
-      - [path/to/some/work/directories]/VIP/vipvolume/inputs:/vip/storage/workflows/SharedData/groups/local/inputs
-      - [path/to/some/work/directories]/VIP/vipvolume/boutiques:/vip/storage/workflows/SharedData/groups/local/boutiques
-      - certificate-share-data:/usr/share/pki/ca-trust-source/anchors:ro
-      - vip:/vip/data
-    stdin_open: true
-    tty: true
-    networks:
-      - shanoir_ng_network
-    ports:
-      - "8021:8080"
-      - "8022:443"
-```
-</details>
-
-Then, in the /docker-compose/vip directory, create: 
+For the /docker-compose/vip directory, create: 
 
 -A file named vip-oidc.json, and fill it with: 
 <details>
@@ -157,7 +134,7 @@ moteur.rest.enabled = true
 moteur.rest.password = pass
 
 # Truststore file
-truststore.file =
+truststore.file = not_existing_and_non_null_path_required_here
 truststore.password = changeit
 
 # Other Config (seems unused)
@@ -212,27 +189,57 @@ carmin.processing.pipelines.whitelist=
 shanoir.host.ip=127.0.0.1
 ```
 </details>
--A file named entrypoint, and fill it with : 
+-A file named entrypoint, and fill it with :  
 <details>
 <summary><i><b>entrypoint code</b></i></summary>
 
 ``` bash
 #!/bin/bash
 
+until [ -f /usr/share/pki/ca-trust-source/anchors/shanoir-ng-nginx.crt ]; do
+  echo "Volume not ready yet..."
+  sleep 2
+done
+
 update-ca-trust
 
-shutdown() {
-    echo "Shutting down gracefully..."
-    exit 0
-}
+exec su vip -c 'TINI_SUBREAPER=TRUE /usr/bin/tini -- sh -c "./vipdocker.sh boot"'
+```
+</details>
 
-trap shutdown SIGTERM SIGINT
+For the docker-compose-vip.yml, first modify the datasets microservice by replacing :
+- VIP_URL_SCHEME
+- VIP_URL_HOST
 
-echo "Container running..."
-while true; do
-    sleep 1 &
-    wait $!
-done
+With : 
+- VIP_URL_SCHEME=${VIP_URL_SCHEME:-http}
+- VIP_URL_HOST=${VIP_URL_HOST:-vip:8080}
+
+Then add "vip:" in the "volumes:" part at the bottom to create a permanent vip volume, then add: 
+
+<details>
+<summary><i><b>docker-compose-vip.yml code</b></i></summary>
+
+``` yml
+  vip:
+    container_name: "vip"
+    build:
+      context: docker-compose
+      dockerfile: Dockerfile.vip
+      target: vip
+    volumes:
+      - [path/to/some/work/directories]/VIP/vipvolume/outputs:/vip/storage/outputs
+      - [path/to/some/work/directories]/VIP/vipvolume/inputs:/vip/storage/workflows/SharedData/groups/local/inputs
+      - [path/to/some/work/directories]/VIP/vipvolume/boutiques:/vip/storage/workflows/SharedData/groups/local/boutiques
+      - certificate-share-data:/usr/share/pki/ca-trust-source/anchors:ro
+      - vip:/vip/data
+    stdin_open: true
+    tty: true
+    networks:
+      - shanoir_ng_network
+    ports:
+      - "8021:8080"
+      - "8022:443"
 ```
 </details>
 
@@ -251,20 +258,6 @@ INSERT INTO VIPExternalPlatforms
      'https://shanoir-ng-nginx/auth/realms/shanoir-ng/protocol/openid-connect/token');
 ```  
 3. Modify the unique user present in VIPUsers table according to your Shanoir information (mail address must be synchronized). Your initial password is "admin", feel free to change it.
-
-## Shanoir setup
-
-At the bottom of the .env file of the shanoir-ng project, replace the VIP_URL_HOST value with the VIP container name, and turn VIP_URL_SCHEME from "https" to "http"
-Unfortunately, changes in code managed by git (contrary to .env) are required (for the moment). Here they are :
-- In the applications.yml of shanoir-ng-datasets module, replace vip:uri: with "${VIP_URL_SCHEME}://${VIP_URL_HOST}:8080/rest" with qutoes included (we can not add :8080 directly in the .env file due to syntax rules).
-- Create a client for the service-account client in Keycloak
-- In the KeycloakUtil.java, in the getKeycloakHeader() method, add the line below (it might change in the futur, I did not achieve to connect without apikey yet): 
-```
-headers.add("apikey",  String.valueOf(XXX));
-```
-where XXX is the value of your VIP API key. It's accessible here : 
-
-<img width="365" height="944" alt="clipboard-import-2925090662" src="https://github.com/user-attachments/assets/75f0b584-d355-4487-8149-ef0b34c047cd" />
 
 ## How to set up pipeline
 
