@@ -7,7 +7,11 @@
 - Security/Keycloak: option to active 2-Factor-Authentication (disabled by default).
 So now the shanoir-theme is ready for 2-Factor-Auth with OTP.
 - Prepa MR-004 and copy datasets fix (successfully tested with 1250 datasets)
-- Maybe, we test: Instance/server statistics on the welcome page
+- Instance/server statistics on the welcome page
+
+**db-changes to apply**:
+- docker-compose/database/db-changes/datasets/0062_add_overall_statistics.sql
+- docker-compose/database/db-changes/datasets/0063_add_computeOverallStatistics_procedure.sql
 
 ## Release Notes v2.9.1, 2026-01-28 (Hot fix)
 - Fix bug with equipment modality type selection
