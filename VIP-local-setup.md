@@ -297,18 +297,18 @@ Now, you have to import it into the VIP environment:
 - 2. Move to a 'relevant' path
 - 3. Import the boutique.json
 - 4. Open the application importer
-<img width="1785" height="957" alt="image" src="https://github.com/user-attachments/assets/993a6336-82f6-464f-a608-aff3c8b07c5f" />
+<img alt="image" src="https://github.com/user-attachments/assets/993a6336-82f6-464f-a608-aff3c8b07c5f" />
 
 Then:
 - 1. Use it in the application importer
 - 2. Import it
 - 3. Once the pipeline is loaded, click on the 'Create application' button at the left of the screen
-<img width="438" height="277" alt="image" src="https://github.com/user-attachments/assets/f35fd864-d57b-49d0-a748-c88549ea0066" />
+<img alt="image" src="https://github.com/user-attachments/assets/f35fd864-d57b-49d0-a748-c88549ea0066" />
 
 Finally, you have to allow your user to use it:
 - 0. Click on the application icon at the left of the application importer
 - 1. Edit the newly imported pipeline
 - 2. Select the group your account is part of 
-<img width="1911" height="752" alt="image" src="https://github.com/user-attachments/assets/0bcd4ca8-d191-4026-99eb-bf3e4fa9705e" />
+<img alt="image" src="https://github.com/user-attachments/assets/0bcd4ca8-d191-4026-99eb-bf3e4fa9705e" />
 
 And that's it, you have now access to it from Shanoir !
