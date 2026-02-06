@@ -229,7 +229,6 @@ Then add "vip:" in the "volumes:" part at the bottom to create a permanent vip v
       target: vip
     volumes:
       - [path/to/some/work/directories]/VIP/vipvolume/outputs:/vip/storage/outputs
-      - [path/to/some/work/directories]/VIP/vipvolume/inputs:/vip/storage/workflows/SharedData/groups/local/inputs
       - [path/to/some/work/directories]/VIP/vipvolume/boutiques:/vip/storage/workflows/SharedData/groups/local/boutiques
       - certificate-share-data:/usr/share/pki/ca-trust-source/anchors:ro
     stdin_open: true
@@ -258,4 +257,58 @@ INSERT INTO VIPExternalPlatforms
 ```  
 3. Modify the unique user present in VIPUsers table according to your Shanoir information (mail address must be synchronized). Your initial password is "admin", feel free to change it.
 
+## Set up a VIP pipeline
 
+All you need is a boutique.json file, which describe the pre and post operations to realize for a pipeline (input/output management, command to launch, etc ...)
+
+Here is a fake one, which is not running any process, but simulating an execution from the shanoir POV : 
+<details>
+<summary><i><b>boutique.json</b></i></summary>
+
+``` json
+{
+  "name": "Fake-SIMS",
+  "tool-version": "1",
+  "author": "Shanoir",
+  "description": "Sleep 30",
+  "command-line": "echo '--------------ls -l ../------------' && echo [INPUT] && sleep 30 && cp -r /vip/storage/outputs output_folder && tar -cvzf [OUTPUT_FILE] output_folder",
+  "schema-version": "0.5",
+  "inputs": [{
+    "id": "dicom_archive",
+    "name": "Dicom Archive",
+    "type": "File",
+    "description": "Dicom ZIP including json listing",
+    "value-key": "[INPUT]"
+  }
+],
+  "output-files": [{
+  "description" : "Tarball containing outputs.",
+  "id" : "outarchive",
+  "name" : "Output archive",
+  "path-template": "tarball_output.tgz",
+  "value-key": "[OUTPUT_FILE]"
+}]
+}
+```
+</details>
+
+Now, you have to import it into the VIP environment: 
+- 1. Open the 'File transfer' windows (at the bottom)
+- 2. Move to a 'relevant' path
+- 3. Import the boutique.json
+- 4. Open the application importer
+<img width="1785" height="957" alt="image" src="https://github.com/user-attachments/assets/993a6336-82f6-464f-a608-aff3c8b07c5f" />
+
+Then:
+- 1. Use it in the application importer
+- 2. Import it
+- 3. Once the pipeline is loaded, click on the 'Create application' button at the left of the screen
+<img width="438" height="277" alt="image" src="https://github.com/user-attachments/assets/f35fd864-d57b-49d0-a748-c88549ea0066" />
+
+Finally, you have to allow your user to use it:
+- 0. Click on the application icon at the left of the application importer
+- 1. Edit the newly imported pipeline
+- 2. Select the group your account is part of 
+<img width="1911" height="752" alt="image" src="https://github.com/user-attachments/assets/0bcd4ca8-d191-4026-99eb-bf3e4fa9705e" />
+
+And that's it, you have now access to it from Shanoir !
