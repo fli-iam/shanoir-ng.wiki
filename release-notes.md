@@ -1,8 +1,8 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.9.2?, 2026-01-xx (Feature release) **UPCOMING**
-- Roadmap: **Security: CSP-header fix**
+## Release Notes v2.9.2, 2026-02-09
+- Roadmap: **Security: Add HTTP CSP-header**
 - OHIF viewer upgrade: much **better segmentation tooling** within OHIF v3.11.0
 - Security/Keycloak: option to active 2-Factor-Authentication (disabled by default).
 So now the shanoir-theme is ready for 2-Factor-Auth with OTP.
