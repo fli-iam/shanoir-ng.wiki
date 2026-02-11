@@ -210,10 +210,13 @@ exec su vip -c 'TINI_SUBREAPER=TRUE /usr/bin/tini -- sh -c "./vipdocker.sh boot"
 For the docker-compose-vip.yml, first modify the datasets microservice by replacing :
 - VIP_URL_SCHEME
 - VIP_URL_HOST
+- VIP_CLIENT_SECRET
 
 With : 
 - VIP_URL_SCHEME=http
 - VIP_URL_HOST=vip:8080
+- VIP_CLIENT_SECRET=jH6XDA5L5cC2znVaQYrp25A2IIOIaYxM (only if you have one, visible in the keycloak local -> shanoir-ng realms -> clients -> service-account -> credentials -> secret) 
+
 
 Then add "vip:" in the "volumes:" part at the bottom to create a permanent vip volume, then add: 
 
