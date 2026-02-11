@@ -244,20 +244,38 @@ Then add "vip:" in the "volumes:" part at the bottom to create a permanent vip v
 ```
 </details>
 
+To finish, ensure that in keycloak -> shanoir-ng-realms -> clients -> service-account -> Service account roles -> service-account-service-account -> email = vip-service-account@inria.fr.
+
 ## VIP configuration
 
 Now that your VIP container is running, you have to configure it. You can find an additional doc from VIP [here](https://github.com/virtual-imaging-platform/VIP-portal/wiki/External-platforms).
 
 1. Connect to the VIP DB with "./mariadb/bin/mariadb vip" from /vip.
-2. Run that command : 
-```
+2. Run those commands : 
+
+<details>
+<summary><i><b>SQL commands</b></i></summary>
+
+```SQL
 INSERT INTO VIPExternalPlatforms
     (identifier, type, description, url, upload_url, keycloak_client_id, refresh_token_url)
     VALUES
     ('local', 'SHANOIR', 'Shanoir local',
      'https://shanoir-ng-nginx/shanoir-ng/datasets/carmin-data/path', 'https://shanoir-ng-nginx/shanoir-ng/import/carmin-data/ ', 'shanoir-uploader',
      'https://shanoir-ng-nginx/auth/realms/shanoir-ng/protocol/openid-connect/token');
+
+INSERT INTO VIPUsers
+    (email, next_email, pass, first_name, last_name, institution, code, confirmed, folder, session, registration, last_login, level, country_code, max_simulations, termsUse, lastUpdatePublications, failed_authentications, account_locked, apikey)
+    VALUES
+    ('vip-service-account@inria.fr', NULL, '21232f297a57a5a743894a0e4a801fc3', 'vip', 'piv', 'inria', '1b72bee1-daae-4667-8651-78a611b2393c', 1, 'vip_piv', '969c7203-61ad-4e07-a73d-1481da86b572', '2026-02-11 13:35:02', '2026-02-11 13:35:02', 'Administrator', 'fr', 1, '2026-02-11 13:35:02', '2026-02-11 13:35:02', 0, 0, NULL);
+
+INSERT INTO VIPUsersGroups
+    (email, groupname, role)
+    VALUES
+    ('vip-service-account@inria.fr','g1','Admin');
 ```  
+</details>
+
 3. Modify the unique user present in VIPUsers table according to your Shanoir information (mail address must be synchronized). Your initial password is "admin", feel free to change it.
 
 ## Set up a VIP pipeline
