@@ -261,7 +261,7 @@ INSERT INTO VIPExternalPlatforms
     (identifier, type, description, url, upload_url, keycloak_client_id, refresh_token_url)
     VALUES
     ('local', 'SHANOIR', 'Shanoir local',
-     'https://shanoir-ng-nginx/shanoir-ng/datasets/carmin-data/path', 'https://shanoir-ng-nginx/shanoir-ng/import/carmin-data/ ', 'shanoir-uploader',
+     'https://shanoir-ng-nginx/shanoir-ng/datasets/carmin-data/path', 'https://shanoir-ng-nginx/shanoir-ng/import/carmin-data/', 'shanoir-uploader',
      'https://shanoir-ng-nginx/auth/realms/shanoir-ng/protocol/openid-connect/token');
 
 INSERT INTO VIPUsers
