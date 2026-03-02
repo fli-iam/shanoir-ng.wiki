@@ -1,6 +1,14 @@
 # Release notes
 (put latest release always on top of the page)
 
+## Release Notes v2.9.3, 2026-02-09
+- bug fixes
+- performance improvements
+- dataset handling optimization
+- MR processing optimization
+- statistics computation optimization.
+- Prepa MR-004 and copy datasets fix
+
 ## Release Notes v2.9.2, 2026-02-09
 - Roadmap: **Security: Add HTTP CSP-header**
 - OHIF viewer upgrade: much **better segmentation tooling** within OHIF v3.11.0
