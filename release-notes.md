@@ -2,12 +2,20 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.9.3, 2026-02-09
-- bug fixes
-- performance improvements
-- dataset handling optimization
-- MR processing optimization
-- statistics computation optimization.
-- Prepa MR-004 and copy datasets fix
+- Performance improvements in STOW-RS and PACS communication.
+- Fix for STOW-RS issue with subject replication.
+- Fixed reconstructed series missing in SHUP.
+- Security and authentication fixes, including Keycloak 2FA QR code display.
+- Improved handling of metadata in DICOM-web.
+- Fixes related to ImageOrientationPatient and tag structures.
+- Enhanced robustness in acquisition and dataset import workflows.
+- Improvements in statistics computation, including overall statistics and automatic execution at startup.
+- Optimized recognition of parallel acquisition techniques.
+- Fixed issues when retrieving public studies before statistics computation.
+- Frontend and dependency updates.
+
+**db-changes to apply**:
+- docker-compose/database/5_add_computeOverallStatistics_procedure.sql
 
 ## Release Notes v2.9.2, 2026-02-09
 - Roadmap: **Security: Add HTTP CSP-header**
