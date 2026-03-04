@@ -15,7 +15,7 @@
 - Frontend and dependency updates.
 
 **db-changes to apply**:
-- docker-compose/database/5_add_computeOverallStatistics_procedure.sql
+- docker-compose/database/5_add_computeOverallStatistics_procedure.sql (only if not done with previous release)
 
 ## Release Notes v2.9.2, 2026-02-09
 - Roadmap: **Security: Add HTTP CSP-header**
