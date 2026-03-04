@@ -1,7 +1,7 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.9.3, 2026-02-09
+## Release Notes v2.9.3, 2026-03-04
 - Performance improvements in STOW-RS and PACS communication.
 - Fix for STOW-RS issue with subject replication.
 - Fixed reconstructed series missing in SHUP.
