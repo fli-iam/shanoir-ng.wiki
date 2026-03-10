@@ -2,7 +2,8 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.9.4?, 2026-03-xx (UPCOMING)
-- Roadmap 2026/Q1+Q2: Study draft feature
+- Roadmap 2026/Q1+Q2: **Study draft feature**
+
 **db-changes to apply**:
 - docker-compose/database/db-changes/studies/0028_add_study_draft.sql
 - docker-compose/database/db-changes/studies/0029_create_study_extra_details.sql
