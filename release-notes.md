@@ -4,8 +4,9 @@
 ## Release Notes v2.9.4?, 2026-03-xx (UPCOMING)
 - Roadmap 2026/Q1+Q2: Study draft feature
 **db-changes to apply**:
-
-
+- docker-compose/database/db-changes/studies/0028_add_study_draft.sql
+- docker-compose/database/db-changes/studies/0029_create_study_extra_details.sql
+- docker-compose/database/db-changes/datasets/0064_add_study_draft.sql
 
 ## Release Notes v2.9.3, 2026-03-04
 - Performance improvements in STOW-RS and PACS communication.
