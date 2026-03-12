@@ -252,7 +252,8 @@ Now that your VIP container is running, you have to configure it. You can find a
 
 1. Get a bash of the VIP container with "docker exec -it vip bash"
 2. Connect to the VIP DB with "./mariadb/bin/mariadb vip" from /vip.
-3. Run those commands : 
+3. Modify the unique user present in VIPUsers table according to your Shanoir information (mail address must be synchronized). Your initial password is "admin", feel free to change it.
+4. Run those commands : 
 
 <details>
 <summary><i><b>SQL commands</b></i></summary>
@@ -277,7 +278,6 @@ INSERT INTO VIPUsersGroups
 ```  
 </details>
 
-3. Modify the unique user present in VIPUsers table according to your Shanoir information (mail address must be synchronized). Your initial password is "admin", feel free to change it.
 
 ## Set up a VIP pipeline
 
