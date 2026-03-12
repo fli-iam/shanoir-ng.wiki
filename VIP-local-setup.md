@@ -250,8 +250,9 @@ To finish, ensure that in keycloak -> shanoir-ng-realms -> clients -> service-ac
 
 Now that your VIP container is running, you have to configure it. You can find an additional doc from VIP [here](https://github.com/virtual-imaging-platform/VIP-portal/wiki/External-platforms).
 
-1. Connect to the VIP DB with "./mariadb/bin/mariadb vip" from /vip.
-2. Run those commands : 
+1. Get a bash of the VIP container with "docker exec -it vip bash"
+2. Connect to the VIP DB with "./mariadb/bin/mariadb vip" from /vip.
+3. Run those commands : 
 
 <details>
 <summary><i><b>SQL commands</b></i></summary>
