@@ -7,6 +7,7 @@
 **db-changes to apply**:
 - docker-compose/database/db-changes/studies/0028_add_study_draft.sql
 - docker-compose/database/db-changes/studies/0029_create_study_extra_details.sql
+- docker-compose/database/db-changes/studies/0030_add_start_end_date_to_studies.sql
 - docker-compose/database/db-changes/datasets/0064_add_study_draft.sql
 
 ## Release Notes v2.9.3, 2026-03-04
