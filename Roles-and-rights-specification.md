@@ -20,6 +20,7 @@ In order to interact with a study, a user must be a member of it. His membership
 * **CAN_DOWNLOAD** : The member can download data from this study.
 * **CAN_IMPORT** : The member can import data in this study. Must come with CAN_SEE_ALL otherwise the user cannot see the data he has imported.
 * **CAN_ADMINISTRATE** : The member can edit the study's parameters, the study's members and their rights and protocol files for this study.
+* **CAN_EXECUTE** : The member can launch vip executions with this data as input
 
 In case a study requires a data user agreement (DUA), each member of the study will have to accept the DUA
 first, before getting access to the data and using their rights below. For this reason StudyUser (the membership table in edit study)
@@ -42,6 +43,7 @@ Note : The Shanoir UI may check automatically some rights when selecting certain
 | CAN_DOWNLOAD                   |   x    |   x    |   x    |
 | CAN_IMPORT                     |   x    |   x    |   x    |
 | CAN_ADMINISTRATE               |   x    |   x    |   x    |
+| CAN_EXECUTE                    |   x    |   x    |   x    |
 
 
 ## Synthesis table
@@ -56,7 +58,8 @@ We assume that an ADMIN has every right
 |                  |                   |                                          |                                            |
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL                                |
 |     DATASET      | Download          | CAN_DOWNLOAD                             | CAN_DOWNLOAD                               |
-|                  | Delete all NIfTIs | ✗                                        | ✗                                           |
+|                  | Delete all NIfTIs | ✗                                        | ✗                                          |
+|                  |                   |                                          |                                            |
 |   DATASET ACQ    | Create (ds acq)   | CAN_IMPORT                               | CAN_IMPORT                                 |
 |                  | Execute a pipeline| ✗                                        | CAN_ADMINISTRATE                           | 
 |                  | Edit / Delete     | ✗                                        | CAN_ADMINISTRATE                           | 
@@ -101,5 +104,5 @@ We assume that an ADMIN has every right
 |                  |                   |                                          |                                            |
 | NIFTI CONVERTER  | View              | ✔                                        | ✔                                          |
 |                  |                   |                                          |                                            |
-|  VIP EXECUTION   | View pipelines    | ✗                                        | ✔                                          |
-|                  | Create executions | ✗                                        | ✔                                          |
+|  VIP EXECUTION   | View pipelines    | ✗                                        | CAN_EXECUTE                                |
+|                  | Create executions | ✗                                        | CAN_EXECUTE                                |
