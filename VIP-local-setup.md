@@ -57,7 +57,7 @@ For the /docker-compose/vip directory, create:
 </details>
 -A file named vip.conf, and fill it with: 
 <details>
-<summary><i><b>vip.conf code</b></i></summary>
+<summary><i><b>vip.conf</b></i></summary>
 
 ```
 # This is a template for the vip.conf file. This should be changed for any new vip installation
@@ -191,7 +191,7 @@ shanoir.host.ip=127.0.0.1
 </details>
 -A file named entrypoint, and fill it with :  
 <details>
-<summary><i><b>entrypoint code</b></i></summary>
+<summary><i><b>entrypoint</b></i></summary>
 
 ``` bash
 #!/bin/bash
@@ -221,7 +221,7 @@ With :
 Then add "vip:" in the "volumes:" part at the bottom to create a permanent vip volume, then add: 
 
 <details>
-<summary><i><b>docker-compose-vip.yml code</b></i></summary>
+<summary><i><b>docker-compose-vip.yml</b></i></summary>
 
 ``` yml
   vip:
