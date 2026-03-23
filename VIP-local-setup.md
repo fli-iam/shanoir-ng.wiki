@@ -16,7 +16,7 @@ Create those files, you can add all of them in the .gitignore:
 For the Dockerfile.vip, copy: 
 
 <details>
-<summary><i><b>Dockerfile.vip code</b></i></summary>
+<summary><i><b>Dockerfile.vip</b></i></summary>
 
 ``` Dockerfile
 ################ VIP ###############################################################
@@ -27,7 +27,7 @@ COPY --link --chmod=0777 vip/entrypoint /usr/bin/
 
 COPY --link vip/vip-oidc.json /vip/.vip/vip-oidc.json
 COPY --link vip/vip.conf /vip/.vip/vip.conf
-#COPY --link vip/vipdocker.sh /vip/vipdocker.sh
+
 
 RUN mv /vip/storage/workflows/SharedData/groups/g1 /vip/storage/workflows/SharedData/groups/local
 RUN mkdir /vip/storage/workflows/SharedData/groups/local/boutiques && mkdir /vip/storage/workflows/SharedData/groups/local/inputs
