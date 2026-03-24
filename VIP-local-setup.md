@@ -329,7 +329,7 @@ Then:
 <img alt="image" src="https://github.com/user-attachments/assets/f35fd864-d57b-49d0-a748-c88549ea0066" />
 
 Finally, you have to allow your user to use it:
-- 0. Click on the application icon at the left of the application importer
+- 0. Go back to home page, and click on the "application" menu at the right of the application importer
 - 1. Edit the newly imported pipeline
 - 2. Select the group your account is part of 
 <img alt="image" src="https://github.com/user-attachments/assets/0bcd4ca8-d191-4026-99eb-bf3e4fa9705e" />
