@@ -1,8 +1,20 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.9.4?, 2026-03-xx (UPCOMING)
+## Release Notes v2.10.1, 2026-04-xx (UPCOMING)
+
+## Release Notes v2.10.0, 2026-03-24
 - Roadmap 2026/Q1+Q2: **Study draft feature**
+- Studies are now draft by default and are created once a ROLE_ADMIN user validates them.
+- The study card rule copy and import rules functionalities are restored.
+- Unthread VIP execution monitoring.
+- Fixing a bug blocking the download of DICOM series exceeding a certain size.
+- Fixing a bug in ShanoirUploader when trying to mass import from excel file on a study with study card set to “mandatory”.
+- New “check for updates” feature in ShanoirUploader.
+- Splitting of database container into database and migrations.
+- SQL query optimization, particularly used in a mass processing context.
+- createExecutionMonitoring right removing to allow every role to run executions.
+- output_extraction can now be based on dataset criteria, not only processing criteria.
 
 **db-changes to apply**:
 - docker-compose/database/db-changes/studies/0028_add_study_draft.sql
