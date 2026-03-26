@@ -1,6 +1,6 @@
 # VIP local setup
 
-That paper explains how to setup VIP in a local environnement, and how to connect the VIP instance to the local Shanoir.
+That paper explains how to setup VIP in a local environnement, and how to connect the VIP instance to the local Shanoir. Please be really carefull to ALL lines in this doc.
 
 ## VIP installation
 
