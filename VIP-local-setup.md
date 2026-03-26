@@ -245,7 +245,10 @@ Then add "vip:" in the "volumes:" part at the bottom to create a permanent vip v
 ```
 </details>
 
-To finish, ensure that in keycloak -> shanoir-ng-realms -> clients -> service-account -> Service account roles -> service-account-service-account -> email = vip-service-account@inria.fr.
+To finish, some things for Keycloak: 
+- Create a role called 'Service' in keycloak -> shanoir-ng-realms -> realm roles
+- ensure that in keycloak -> shanoir-ng-realms -> clients -> service-account -> Service account roles -> service-account-service-account -> email = vip-service-account@inria.fr.
+- Give 'Service' role to service-account-service-account by following path : keycloak -> shanoir-ng-realms -> clients -> service-account -> Service account roles -> service-account-service-account -> role mapping
 
 ## VIP configuration
 
