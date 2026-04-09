@@ -1,6 +1,14 @@
 :warning: Disclaimers :warning:
 We do not take any responsibility on any data loss with the below recommendations!
 
+# Type of files (persistent and temporary)
+## MS Studies - persistent
+- Study files (protocol, zip) (table protocol_file_path)
+- Data use agreement (.pdf) (table data_user_agreement_file)
+Either in /var/studies-data or in studies S3 bucket.
+## MS Studies - temporary
+- BIDS tree (on-the-fly) in /var/bids-data
+
 # File-system or S3
 
 Shanoir offers the possibility to store your persistent data either with a **file-system**
