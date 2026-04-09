@@ -13,8 +13,8 @@ Either in /var/studies-data or in studies S3 bucket.
 ## MS Datasets - persistent
 - Examination files, named extra-data (contains either clinical or preclinical extra-data, e.g. Bruker zip archive) (table extra_data_file_path)
 Either in /var/datasets-data or in datasets S3 bucket.
-### Dataset files (table dataset_file): MOST IMPORTANT: contains links to DICOM files in dcm4chee-arc
-or to BIDS files (NIfTI format)
+### Dataset files (table dataset_file)
+MOST IMPORTANT: contains links to DICOM files in dcm4chee-arc or to BIDS files (NIfTI format)
 - http://pacs (DICOM), either WADO-URI or WADO-RS format, dcm4chee-arc itself stores either in file-system or S3
 - file:///var-datasets/... (old NIfTI files)
 - s3:///datasets/... (when using S3 storage), other than DICOM, e.g. BIDS imported NIfTI files
