@@ -63,10 +63,11 @@ that are big (NIfTI and DICOM files). _studies-data_ and _extra-data_ contain th
 We are in the order of 10 gigabytes for studies-data. extra-data is almost empty so we did not deport it.
 
 # S3
-Switch SHANOIR_STORAGE_TYPE from "file-system" to "**s3**" and complete the properties for your
+Switch **SHANOIR_STORAGE_TYPE** from "file-system" to "**s3**" and complete the properties for your
 S3 endpoint.
 
 ## Configuration (docker-compose), edit .env
+Please edit the file .env at the top level of the shanoir-ng code repository to switch to s3.
 
 * SHANOIR_STORAGE_TYPE=s3
 * S3_ENDPOINT=your-endpoint
