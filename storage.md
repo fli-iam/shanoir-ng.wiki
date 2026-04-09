@@ -4,7 +4,7 @@ We do not take any responsibility on any data loss with the below recommendation
 # File-system or S3
 
 Shanoir offers the possibility to store your persistent data either with a **file-system**
-approach (standard) or a **s3** (Amazon Simple Storage Service) approach (to configure).
+approach (standard) or a **S3** (Amazon Simple Storage Service) approach (to configure).
 In general, **temporary files** like the DICOM files used during the import or on-the-fly
 converted NIfTI files are **NOT** considered as persistent storage and remain managed in the
 file-system, mostly in a /tmp folder/named volume, that exists for this specific reason and
@@ -12,7 +12,8 @@ that is shared between multiple microservices to give shared file-system based a
 Depending libraries, we use e.g. for DICOMDIR generation or BIDS validation, still use a
 file-system based approach and we did not want to re-implement them again, at least not now.
 
-
+# File-system
+Do nothing, works out of the box.
 
 By default, as adapted for developer environment, and not for production environment,
 where we want to persist all our data storage in Shanoir long time, Shanoir stores its content
@@ -60,3 +61,16 @@ In our config the volumes **datasets-data**, **dcm4chee-arc-storage-data** and *
 The other volumes are local to the VM. In terms of volume, it is mainly the first two (datasets-data, dcm4chee-arc-storage-data)
 that are big (NIfTI and DICOM files). _studies-data_ and _extra-data_ contain the additional files attached to studies or datasets.
 We are in the order of 10 gigabytes for studies-data. extra-data is almost empty so we did not deport it.
+
+# S3
+Switch SHANOIR_STORAGE_TYPE from "file-system" to "**s3**" and complete the properties for your
+S3 endpoint.
+
+## Configuration (docker-compose), edit .env
+
+* SHANOIR_STORAGE_TYPE=s3
+* S3_ENDPOINT=your-endpoint
+* S3_REGION=your-region
+* S3_ACCESS_KEY_ID=your-access-key
+* S3_SECRET_ACCESS_KEY=your-secret-access-key
+
