@@ -9,7 +9,7 @@ In general, **temporary files** like the DICOM files used during the import or o
 converted NIfTI files are **NOT** considered as persistent storage and remain managed in the
 file-system, mostly in a /tmp folder/named volume, that exists for this specific reason and
 that is shared between multiple microservices to give shared file-system based access.
-Depending libraries we use e.g. for DICOMDIR generation or BIDS validation still use a
+Depending libraries, we use e.g. for DICOMDIR generation or BIDS validation, still use a
 file-system based approach and we did not want to re-implement them again, at least not now.
 
 
