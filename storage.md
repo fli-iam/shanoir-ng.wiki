@@ -7,7 +7,7 @@ We do not take any responsibility on any data loss with the below recommendation
 - Data use agreement (.pdf) (table data_user_agreement_file)
 Either in /var/studies-data or in studies S3 bucket.
 ## MS Studies - temporary
-- BIDS tree (on-the-fly) in /var/bids-data
+- BIDS tree (on-the-fly) in /var/bids-data (used by MS Datasets as well to mutually complete meta-data)
 
 # File-system or S3
 
