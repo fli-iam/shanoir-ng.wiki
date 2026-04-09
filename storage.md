@@ -2,12 +2,20 @@
 We do not take any responsibility on any data loss with the below recommendations!
 
 # Type of files (persistent and temporary)
+
 ## MS Studies - persistent
 - Study files (protocol, zip) (table protocol_file_path)
 - Data use agreement (.pdf) (table data_user_agreement_file)
 Either in /var/studies-data or in studies S3 bucket.
 ## MS Studies - temporary
 - BIDS tree (on-the-fly) in /var/bids-data (used by MS Datasets as well to mutually complete meta-data)
+
+## MS Datasets - persistent
+- Examination files, named extra-data (contains either clinical or preclinical extra-data, e.g. Bruker zip archive) (table extra_data_file_path)
+Either in /var/datasets-data or in datasets S3 bucket.
+## MS Datasets - temporary
+- BIDS tree (on-the-fly) in /var/bids-data (used by MS Studies as well to mutually complete meta-data)
+
 
 # File-system or S3
 
