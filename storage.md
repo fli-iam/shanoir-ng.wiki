@@ -1,6 +1,19 @@
 :warning: Disclaimers :warning:
 We do not take any responsibility on any data loss with the below recommendations!
 
+# File-system or S3
+
+Shanoir offers the possibility to store your persistent data either with a **file-system**
+approach (standard) or a **s3** (Amazon Simple Storage Service) approach (to configure).
+In general, **temporary files** like the DICOM files used during the import or on-the-fly
+converted NIfTI files are **NOT** considered as persistent storage and remain managed in the
+file-system, mostly in a /tmp folder/named volume, that exists for this specific reason and
+that is shared between multiple microservices to give shared file-system based access.
+Depending libraries we use e.g. for DICOMDIR generation or BIDS validation still use a
+file-system based approach and we did not want to re-implement them again, at least not now.
+
+
+
 By default, as adapted for developer environment, and not for production environment,
 where we want to persist all our data storage in Shanoir long time, Shanoir stores its content
 in **Named Volumes**, that are part of the local Docker Engine and Docker is taking care
