@@ -98,8 +98,8 @@ Please edit the file .env at the top level of the shanoir-ng code repository to 
 * S3_SECRET_ACCESS_KEY=your-secret-access-key
 
 # Migration steps (coming with S3 extension)
-## Named volume extra-data removed
-## Named volume preclinical-data added
+### Named volume extra-data removed
+### Named volume preclinical-data added
 
 
 :warning: Disclaimers :warning:
