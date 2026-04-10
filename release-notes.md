@@ -2,6 +2,8 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.10.1, 2026-04-xx (UPCOMING)
+- Roadmap 2026/Q1+Q2: **MR-004 feature**
+- Fix for OHIF segmentation feature: AI inference
 
 ## Release Notes v2.10.0, 2026-03-24
 - Roadmap 2026/Q1+Q2: **Study draft feature**
