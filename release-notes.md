@@ -4,7 +4,7 @@
 ## Release Notes v2.10.1, 2026-04-xx (UPCOMING)
 - Roadmap 2026/Q1+Q2: **MR-004 feature**
 - Roadmap 2026/Q1+Q2: **Data reuse agreement**
-- Fix for OHIF segmentation feature: AI inference
+- Fix OHIF AI segmentation: configure onnxruntime-web wasmPaths
 
 **db-changes to apply (folder has now changed with new mechanism)**:
 - docker-compose/database-migrations/db-changes/datasets/0065_create_table_sr_dataset.sql
