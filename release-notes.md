@@ -3,7 +3,7 @@
 
 ## Release Notes v2.10.1, 2026-04-xx (UPCOMING)
 - Roadmap 2026/Q1+Q2: **MR-004 feature**
-- Roadmap 2026/Q1+Q2: **Data reuse agreement**
+- Roadmap 2026/Q1+Q2: **Data reuse agreement feature**
 - Fix OHIF AI segmentation: configure onnxruntime-web wasmPaths
 
 **db-changes to apply (folder has now changed with new mechanism)**:
