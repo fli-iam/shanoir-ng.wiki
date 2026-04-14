@@ -100,7 +100,10 @@ Please edit the file .env at the top level of the shanoir-ng code repository to 
 # Migration steps (coming with S3 extension)
 ### Named volume extra-data removed
 ### Named volume preclinical-data added
-
+### Named volume bids-data added (temporarily)
+This volume is used to generate a BIDS-tree from the existing data already in Shanoir.
+MS Datasets is the domain owner of this and delegates the subject-specific information
+to MS Studies, that is why both require access to the bids-data folder.
 
 :warning: Disclaimers :warning:
 We do not take any responsibility on any data loss with the below recommendations!
