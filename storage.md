@@ -22,6 +22,8 @@ MOST IMPORTANT: contains links to DICOM files in dcm4chee-arc or to BIDS files (
 ## MS Datasets - temporary
 - BIDS tree (on-the-fly) in /var/bids-data (used by MS Studies as well to mutually complete meta-data)
 
+## MS Preclinical - persistent
+## MS Preclinical - temporary
 
 # File-system or S3
 
