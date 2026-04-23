@@ -234,7 +234,7 @@ Then add "vip:" in the "volumes:" part at the bottom to create a permanent vip v
       - [path/to/some/work/directories]/VIP/vipvolume/outputs:/vip/storage/outputs
       - [path/to/some/work/directories]/VIP/vipvolume/boutiques:/vip/storage/workflows/SharedData/groups/local/boutiques
       - certificate-share-data:/usr/share/pki/ca-trust-source/anchors:ro
-      - vip:/vip  # Use the named volume
+      - vip:/vip/storage  # Use the named volume
     stdin_open: true
     tty: true
     networks:
