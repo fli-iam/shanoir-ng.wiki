@@ -311,7 +311,7 @@ Here is a fake one, which is not running any process, but simulating an executio
   "description" : "Tarball containing outputs.",
   "id" : "outarchive",
   "name" : "Output archive",
-  "path-template": "[PMAP_ARCHIVE]_output.tgz",
+  "path-template": "[INPUT]_output.tgz",
   "path-template-stripped-extensions": [".zip"],
   "value-key": "[OUTPUT_FILE]"
 }]
