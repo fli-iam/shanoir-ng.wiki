@@ -27,6 +27,9 @@ MOST IMPORTANT: contains links to DICOM files in dcm4chee-arc or to BIDS files (
 ## MS Preclinical - persistent
 ## MS Preclinical - temporary
 
+## MS bids-validator - temporary
+- BIDS tree (on-the-fly) in /var/bids-data to validate the generated BIDS tree
+
 # File-system or S3
 
 Shanoir offers the possibility to store your persistent data either with a **file-system**
