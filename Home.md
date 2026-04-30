@@ -152,8 +152,8 @@ We can redeploy on qualif:
 - https://shanoir-qualif.irisa.fr/auth/admin
 
 ### smtpsink
-dk shell neurinfo-qualif-smtpsink
-dk shell neurinfo-qualif-smtpsink cd /vol/rw/new
+- dk shell neurinfo-qualif-smtpsink
+- cd /vol/rw/new
 
 
 ### Solr
