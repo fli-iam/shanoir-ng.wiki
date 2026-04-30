@@ -12,6 +12,7 @@
 - docker-compose/database-migrations/db-changes/datasets/0065_create_table_sr_dataset.sql
 - docker-compose/database-migrations/db-changes/datasets/0065_subject_id.sql
 - docker-compose/database-migrations/db-changes/datasets/0066_add_data_reuse_agreement_for_exam.sql
+- docker-compose/database-migrations/db-changes/datasets/0067_add_statistics_procedure.sql
 
 ## Release Notes v2.10.0, 2026-03-24
 - Roadmap 2026/Q1+Q2: **Study draft feature**
