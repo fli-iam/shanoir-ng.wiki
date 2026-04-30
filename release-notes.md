@@ -6,6 +6,8 @@
 - Roadmap 2026/Q1+Q2: **Data reuse agreement feature**
 - Fix OHIF AI segmentation: configure onnxruntime-web wasmPaths
 
+**schema.xml (Solr search index): new field added dataReuseAgreement**
+
 **db-changes to apply (folder has now changed with new mechanism)**:
 - docker-compose/database-migrations/db-changes/datasets/0065_create_table_sr_dataset.sql
 - docker-compose/database-migrations/db-changes/datasets/0065_subject_id.sql
