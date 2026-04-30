@@ -151,6 +151,11 @@ We can redeploy on qualif:
 - Logs: /var/log/dk/qualif/shanoir-ng
 - https://shanoir-qualif.irisa.fr/auth/admin
 
+### smtpsink
+dk shell neurinfo-qualif-smtpsink
+dk shell neurinfo-qualif-smtpsink cd /vol/rw/new
+
+
 ### Solr
 * [Add a Solr facet](https://github.com/fli-iam/shanoir-ng/wiki/Add-a-new-Solr-search-facet)
 
