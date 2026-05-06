@@ -4,7 +4,7 @@
 ## Release Notes v2.11.0?, 2026-05-12 (UPCOMING)
 - Roadmap 2026/Q1+Q2: **MR-004 feature**
 - Roadmap 2026/Q1+Q2: **Data reuse agreement feature**
-- Roadmap 2026/Q1+Q2: **BIDS-Validator feature**
+- Roadmap 2026/Q1+Q2: **BIDS validator feature**
 - Database migration: **MySQL 5.7 to MariaDB 11.4 LTS**
 - Fix OHIF AI segmentation: configure onnxruntime-web wasmPaths
 
