@@ -34,6 +34,7 @@ Here is a listing of all the columns and their use:
 - VERIFICATION_PATIENT_BIRTHNAME : 
 - VERIFICATION_PATIENT_BIRTHDATE : 
 - SHANOIR_STUDY_CARD_NAME : Shanoir study card name that will be used by default if another study card with adapted equipment is not found.
+- SHANOIR_CENTER_ID : In case: no study card set or study configured without study card, always create a new examination, based on this center. Attention: center must be added to study already!
 - SHANOIR_SUBJECT_NAME : The name of the subject that will be created in Shanoir. it must be unique, and it is pertinent to add the study name.
 - SHANOIR_EXAM_COMMENT : Shanoir examination comment, can be set to null.
 
