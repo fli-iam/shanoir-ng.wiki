@@ -1,18 +1,20 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.10.1, 2026-04-xx (UPCOMING)
+## Release Notes v2.11.0?, 2026-05-12 (UPCOMING)
 - Roadmap 2026/Q1+Q2: **MR-004 feature**
 - Roadmap 2026/Q1+Q2: **Data reuse agreement feature**
+- Roadmap 2026/Q1+Q2: **BIDS-Validator feature**
+- Database migration: **MySQL 5.7 to MariaDB 11.4 LTS**
 - Fix OHIF AI segmentation: configure onnxruntime-web wasmPaths
 
 **schema.xml (Solr search index): new field added dataReuseAgreement**
 
 **db-changes to apply (folder has now changed with new mechanism)**:
 - docker-compose/database-migrations/db-changes/datasets/0065_create_table_sr_dataset.sql
-- docker-compose/database-migrations/db-changes/datasets/0065_subject_id.sql
 - docker-compose/database-migrations/db-changes/datasets/0066_add_data_reuse_agreement_for_exam.sql
 - docker-compose/database-migrations/db-changes/datasets/0067_add_statistics_procedure.sql
+- docker-compose/database-migrations/db-changes/datasets/0068_subject_id.sql
 
 ## Release Notes v2.10.0, 2026-03-24
 - Roadmap 2026/Q1+Q2: **Study draft feature**
