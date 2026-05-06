@@ -32,6 +32,7 @@ Voici la liste des colonnes du template et leur signification:
 - VERIFICATION_PATIENT_BIRTHNAME : 
 - VERIFICATION_PATIENT_BIRTHDATE : 
 - SHANOIR_STUDY_CARD_NAME : le nom de la study card Shanoir qui sera utilisée par défaut si une autre study card avec un équipement compatible n'est pas trouvée.
+- SHANOIR_CENTER_ID : Si aucune study card Shanoir n'est définie ou si l'étude est configurée sans study card, créez systématiquement un nouvel examen en vous basant sur ce centre. Attention : le centre doit être préalablement ajouté à l'étude !
 - SHANOIR_SUBJECT_NAME : Le nom du sujet Shanoir qui sera crée. Il doit être unique, et il est pertinent d'y inclure le nom de l'étude.
 - SHANOIR_EXAM_COMMENT : le commentaire d'examen Shanoir, peut être vide.
 
