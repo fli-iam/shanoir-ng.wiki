@@ -2,11 +2,13 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.11.0?, 2026-05-12 (UPCOMING)
-- Roadmap 2026/Q1+Q2: **MR-004 feature**
+- Roadmap 2025/Q3+Q4: **MR-004 feature**
 - Roadmap 2026/Q1+Q2: **Data reuse agreement feature**
-- Roadmap 2026/Q1+Q2: **BIDS validator feature**
+- Roadmap 2025/Q3+Q4: **BIDS validator feature**
+- Roadmap 2026/Q1+Q2: **2FA (OTP) for ShanoirUploader**
 - Database migration: **MySQL 5.7 to MariaDB 11.4 LTS**
 - Fix OHIF AI segmentation: configure onnxruntime-web wasmPaths
+- Keycloak security upgrade: migrate to version 26.2.5
 
 **schema.xml (Solr search index): new field added dataReuseAgreement**
 
