@@ -6,7 +6,7 @@
 - Roadmap 2026/Q1+Q2: **Data reuse agreement feature**
 - Roadmap 2025/Q3+Q4: **BIDS validator feature**
 - Roadmap 2026/Q1+Q2: **2FA (OTP) for ShanoirUploader**
-- Database migration: **MySQL 5.7 to MariaDB 11.4 LTS**
+- Roadmap 2025/Q3+Q4: **MySQL 5.7 to MariaDB 11.4 LTS**
 - Fix OHIF AI segmentation: configure onnxruntime-web wasmPaths
 - Keycloak security upgrade: migrate to version 26.2.5
 - Fix: ShUp: Query PACS: multiple patients, but same PatientID: show studies
