@@ -9,6 +9,7 @@
 - Database migration: **MySQL 5.7 to MariaDB 11.4 LTS**
 - Fix OHIF AI segmentation: configure onnxruntime-web wasmPaths
 - Keycloak security upgrade: migrate to version 26.2.5
+- Fix: ShUp: Query PACS: multiple patients, but same PatientID: show studies
 
 **schema.xml (Solr search index): new field added dataReuseAgreement**
 
