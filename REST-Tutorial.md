@@ -36,13 +36,13 @@ Documentation pages (automatically generated with Springfox) are available for e
 
 Here are the documentation pages for every microservice :
 
-* Studies : https://shanoir.irisa.fr/shanoir-ng/studies/swagger-ui.html
+* Studies : https://shanoir.irisa.fr/shanoir-ng/studies/swagger-ui/index.html
     * Manage studies, subjects, centers, equipments, ...
-* Datasets : https://shanoir.irisa.fr/shanoir-ng/datasets/swagger-ui.html
+* Datasets : https://shanoir.irisa.fr/shanoir-ng/datasets/swagger-ui/index.html
     * Manage datasets, examinations, acquisitions, ...
-* Import : https://shanoir.irisa.fr/shanoir-ng/import/swagger-ui.html
+* Import : https://shanoir.irisa.fr/shanoir-ng/import/swagger-ui/index.html
     * Import datasets
-* Preclinical : https://shanoir.irisa.fr/shanoir-ng/preclinical/swagger-ui.html
+* Preclinical : https://shanoir.irisa.fr/shanoir-ng/preclinical/swagger-ui/index.html
     * Manage animal subject and preclinical related data
 
 # Exemple script
