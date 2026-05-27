@@ -1,18 +1,16 @@
 # Release notes
 (put latest release always on top of the page)
 
-...
-## Release Notes v2.11.2, ????-??-??
+## Release Notes v2.11.3, 2026-05-25
 Multi-job fixes : fixes related to v2.11.
 
-## Release Notes v2.11.2, ????-??-??
+## Release Notes v2.11.2, 2026-05-20
 Multi-job integration : Shanoir can now manages multi-job VIP execution
 
-## Release Notes v2.11.1, ????-??-??
+## Release Notes v2.11.1, 2026-05-13
 Fix Solr indexation : Automatic detection of solr scheme change + autoIndex at start-up
 
-
-## Release Notes v2.11.0?, 2026-05-12
+## Release Notes v2.11.0, 2026-05-12
 - Roadmap 2025/Q3+Q4: **MR-004 feature**
 - Roadmap 2025/Q3+Q4: **BIDS validator feature**
 - Roadmap 2025/Q3+Q4: **MySQL 5.7 to MariaDB 11.4 LTS upgrade**
