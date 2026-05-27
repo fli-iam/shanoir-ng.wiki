@@ -5,7 +5,7 @@
 - Multi-job fixes : fixes related to v2.11.
 
 ## Release Notes v2.11.2, 2026-05-20
-- Multi-job integration : Shanoir can now manages multi-job VIP execution
+- Multi-job integration : Shanoir can now manage multi-job VIP execution
 
 ## Release Notes v2.11.1, 2026-05-13
 - Fix Solr indexation : Automatic detection of solr scheme change + autoIndex at start-up
