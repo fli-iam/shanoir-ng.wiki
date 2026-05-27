@@ -286,6 +286,8 @@ INSERT INTO VIPUsersGroups
 
 ## Set up a VIP pipeline
 
+Now you can access to the local vip with http://localhost:8021/index.html
+
 All you need is a boutique.json file, which describe the pre and post operations to realize for a pipeline (input/output management, command to launch, etc ...)
 
 Here is a fake one, which is not running any process, but simulating an execution from the shanoir POV : 
