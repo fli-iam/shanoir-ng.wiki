@@ -2,10 +2,16 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.11.3, 2026-05-25
-- Multi-job fixes : fixes related to v2.11.
+- Multi-job fixes : fixes related to v2.11.2
+
+**db-changes to apply**:
+- docker-compose/database-migrations/db-changes/datasets/0070_multi_job_fix_for_new_fields.sql
 
 ## Release Notes v2.11.2, 2026-05-20
 - Multi-job integration : Shanoir can now manage multi-job VIP execution
+
+**db-changes to apply**:
+- docker-compose/database-migrations/db-changes/datasets/0069_multi_job_processing_update.sql
 
 ## Release Notes v2.11.1, 2026-05-13
 - Fix Solr indexation : Automatic detection of solr scheme change + autoIndex at start-up
