@@ -3,6 +3,7 @@
 
 ## Release Notes v2.12.0?, 2026-06-?? (UPCOMING)
 - Fix BIDS import examination date from scans.tsv and sessions.tsv
+- Fix(dicomweb): return buffered DICOM body from findInstance
 - S3 storage PR, first draft
 
 ## Release Notes v2.11.4, 2026-06-?? (UPCOMING)
