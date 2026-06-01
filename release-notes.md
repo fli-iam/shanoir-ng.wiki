@@ -2,10 +2,11 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.12.0?, 2026-06-?? (UPCOMING)
+- Roadmap feature: S3 storage PR, first version
 - Fix BIDS import examination date from scans.tsv and sessions.tsv
 - Fix(dicomweb): return buffered DICOM body from findInstance
 - Fix issue#3547: Fix email subject for studies (study draft)
-- S3 storage PR, first draft
+- Feature: ShUp: mass import adding exam comment to check if exam already exists
 
 ## Release Notes v2.11.4, 2026-06-?? (UPCOMING)
 - Align master and production
