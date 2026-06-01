@@ -1,6 +1,13 @@
 # Release notes
 (put latest release always on top of the page)
 
+## Release Notes v2.12.0?, 2026-06-??
+- Fix BIDS import examination date from scans.tsv and sessions.tsv
+- S3 storage PR, first draft
+
+## Release Notes v2.11.4, 2026-06-??
+- Align master and production
+
 ## Release Notes v2.11.3, 2026-05-25
 - Multi-job fixes : fixes related to v2.11.2
 
