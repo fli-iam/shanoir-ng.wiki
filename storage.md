@@ -104,6 +104,14 @@ Please edit the file .env at the top level of the shanoir-ng code repository to 
 * S3_ACCESS_KEY_ID=your-access-key
 * S3_SECRET_ACCESS_KEY=your-secret-access-key
 
+# Developer testing with S3-Ninja
+- Please use the additional docker-compose file "docker-compose-dev-s3.yml"
+- Start Shanoir server with "docker compose -f docker-compose-dev.yml -f docker-compose-dev-s3.yml up"
+- Connect to the S3-Ninja GUI to obtain the keys: [http://localhost:9444/ui](http://localhost:9444/ui)
+- Add both keys to **.env** for your-access-key and your-secret-access-key
+- Run again "docker compose -f docker-compose-dev.yml -f docker-compose-dev-s3.yml up"
+- Attention: always run docker compose from shanoir-ng root folder to find .env file
+
 # Migration steps (coming with S3 extension)
 ### Named volume extra-data removed
 ### Named volume preclinical-data added
