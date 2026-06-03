@@ -7,6 +7,7 @@
 - Fix(dicomweb): return buffered DICOM body from findInstance
 - Fix issue#3547: Fix email subject for studies (study draft)
 - Feature: ShUp: mass import adding exam comment to check if exam already exists
+- BIDS dataset: display in Papaya, as NIfTI
 
 ## Release Notes v2.11.4, 2026-06-?? (UPCOMING)
 - Align master and production
