@@ -1,7 +1,7 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.12.0?, 2026-06-?? (UPCOMING)
+## Release Notes v2.12.0?, 2026-06-09 (Feature release)
 - Roadmap feature: S3 storage PR, first version
 - Fix BIDS import examination date from scans.tsv and sessions.tsv
 - Fix(dicomweb): return buffered DICOM body from findInstance
@@ -12,22 +12,22 @@
 ## Release Notes v2.11.4, 2026-06-?? (UPCOMING)
 - Align master and production
 
-## Release Notes v2.11.3, 2026-05-25
+## Release Notes v2.11.3, 2026-05-25 (Hot fix)
 - Multi-job fixes : fixes related to v2.11.2
 
 **db-changes to apply**:
 - docker-compose/database-migrations/db-changes/datasets/0070_multi_job_fix_for_new_fields.sql
 
-## Release Notes v2.11.2, 2026-05-20
+## Release Notes v2.11.2, 2026-05-20 (Feature release)
 - Multi-job integration : Shanoir can now manage multi-job VIP execution
 
 **db-changes to apply**:
 - docker-compose/database-migrations/db-changes/datasets/0069_multi_job_processing_update.sql
 
-## Release Notes v2.11.1, 2026-05-13
+## Release Notes v2.11.1, 2026-05-13 (Hot fix)
 - Fix Solr indexation : Automatic detection of solr scheme change + autoIndex at start-up
 
-## Release Notes v2.11.0, 2026-05-12
+## Release Notes v2.11.0, 2026-05-12 (Feature release)
 - Roadmap 2025/Q3+Q4: **MR-004 feature**
 - Roadmap 2025/Q3+Q4: **BIDS validator feature**
 - Roadmap 2025/Q3+Q4: **MySQL 5.7 to MariaDB 11.4 LTS upgrade**
@@ -45,7 +45,7 @@
 - docker-compose/database-migrations/db-changes/datasets/0067_add_statistics_procedure.sql
 - docker-compose/database-migrations/db-changes/datasets/0068_subject_id.sql
 
-## Release Notes v2.10.0, 2026-03-24
+## Release Notes v2.10.0, 2026-03-24 (Feature release)
 - Roadmap 2026/Q1+Q2: **Study draft feature**
 - Studies are now draft by default and are created once a ROLE_ADMIN user validates them.
 - The study card rule copy and import rules functionalities are restored.
@@ -64,7 +64,7 @@
 - docker-compose/database/db-changes/studies/0030_add_start_end_date_to_studies.sql
 - docker-compose/database/db-changes/datasets/0064_add_study_draft.sql
 
-## Release Notes v2.9.3, 2026-03-04
+## Release Notes v2.9.3, 2026-03-04 (Feature release)
 - Performance improvements in STOW-RS and PACS communication.
 - Fix for STOW-RS issue with subject replication.
 - Fixed reconstructed series missing in SHUP.
@@ -80,7 +80,7 @@
 **db-changes to apply**:
 - docker-compose/database/5_add_computeOverallStatistics_procedure.sql (only if not done with previous release)
 
-## Release Notes v2.9.2, 2026-02-09
+## Release Notes v2.9.2, 2026-02-09 (Feature release)
 - Roadmap: **Security: Add HTTP CSP-header**
 - OHIF viewer upgrade: much **better segmentation tooling** within OHIF v3.11.0
 - Security/Keycloak: option to active 2-Factor-Authentication (disabled by default).
