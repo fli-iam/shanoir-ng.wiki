@@ -3,6 +3,9 @@
 
 ## Release Notes v2.12.0?, 2026-06-09 (Feature release)
 - Roadmap feature: S3 storage PR, first version
+- Maintenance: migration to **Angular 21** (main frontend library updated)
+- Feature: Keycloak: de-/activate an user from within Shanoir GUI (ROLE_ADMIN)
+- Feature: Keycloak: de-/activate OTP for an user within Shanoir GUI (ROLE_ADMIN)
 - Fix BIDS import examination date from scans.tsv and sessions.tsv
 - Fix(dicomweb): return buffered DICOM body from findInstance
 - Fix issue#3547: Fix email subject for studies (study draft)
