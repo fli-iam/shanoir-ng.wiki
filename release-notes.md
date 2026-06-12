@@ -6,6 +6,7 @@
 - Maintenance: migration to **Angular 21** (main frontend library updated)
 - Feature: Keycloak: de-/activate an user from within Shanoir GUI (ROLE_ADMIN)
 - Feature: Keycloak: de-/activate OTP for an user within Shanoir GUI (ROLE_ADMIN)
+- Fix for MultiframeExtractor (Enhanced DICOM)
 - Fix BIDS import examination date from scans.tsv and sessions.tsv
 - Fix(dicomweb): return buffered DICOM body from findInstance
 - Fix issue#3547: Fix email subject for studies (study draft)
