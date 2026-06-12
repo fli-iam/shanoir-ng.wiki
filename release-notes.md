@@ -1,7 +1,7 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.12.0?, 2026-06-09 (Feature release)
+## Release Notes v2.12.0?, 2026-06-16 (Feature release) (UPCOMING)
 - Roadmap feature: S3 storage PR, first version
 - Maintenance: migration to **Angular 21** (main frontend library updated)
 - Feature: Keycloak: de-/activate an user from within Shanoir GUI (ROLE_ADMIN)
@@ -13,8 +13,8 @@
 - Feature: ShUp: mass import adding exam comment to check if exam already exists
 - BIDS dataset: display in Papaya, as NIfTI
 
-## Release Notes v2.11.4, 2026-06-?? (UPCOMING)
-- Align master and production
+## Release Notes v2.11.4, 2026-06-10 (Hot fix)
+- Fix for findBySubjectIdentifier REST call: create new subject
 
 ## Release Notes v2.11.3, 2026-05-25 (Hot fix)
 - Multi-job fixes : fixes related to v2.11.2
