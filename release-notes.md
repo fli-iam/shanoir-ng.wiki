@@ -12,6 +12,9 @@
 - Fix issue#3547: Fix email subject for studies (study draft)
 - Feature: ShUp: mass import adding exam comment to check if exam already exists
 - BIDS dataset: display in Papaya, as NIfTI
+- Statistic export:  dataset source (when copied) added
+- Auto-exec at import: configuration available, processus not working yet
+
 
 ## Release Notes v2.11.4, 2026-06-10 (Hot fix)
 - Fix for findBySubjectIdentifier REST call: create new subject
