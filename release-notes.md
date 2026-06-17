@@ -1,7 +1,7 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.12.0?, 2026-06-16 (Feature release) (UPCOMING)
+## Release Notes v2.12.0, 2026-06-16 (Feature release)
 - Roadmap feature: S3 storage PR, first version
 - Maintenance: migration to **Angular 21** (main frontend library updated)
 - Feature: Keycloak: de-/activate an user from within Shanoir GUI (ROLE_ADMIN)
