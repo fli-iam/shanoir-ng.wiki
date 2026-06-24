@@ -1,6 +1,12 @@
 # Release notes
 (put latest release always on top of the page)
 
+## Release Notes v2.12.1, 2026-06-24 (Hot fix)
+- Fix copyDatasets report + statistics export download
+- Fix Raw Data Storage (_PhysioLog + _RR(_TENSOR))
+- 
+
+
 ## Release Notes v2.12.0, 2026-06-16 (Feature release)
 - Roadmap feature: S3 storage PR, first version
 - Maintenance: migration to **Angular 21** (main frontend library updated)
