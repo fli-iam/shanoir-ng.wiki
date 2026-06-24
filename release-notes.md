@@ -4,8 +4,8 @@
 ## Release Notes v2.12.1, 2026-06-24 (Hot fix)
 - Fix copyDatasets report + statistics export download
 - Fix Raw Data Storage (_PhysioLog + _RR(_TENSOR))
-- 
-
+- New env-variables for OHIF viewer: max requests
+- Study: less fields mandatory now (introduced with study draft)
 
 ## Release Notes v2.12.0, 2026-06-16 (Feature release)
 - Roadmap feature: S3 storage PR, first version
