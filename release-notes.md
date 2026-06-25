@@ -2,6 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.12.1, 2026-06-24 (Hot fix)
+- Preparation for Kubernetes: optimize Keycloak host
 - Fix copyDatasets report + statistics export download
 - Extend Raw Data Storage (_PhysioLog + _RR(_TENSOR))
 - New env-variables for OHIF viewer: max requests
