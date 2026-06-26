@@ -1,0 +1,5 @@
+To execute mvn build command for testing or build your images, you can use this standard command or use some derivatives in the root directory :
+
+``` bash
+mvn -f ./shanoir-ng-parent/pom.xml clean install -Dcheckstyle.skip=true -DSHANOIR_URL_SCHEME='https' -DSHANOIR_PREFIX='' -DSHANOIR_URL_HOST='' -DSHANOIR_KEYCLOAK_URL='http://localhost/auth' -DSHANOIR_KEYCLOAK_INTERNAL_URL='http://localhost/auth' -DSHANOIR_ADMIN_EMAIL='[test@test.com](mailto:test@test.com)' -DSHANOIR_ADMIN_NAME='shanoir-admin' -DSHANOIR_KEYCLOAK_USER='admin' -DSHANOIR_KEYCLOAK_PASSWORD='pass' -DVIP_URL_SCHEME='https' -DVIP_URL_HOST='vip' -DVIP_CLIENT_SECRET='secret' -DSHANOIR_VIEWER_OHIF_URL_SCHEME='https' -DSHANOIR_VIEWER_OHIF_URL_HOST='viewer' -DVIP_SERVICE_EMAIL='' -DSHANOIR_SHUTDOWN_HOUR='2' -DSHANOIR_CONTINUANCE_HOUR='5'
+```
