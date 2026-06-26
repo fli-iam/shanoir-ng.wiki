@@ -88,6 +88,7 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Setup your development environment
 * [Installations: Git Java Maven Eclipse](https://github.com/fli-iam/shanoir-ng/wiki/Installations:-GIT-Java-Maven-Eclipse)
 * [Installation: Docker](https://github.com/fli-iam/shanoir-ng/wiki/Installation-Docker)
+* [Maven build](https://github.com/fli-iam/shanoir-ng/wiki/maven-build)
 
 ### Docker + Docker Compose
 * [Remote debugging with docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/Remote-debugging)
