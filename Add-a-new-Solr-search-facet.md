@@ -105,7 +105,7 @@ public void setProcessed(Collection<Boolean> processed) {
 ```
 
 ## Repository
-### ShanoirMetadataRepositoryImpl.java
+### ShanoirMetadataRepositoryCustom.java
 Add the new property into the SQL `SELECT` clause of the String constants of the `ShanoirMetadataRepositoryImpl` class
 - MR_QUERY
 - PET_QUERY
@@ -197,7 +197,7 @@ alter table shanoir_metadata add column processed bit(1);
 # Frontend
 
 ## solr.document.model.ts
-Add the new property into `SolrDocument` and `SolrQuery` classes
+Add the new property into `SolrDocument` and `SolrRequest` classes
 
 ```javascript
 export class SolrDocument {
