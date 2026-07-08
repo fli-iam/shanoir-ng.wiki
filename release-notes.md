@@ -9,6 +9,11 @@
 - Welcome page: better display numberOfQueries while loading
 - Login page: password policy update text removed (now standard)
 
+**db-changes to apply**:
+- docker-compose/database-migrations/db-changes/datasets/0074_add_extra_data_for_acquisition.sql
+- docker-compose/database-migrations/db-changes/datasets/0075_rename_examination_extra_data_file_path.sql
+- docker-compose/database-migrations/db-changes/users/0007_create_events_last_update_index.sql
+
 ## Release Notes v2.12.1, 2026-06-25 (Hot fix)
 - Fix copyDatasets report + statistics export download
 - Extend Raw Data Storage (_PhysioLog + _RR(_TENSOR))
