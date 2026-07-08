@@ -39,6 +39,12 @@
 - Statistic export:  dataset source (when copied) added
 - Auto-exec at import: configuration available, processus not working yet
 
+**db-changes to apply**:
+- docker-compose/database-migrations/db-changes/datasets/0071_create_execution_template.sql
+- docker-compose/database-migrations/db-changes/datasets/0072_create_miscellaneous_parameter_table.sql
+- docker-compose/database-migrations/db-changes/datasets/0073_update_statistics_procedure.sql
+- docker-compose/database-migrations/oneshot-updates/clean_running_execution_status.sql
+- docker-compose/database-migrations/oneshot-updates/subject_without_study.sql
 
 ## Release Notes v2.11.4, 2026-06-10 (Hot fix)
 - Fix for findBySubjectIdentifier REST call: create new subject
