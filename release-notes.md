@@ -59,7 +59,9 @@
 - Multi-job integration : Shanoir can now manage multi-job VIP execution
 
 **db-changes to apply**:
+- docker-compose/database-migrations/db-changes/datasets/0068_update_conditions_scopes.sql
 - docker-compose/database-migrations/db-changes/datasets/0069_multi_job_processing_update.sql
+- docker-compose/database-migrations/db-changes/datasets/0070_multi_job_fix_for_new_fields.sql
 
 ## Release Notes v2.11.1, 2026-05-13 (Hot fix)
 - Fix Solr indexation : Automatic detection of solr scheme change + autoIndex at start-up
