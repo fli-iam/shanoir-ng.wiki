@@ -20,6 +20,9 @@
 - New env-variables for OHIF viewer: max requests
 - Study: less fields mandatory now (introduced with study draft)
 
+**db-changes to apply**:
+- docker-compose/database-migrations/db-changes/studies/0031_study_extra_details_optional_fields.sql
+
 ## Release Notes v2.12.0, 2026-06-16 (Feature release)
 - Roadmap feature: S3 storage PR, first version
 - Maintenance: migration to **Angular 21** (main frontend library updated)
