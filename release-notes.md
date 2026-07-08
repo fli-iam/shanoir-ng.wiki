@@ -1,10 +1,13 @@
 # Release notes
 (put latest release always on top of the page)
 
-<!--
-## Release Notes v2.13.0, XXXX-XX-XX
+## Release Notes v2.13.0, 2026-07-08 (Feature release)
+- Roadmap feature: Arbitrary file import & data relationship
 - Preparation for Kubernetes: optimize Keycloak host
--->
+- Bug fix for vr issue (MultiframeExtractor), team Neurinfo
+- Integration tests: extended for StudyDraftTest scenario
+- Welcome page: better display numberOfQueries while loading
+- Login page: password policy update text removed (now standard)
 
 ## Release Notes v2.12.1, 2026-06-25 (Hot fix)
 - Fix copyDatasets report + statistics export download
