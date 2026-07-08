@@ -1,6 +1,8 @@
 # Release notes
 (put latest release always on top of the page)
 
+**!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
+
 ## Release Notes v2.13.0, 2026-07-08 (Feature release)
 - Roadmap feature: Arbitrary file import & data relationship
 - Preparation for Kubernetes: optimize Keycloak host
