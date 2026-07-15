@@ -3,6 +3,13 @@
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
+## Release Notes v2.13.1, 2026-07-15 (Hot fix)
+- Roadmap feature: auto-execution: complete execution template with offline token
+- Hot fix for Copy datasets: with .tsv file from Excel and "wrong" line break
+
+**db-changes to apply**:
+- docker-compose/database-migrations/db-changes/datasets/0076_add_offline_token_to_execution_template.sql
+
 ## Release Notes v2.13.0, 2026-07-08 (Feature release)
 - Roadmap feature: Arbitrary file import & data relationship
 - Preparation for Kubernetes: optimize Keycloak host
