@@ -5,6 +5,7 @@
 
 ## Release Notes v2.13.1, 2026-07-15 (Hot fix)
 - Roadmap feature: auto-execution: complete execution template with offline token
+- Hot fix for auto BIDS export launch when modifying study history grid size
 - Hot fix for Copy datasets: with .tsv file from Excel and "wrong" line break
 
 **db-changes to apply**:
