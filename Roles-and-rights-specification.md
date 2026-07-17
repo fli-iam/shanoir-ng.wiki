@@ -45,6 +45,14 @@ Note : The Shanoir UI may check automatically some rights when selecting certain
 | CAN_ADMINISTRATE               |   x    |   x    |   x    |
 | CAN_EXECUTE                    |        |   x    |   x    |
 
+### Current proposal for study rights extension
+1. **CAN_IMPORT**: A user with this right, can only import datasets in a study coming either from manual importation or from shanoir uploader. He will NOT have the right to import derived datasets from OHIF (SR or SEG). He will not be able to access derived datasets imported from OHIF.
+2. **CAN_ANNOTATE**: A user with this right can only import derived datasets from OHIF but he will not be able to import manually or from shanoir uploader. He can access only his own derived datasets imported from OHIF.
+3. **CAN_REVIEW**: This is only about access. A user with this right can access ALL the derived datasets imported from the OHIF viewer (theirs and other users).
+
+The goal is to keep the scopes clear and isolated, so if we want a user to do more, then we just give him more rights. For example, if we want a user to do ShUp and OHIF derived data importations, we should then assign him both CAN_IMPORT and CAN_ANNOTATE rights.
+
+CAN_ANNOTATE and CAN_REVIEW rights for now they concern only datasets imported from OHIF. For datasets imported from VIP or datasets imported using a "nonOhifRequest" (eCAN segmentations from Nantes for example), is still up for discussion.
 
 ## Synthesis table
 
