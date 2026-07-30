@@ -21,6 +21,8 @@ In order to interact with a study, a user must be a member of it. His membership
 * **CAN_IMPORT** : The member can import data in this study. Must come with CAN_SEE_ALL otherwise the user cannot see the data he has imported.
 * **CAN_ADMINISTRATE** : The member can edit the study's parameters, the study's members and their rights and protocol files for this study.
 * **CAN_EXECUTE** : The member can launch vip executions with this data as input
+* **CAN_ANNOTATE** : The member can import annotations from the OHIF viewer for review.
+* **CAN_ANNOTATE_REVIEW** : The member can access all the imported annotations from the members with CAN_ANNOTATE right and review them.
 
 In case a study requires a data user agreement (DUA), each member of the study will have to accept the DUA
 first, before getting access to the data and using their rights below. For this reason StudyUser (the membership table in edit study)
@@ -44,6 +46,8 @@ Note : The Shanoir UI may check automatically some rights when selecting certain
 | CAN_IMPORT                     |   x    |   x    |   x    |
 | CAN_ADMINISTRATE               |   x    |   x    |   x    |
 | CAN_EXECUTE                    |        |   x    |   x    |
+| CAN_ANNOTATE                   |        |   x    |   x    |
+| CAN_ANNOTATE_REVIEW            |        |   x    |   x    |
 
 ### Current proposal for study rights extension
 1. **CAN_IMPORT**: A user with this right, can only import datasets in a study coming either from manual importation or from shanoir uploader. He will NOT have the right to import derived datasets from OHIF (SR or SEG). He will not be able to access derived datasets imported from OHIF.
