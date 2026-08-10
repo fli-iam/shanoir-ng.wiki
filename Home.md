@@ -127,7 +127,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)
 
 ### Angular frontend
-* [Web components](https://github.com/fli-iam/shanoir-ng/wiki/Web-components)
+* [Documentation](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Front-Web-App-Documentation)
 
 ### Microservices
 * [Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak)
