@@ -20,3 +20,4 @@ be injected into shanoir_downloader.py for actual download.
 The GUI of ShanoirUploader contains a menu for downloads + a Java class ShanoirDownloader.java.
 
 ## REST-API of MS Datasets
+The API endpoints are described on [MS Datasets Swagger page](https://shanoir.irisa.fr/shanoir-ng/datasets/swagger-ui/index.html) in the section "dataset".
