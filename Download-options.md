@@ -10,7 +10,7 @@ can be added into a kind of shopping/download basket and selected for DICOM or N
 
 Limit: 500 datasets per download.
 
-<img width="1806" height="700" alt="download_solR" src="https://github.com/user-attachments/assets/590c57d6-a0fe-4277-9a0b-d27230fcd3d2" />
+<img width="1806" height="600" alt="download_solR" src="https://github.com/user-attachments/assets/590c57d6-a0fe-4277-9a0b-d27230fcd3d2" />
 
 ## WebGUI: on each dataset or in the studies tree
 
