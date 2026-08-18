@@ -14,6 +14,8 @@ Limit: 500 datasets per download.
 
 ## WebGUI: on each dataset or in the studies tree
 
+<img width="1798" height="560" alt="download_tree" src="https://github.com/user-attachments/assets/751acebb-e0b5-4d4c-8c28-cff416f1dd39" />
+
 ## Python script: mass downloads
 **shanoir_downloader.py** is the recommended tool for mass downloads from Shanoir-NG server.
 
