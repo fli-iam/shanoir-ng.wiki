@@ -10,11 +10,11 @@ can be added into a kind of shopping/download basket and selected for DICOM or N
 
 Limit: 500 datasets per download.
 
-<img width="1806" height="550" alt="download_solR" src="https://github.com/user-attachments/assets/590c57d6-a0fe-4277-9a0b-d27230fcd3d2" />
+<img width="1798" height="896" alt="download_solR" src="https://github.com/user-attachments/assets/47a8e5d1-18c1-428e-995f-1ae136bb37a6" />
 
 ## WebGUI: on each dataset or in the studies tree
 
-<img width="1798" height="500" alt="download_tree" src="https://github.com/user-attachments/assets/751acebb-e0b5-4d4c-8c28-cff416f1dd39" />
+<img width="1798" height="400" alt="download_tree" src="https://github.com/user-attachments/assets/751acebb-e0b5-4d4c-8c28-cff416f1dd39" />
 
 ## Python script: mass downloads
 **shanoir_downloader.py** is the recommended tool for mass downloads from Shanoir-NG server.
