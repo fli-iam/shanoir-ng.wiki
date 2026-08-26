@@ -2,6 +2,14 @@
 (put latest release always on top of the page)
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
+## Release Notes v2.14.0, 2026-08-xx (Big feature release)
+- Roadmap feature: 
+- New DICOM import modality: radiotherapy (RTSTRUCT, RTDOSE)
+- Welcome page: re-looking/new style
+- **Angular 22** migration
+- 
+
+**db-changes to apply**:
 
 ## Release Notes v2.13.1, 2026-07-15 (Hot fix)
 - Roadmap feature: auto-execution: complete execution template with offline token
