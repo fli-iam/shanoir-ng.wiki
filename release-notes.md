@@ -4,8 +4,8 @@
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
 ## Release Notes v2.14.0, 2026-08-xx (Big feature release)
-- New DICOM import modality: radiotherapy (RTSTRUCT, RTDOSE, RTPLAN)
-- Roadmap feature: 
+- **Roadmap feature**: send email to all instance users or study members
+- New DICOM import modality: **radiotherapy** (RTSTRUCT, RTDOSE, RTPLAN)
 - Maintenance: **Angular 22** migration
 - All imports: multiple optimizations/refactoring
 - Welcome page: re-looking/new style
