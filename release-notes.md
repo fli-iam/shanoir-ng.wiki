@@ -11,7 +11,6 @@
 - Maintenance: **Angular 22** migration
 - All imports: multiple optimizations/refactoring
 - Welcome page: re-looking/new style
-- 
 
 **db-changes to apply**:
 - docker-compose/database-migrations/db-changes/datasets/0077_subject_without_study.sql
