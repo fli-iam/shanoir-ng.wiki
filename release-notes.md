@@ -14,6 +14,18 @@
 - 
 
 **db-changes to apply**:
+- docker-compose/database-migrations/db-changes/datasets/0077_subject_without_study.sql
+- docker-compose/database-migrations/db-changes/datasets/0078_add_user_id_to_dataset.sql
+- docker-compose/database-migrations/db-changes/datasets/0078_rename_quality_examination_rule.sql
+- docker-compose/database-migrations/db-changes/datasets/0079_add_quality_tag_to_dataset_acquisition.sql
+- docker-compose/database-migrations/db-changes/datasets/0080_update_studyStatistics_quality_tag.sql
+- docker-compose/database-migrations/db-changes/datasets/0081_add_solr_column_quality_tag.sql
+- docker-compose/database-migrations/db-changes/datasets/0083_create_table_rt_dataset.sql
+- docker-compose/database-migrations/db-changes/datasets/0084_add_expiration.sql
+- docker-compose/database-migrations/db-changes/import/0005_add_expiration.sql
+- docker-compose/database-migrations/db-changes/studies/0032_update_quality_tag.sql
+- docker-compose/database-migrations/db-changes/studies/0033_add_expiration.sql
+- docker-compose/database-migrations/db-changes/users/0008_add_expiration.sql
 
 ## Release Notes v2.13.1, 2026-07-15 (Hot fix)
 - Roadmap feature: auto-execution: complete execution template with offline token
