@@ -5,6 +5,7 @@
 
 ## Release Notes v2.14.0, 2026-08-xx (Big feature release)
 - **Roadmap feature**: send email to all instance users or study members
+- **Roadmap feature**: prepare mass annotations: new rights added CAN_ANNOTATE and CAN_ANNOTATE_REVIEW
 - New DICOM import modality: **radiotherapy** (RTSTRUCT, RTDOSE, RTPLAN)
 - Maintenance: **Angular 22** migration
 - All imports: multiple optimizations/refactoring
