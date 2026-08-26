@@ -3,11 +3,11 @@
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 ## Release Notes v2.14.0, 2026-08-xx (Big feature release)
-- Roadmap feature: 
 - New DICOM import modality: radiotherapy (RTSTRUCT, RTDOSE)
+- Roadmap feature: 
+- Maintenance: **Angular 22** migration
 - All imports: multiple optimizations/refactoring
 - Welcome page: re-looking/new style
-- **Angular 22** migration
 - 
 
 **db-changes to apply**:
