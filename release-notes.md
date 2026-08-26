@@ -2,6 +2,7 @@
 (put latest release always on top of the page)
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
+
 ## Release Notes v2.14.0, 2026-08-xx (Big feature release)
 - New DICOM import modality: radiotherapy (RTSTRUCT, RTDOSE, RTPLAN)
 - Roadmap feature: 
