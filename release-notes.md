@@ -3,14 +3,18 @@
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
-## Release Notes v2.14.0, 2026-08-xx (Big feature release)
+## Release Notes v2.14.0, 2026-09-09 (Big feature release)
 - **Roadmap feature**: Quality Control now finished in ShanoirUploader
 - **Roadmap feature**: send email to all instance users or study members
 - **Roadmap feature**: prepare mass annotations: new rights added CAN_ANNOTATE and CAN_ANNOTATE_REVIEW
 - New DICOM import modality: **radiotherapy** (RTSTRUCT, RTDOSE, RTPLAN)
 - Maintenance: **Angular 22** migration
+- Maintenance: **Keycloak** update to 26.7.3
 - All imports: multiple optimizations/refactoring
 - Welcome page: re-looking/new style
+
+**IMPORTANT NOTE!**
+Keycloak has been updated to version 26.7.3 in this release. Due to an issue in the Keycloak repository, installations that do not upgrade Keycloak using an export/import cycle of the shanoir-ng realm will need to first upgrade to version 26.6.4 and run the platform, and only afterwards upgrade Keycloak to 26.7.3. Further details can be found here.
 
 **db-changes to apply**:
 - docker-compose/database-migrations/db-changes/datasets/0077_subject_without_study.sql
