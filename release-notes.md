@@ -4,13 +4,13 @@
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
 ## Release Notes v2.14.1, 2026-09-XX (Future Patch release)
+- Solr search: fixed "Apply study card" failing with a LazyInitializationException on dataset acquisitions - for now, only administrators can use it.
 - Events: cascade deletions (acquisitions, datasets) no longer publish their own events, only the parent one
 - VIP: fixed the user/event relation for executions, so monitoring events are attributed to the right user
 - VIP: `parentId` added to the DatasetProcessing DTO, fixing processed-dataset download through py_noir/eCAN
 - Processed datasets: DICOM metadata node restored on dataset-processing outputs
 - Processed datasets: A task is published in the job list for a Dataset Processing deletion
-- Processed datasets: Dataset processing without output datasets deletion failure fixed.
-- Processed datasets: Tree is refreshed after a dataset processing deletion.
+- Processed datasets: Dataset processing without output datasets deletion failure fixed
 - Subject deletion: examinations are again really deleted in ms datasets, fixing the foreign key failure that left examination rows behind while the task reported success
 - Subject deletion: userId now propagated to child events, with unit test coverage
 - ShanoirUploader: the configured proxy is now used when checking for updates
