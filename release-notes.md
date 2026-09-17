@@ -3,7 +3,7 @@
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
-## Release Notes v2.14.1, 2026-09-XX (Future Patch release)
+## Release Notes v2.14.1, 2026-09-17 (Patch release)
 - Solr search: fixed "Apply study card" failing with a LazyInitializationException on dataset acquisitions
 - Events: cascade deletions (acquisitions, datasets) no longer publish their own events, only the parent one
 - VIP: fixed the user/event relation for executions, so monitoring events are attributed to the right user
