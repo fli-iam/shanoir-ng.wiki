@@ -11,7 +11,7 @@
 - Processed datasets: DICOM metadata node restored on dataset-processing outputs
 - Processed datasets: A task is published in the job list for a Dataset Processing deletion
 - Processed datasets: Dataset processing without output datasets deletion failure fixed
-- Subject deletion: examinations are again really deleted in ms datasets, fixing the foreign key failure that left examination rows behind while the task reported success
+- Subject deletion: examinations are again really deleted in ms datasets, fixing the transaction that left examination rows behind while the task reported success
 - Subject deletion: userId now propagated to child events, with unit test coverage
 - ShanoirUploader: the configured proxy is now used when checking for updates
 - ShanoirUploader: study cards filtered by the study's acquisition centers, and matching device serial number bubbled up
