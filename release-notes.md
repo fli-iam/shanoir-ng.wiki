@@ -3,6 +3,27 @@
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
+## Release Notes v2.15.0, 2026-10-12
+- Migration to Spring Boot 4 and Java 25 for MS-IMPORT, MS-STUDIES, MS-USERS and MS-PRECLINICAL
+- Security: improving authentication when using VIP
+- Security: change encryption algorithm in ShanoirUploader (Blowfish to AesGcm)
+- Authentication : Modifying account request to manage password reset after extension is accepted
+- Frontend: Improve execution pipeline list layout for dataset processing
+- Frontend: fixing "Manage studies" menu that showed value 1 for every studies in Members' column
+- Import: harden series sort during DICOM zip upload
+- Dataset processing: refresh the tree when dataset processing is deleted
+- Dataset processing: increase VIP webclient buffer size
+- BIDS: fixes on the bids validator 
+- Logs: Improving DICOM zip upload failures logs
+- Dataset copy: Improving performances
+- Cleaning of the code related to obsolete SubjectStudy entity
+- Discoverability: Improving JSON-LD exposed in public home page on public studies and detailed public statistics
+- Github Actions: update of used Java version
+- ShanoirUploader: fixing a bug in the field to choose an existing examination during import
+
+## Release Notes v2.14.2, 2026-09-30 (Patch release)
+- Fix regression bug in ShanoirUploader, unable to retrieve previous examinations of a subject
+
 ## Release Notes v2.14.1, 2026-09-17 (Patch release)
 - Solr search: fixed "Apply study card" failing with a LazyInitializationException on dataset acquisitions
 - Events: cascade deletions (acquisitions, datasets) no longer publish their own events, only the parent one
