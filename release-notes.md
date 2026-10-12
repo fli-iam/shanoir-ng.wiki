@@ -4,7 +4,7 @@
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
 ## Release Notes v2.15.0, 2026-10-12
-- Migration to Spring Boot 4 and Java 25 for MS-IMPORT, MS-STUDIES, MS-USERS and MS-PRECLINICAL
+- Migration to Spring Boot 4 and Java 25 for MS-IMPORT, MS-STUDIES, MS-USERS, MS-NIFTI-CONVERSION and MS-PRECLINICAL
 - **Security**: improving authentication when using VIP
 - **Security**: change encryption algorithm in ShanoirUploader (Blowfish to AesGcm)
 - **Authentication**: Modifying account request to manage password reset after extension is accepted
