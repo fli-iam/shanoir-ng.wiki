@@ -5,21 +5,30 @@
 
 ## Release Notes v2.15.0, 2026-10-12
 - Migration to Spring Boot 4 and Java 25 for MS-IMPORT, MS-STUDIES, MS-USERS and MS-PRECLINICAL
-- Security: improving authentication when using VIP
-- Security: change encryption algorithm in ShanoirUploader (Blowfish to AesGcm)
-- Authentication : Modifying account request to manage password reset after extension is accepted
-- Frontend: Improve execution pipeline list layout for dataset processing
-- Frontend: fixing "Manage studies" menu that showed value 1 for every studies in Members' column
-- Import: harden series sort during DICOM zip upload
-- Dataset processing: refresh the tree when dataset processing is deleted
-- Dataset processing: increase VIP webclient buffer size
-- BIDS: fixes on the bids validator 
-- Logs: Improving DICOM zip upload failures logs
-- Dataset copy: Improving performances
+- **Security**: improving authentication when using VIP
+- **Security**: change encryption algorithm in ShanoirUploader (Blowfish to AesGcm)
+- **Authentication**: Modifying account request to manage password reset after extension is accepted
+- **Frontend**: Improve execution pipeline list layout for dataset processing
+- **Frontend**: fixing "Manage studies" menu that showed value 1 for every studies in Members' column
+- **Import**: harden series sort during DICOM zip upload
+- **Dataset processing**: refresh the tree when dataset processing is deleted
+- **Dataset processing**: increase VIP webclient buffer size
+- **BIDS**: fixes on the bids validator 
+- **Logs**: Improving DICOM zip upload failures logs
+- **Dataset copy**: Improving performances
 - Cleaning of the code related to obsolete SubjectStudy entity
-- Discoverability: Improving JSON-LD exposed in public home page on public studies and detailed public statistics
-- Github Actions: update of used Java version
-- ShanoirUploader: fixing a bug in the field to choose an existing examination during import
+- **Discoverability**: Improving JSON-LD exposed in public home page on public studies and detailed public statistics
+- **Github Actions**: update of used Java version
+- **ShanoirUploader**: fixing a bug in the field to choose an existing examination during import
+
+**db-changes to apply**:
+- docker-compose/database-migrations/db-changes/datasets/0079_missing_fk_indexes.sql
+- docker-compose/database-migrations/db-changes/datasets/0085_index_processing_resource.sql‎
+- docker-compose/database-migrations/db-changes/datasets/0086_update_statistics_procedure.sql‎
+
+- docker-compose/database-migrations/db-changes/studies/0033_drop_subject_study.sql
+- docker-compose/database-migrations/db-changes/studies/0034_studyStatistics_procedure_drop_subject_study.sql
+
 
 ## Release Notes v2.14.2, 2026-09-30 (Patch release)
 - Fix regression bug in ShanoirUploader, unable to retrieve previous examinations of a subject
