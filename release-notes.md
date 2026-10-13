@@ -1,7 +1,12 @@
+
+
 # Release notes
 (put latest release always on top of the page)
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
+# At the moment merged on dev, but not included in any release : 
+- import: remove unzipped work directory when DICOM zip upload fails - #3870
+
 
 ## Release Notes v2.15.0, 2026-10-12
 - Migration to Spring Boot 4 and Java 25 for MS-IMPORT, MS-STUDIES, MS-USERS, MS-NIFTI-CONVERSION and MS-PRECLINICAL
