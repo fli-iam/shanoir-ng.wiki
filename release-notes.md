@@ -6,7 +6,7 @@
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 # At the moment merged on dev, but not included in any release : 
 - import: remove unzipped work directory when DICOM zip upload fails - #3870
-- Hide "Account activated" from non-admins on user profile - #3943#3943
+- Hide "Account activated" from non-admins on user profile - #3943
 
 
 ## Release Notes v2.15.0, 2026-10-12
