@@ -4,7 +4,7 @@
 (put latest release always on top of the page)
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
-# At the moment merged on dev, but not included in any release : 
+# Upcoming release : 
 - import: remove unzipped work directory when DICOM zip upload fails - #3870
 - Hide "Account activated" from non-admins on user profile - #3943
 - **Bug fix**: empty study-details history tab: table always empty - #3928
