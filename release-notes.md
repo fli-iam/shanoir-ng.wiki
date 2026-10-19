@@ -7,7 +7,7 @@
 # At the moment merged on dev, but not included in any release : 
 - import: remove unzipped work directory when DICOM zip upload fails - #3870
 - Hide "Account activated" from non-admins on user profile - #3943
-- **Bug fix**: empty study-details history tab: table always empty
+- **Bug fix**: empty study-details history tab: table always empty - #3928
 - **Bug fix**: stow-rs DICOMWeb import (was not working for not-MR modalities) - #3926
 - Extension: more subject-details during stow-rs DICOMWeb import - #3927
 - Performance optimization for mass runs on quality cards - #3900
