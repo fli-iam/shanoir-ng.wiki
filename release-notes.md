@@ -11,6 +11,8 @@
 - Extension: more subject-details during stow-rs DICOMWeb import - #3927
 - Performance optimization for mass runs on quality cards - #3900
 
+**db-changes to apply**:
+- docker-compose/database-migrations/db-changes/
 
 
 ## Release Notes v2.15.0, 2026-10-12
