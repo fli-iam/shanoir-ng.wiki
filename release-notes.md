@@ -5,7 +5,8 @@
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 # Upcoming release : 
-- import: remove unzipped work directory when DICOM zip upload fails - #3870
+- **Security**: Keycloak upgrade: to version **26.8.0**
+- Import: remove unzipped work directory when DICOM zip upload fails - #3870
 - Hide "Account activated" from non-admins on user profile - #3943
 - **Bug fix**: empty study-details history tab: table always empty - #3928
 - **Bug fix**: stow-rs DICOMWeb import (was not working for not-MR modalities) - #3926
