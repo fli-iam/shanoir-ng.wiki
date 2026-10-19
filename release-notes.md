@@ -9,6 +9,8 @@
 - Hide "Account activated" from non-admins on user profile - #3943
 - **Bug fix**: stow-rs DICOMWeb import (was not working for not-MR modalities) - #3926
 - Extension: more subject-details during stow-rs DICOMWeb import - #3927
+- Performance optimization for mass runs on quality cards - #3900
+
 
 
 ## Release Notes v2.15.0, 2026-10-12
