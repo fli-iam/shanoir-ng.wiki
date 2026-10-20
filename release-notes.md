@@ -10,6 +10,7 @@
 - Hide "Account activated" from non-admins on user profile - #3943
 - **Bug fix**: empty study-details history tab: table always empty - #3928
 - **Bug fix**: stow-rs DICOMWeb import (was not working for not-MR modalities) - #3926
+- **Bug fix**: admin-role web-import error related to centers list (no study card) - #3938
 - Extension: more subject-details during stow-rs DICOMWeb import - #3927
 - Performance optimization for mass runs on quality cards - #3900
 
