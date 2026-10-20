@@ -13,6 +13,7 @@
 - **Bug fix**: admin-role web-import error related to centers list (no study card) - #3938
 - Extension: more subject-details during stow-rs DICOMWeb import - #3927
 - Performance optimization for mass runs on quality cards - #3900
+- Make the 2FA devices readable in Keycloak template - #3960
 
 **db-changes to apply**:
 - docker-compose/database-migrations/db-changes/
