@@ -14,7 +14,7 @@
 - Extension: more subject-details during stow-rs DICOMWeb import - #3927
 - Performance optimization for mass runs on quality cards - #3900
 - Make the 2FA devices readable in Keycloak template - #3960
-- Keycloak 2FA force device setup - #3961
+- Keycloak 2FA setup not forced anymore when updating Shanoir profile - #3961
 
 **db-changes to apply**:
 - docker-compose/database-migrations/db-changes/
