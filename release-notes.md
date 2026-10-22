@@ -6,7 +6,7 @@
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 # Upcoming release : 
 - **Security**: Keycloak upgrade: to version **26.8.0** - #3917
-- **Feature**: new viewer added for EEG data: VIDEPE
+- **Feature**: new viewer added for EEG data: **VIDEPE**
 - Import: remove unzipped work directory when DICOM zip upload fails - #3870
 - Hide "Account activated" from non-admins on user profile - #3943
 - **Bug fix**: empty study-details history tab: table always empty - #3928
