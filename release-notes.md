@@ -6,6 +6,7 @@
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 # Upcoming release : 
 - **Security**: Keycloak upgrade: to version **26.8.0** - #3917
+- **Feature**: new viewer added for EEG data: VIDEPE
 - Import: remove unzipped work directory when DICOM zip upload fails - #3870
 - Hide "Account activated" from non-admins on user profile - #3943
 - **Bug fix**: empty study-details history tab: table always empty - #3928
@@ -15,6 +16,7 @@
 - Performance optimization for mass runs on quality cards - #3900
 - Make the 2FA devices readable in Keycloak template - #3960
 - Keycloak 2FA setup not forced anymore when updating Shanoir profile - #3961
+- Manage studies: clearer default columns and namings
 
 **db-changes to apply**:
 - docker-compose/database-migrations/db-changes/
