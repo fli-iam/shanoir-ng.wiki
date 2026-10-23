@@ -4,22 +4,23 @@
 (put latest release always on top of the page)
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
-# Upcoming release : 
-- **Security**: Keycloak upgrade: to version **26.8.0** - #3917
-- **Feature**: new viewer added for EEG data: **VIDEPE**
-- Import: remove unzipped work directory when DICOM zip upload fails - #3870
-- Hide "Account activated" from non-admins on user profile - #3943
-- **Bug fix**: empty study-details history tab: table always empty - #3928
-- **Bug fix**: stow-rs DICOMWeb import (was not working for not-MR modalities) - #3926
-- **Bug fix**: admin-role web-import error related to centers list (no study card) - #3938
-- Extension: more subject-details during stow-rs DICOMWeb import - #3927
-- Performance optimization for mass runs on quality cards - #3900
-- Make the 2FA devices readable in Keycloak template - #3960
-- Keycloak 2FA setup not forced anymore when updating Shanoir profile - #3961
-- Manage studies: clearer default columns and namings
 
-**db-changes to apply**:
-- docker-compose/database-migrations/db-changes/
+## Release Notes v2.16.0, 2026-10-XX
+Security: Keycloak upgrade: to version 26.8.0 - #3917
+Feature: new viewer added for EEG data: VIDEPE - #3931
+Import: remove unzipped work directory when DICOM zip upload fails - #3870
+Hide "Account activated" from non-admins on user profile - #3943
+Bug fix: empty study-details history tab: table always empty - #3928
+Bug fix: stow-rs DICOMWeb import (was not working for not-MR modalities) - #3926
+Bug fix: admin-role web-import error related to centers list (no study card) - #3938
+Bug fix: welcome page console errors when the instance has no public studies - #3940
+Bug fix: OHIF viewer DICOM SEG download/export no longer crashes - #3935
+Extension: more subject-details during stow-rs DICOMWeb import - #3927
+Performance optimization for mass runs on quality cards - #3900
+Make the 2FA devices readable in Keycloak template - #3960
+Keycloak 2FA setup not forced anymore when updating Shanoir profile - #3961
+Manage studies: clearer default columns and namings - #3972
+CI: longer timeout for the Docker build step in the release pipeline - #3929
 
 
 ## Release Notes v2.15.0, 2026-10-12
