@@ -7,6 +7,7 @@
 
 ## UPCOMING RELEASE
 - Feature: full Neurobagel integration
+- Important fix: stop endless loops with RabbitMQ in case of errors
 - Bug fix: delete equipment
 
 ## Release Notes v2.16.0, 2026-10-18
