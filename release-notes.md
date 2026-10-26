@@ -5,7 +5,12 @@
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
-## Release Notes v2.16.0, 2026-10-XX
+## UPCOMING RELEASE
+- Bug fix: delete equipment
+
+
+
+## Release Notes v2.16.0, 2026-10-18
 - Security: Keycloak upgrade: to version 26.8.0 - #3917
 - Feature: new viewer added for EEG data: VIDEPE - #3931
 - Import: remove unzipped work directory when DICOM zip upload fails - #3870
