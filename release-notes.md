@@ -6,9 +6,8 @@
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
 ## UPCOMING RELEASE
+- Feature: full Neurobagel integration
 - Bug fix: delete equipment
-
-
 
 ## Release Notes v2.16.0, 2026-10-18
 - Security: Keycloak upgrade: to version 26.8.0 - #3917
