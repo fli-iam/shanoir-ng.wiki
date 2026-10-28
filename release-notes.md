@@ -16,6 +16,7 @@
 - Bug fix: OHIF viewer: large DICOM SEG export rejected (HTTP 413), nginx upload limit raised - #3984
 - Bug fix: BIDS export participants.tsv: no trailing tab at end of lines - #3907
 - CI: Playwright automatic web-UI tests introduced (studies, members, files, centers, equipments, coils) - #3968
+
 **db-changes to apply**:
 - docker-compose/database-migrations/db-changes/studies/0035_add_study_neurobagel_export.sql
 
