@@ -5,10 +5,20 @@
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
-## UPCOMING RELEASE
-- Feature: full Neurobagel integration
-- Important fix: stop endless loops with RabbitMQ in case of errors
-- Bug fix: delete equipment
+## UPCOMING RELEASE v2.17.0, 2026-11-XX
+Feature: full Neurobagel integration - #3902, #3903, #3907, #3941
+Feature: Study administrators can manage members' mail preferences (import/member mails) - #3978
+Refactor: Examination details: "Research study" label renamed to "Study" - #4002
+Bug fix: endless requeue of failed RabbitMQ messages: now retried 5 times, then dropped - #3922
+Bug fix: subject creation: Save button stayed disabled, anonymized toggle lost the common name - #3971
+Bug fix: deleting a center's acquisition equipment was not working - #3995
+Bug fix: study DUA file: Update button greyed out when deleting it, and server error on update for studies with several members - #4001
+Bug fix: OHIF viewer: large DICOM SEG export rejected (HTTP 413), nginx upload limit raised - #3984
+Bug fix: BIDS export participants.tsv: no trailing tab at end of lines - #3907
+CI: Playwright automatic web-UI tests introduced (studies, members, files, centers, equipments, coils) - #3968
+**db-changes to apply**:
+- docker-compose/database-migrations/db-changes/studies/0035_add_study_neurobagel_export.sql
+
 
 ## Release Notes v2.16.0, 2026-10-18
 - Security: Keycloak upgrade: to version 26.8.0 - #3917
