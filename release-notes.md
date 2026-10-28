@@ -20,7 +20,7 @@
 - docker-compose/database-migrations/db-changes/studies/0035_add_study_neurobagel_export.sql
 
 
-## Release Notes v2.16.0, 2026-10-18
+## Release Notes v2.16.0, 2026-10-28
 - Security: Keycloak upgrade: to version 26.8.0 - #3917
 - Feature: new viewer added for EEG data: VIDEPE - #3931
 - Import: remove unzipped work directory when DICOM zip upload fails - #3870
