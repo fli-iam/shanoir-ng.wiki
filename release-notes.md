@@ -7,6 +7,12 @@ fix(solr): soft auto-commit instead of per-update hard commits - #3981
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
+## Release Notes v2.18.0?, 2026-11-10?
+- Feature: study statistics, now fully integrated in Shanoir server
+- Feature: send import email in case of extra-data upload
+- Feature: harmonization of examinationDate/Comment handling, cross-imports
+- Bug fix: ShUp: existing subject other study (profile OFSEP)
+
 ## Release Notes v2.17.0, 2026-11-03
 - Feature: full Neurobagel integration - #3902, #3903, #3907, #3941
 - Feature: Study administrators can manage members' mail preferences (import/member mails) - #3978
