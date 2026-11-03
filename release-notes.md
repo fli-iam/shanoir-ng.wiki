@@ -2,6 +2,8 @@
 
 # Release notes
 (put latest release always on top of the page)
+fix(solr): soft auto-commit instead of per-update hard commits - #3981
+
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
