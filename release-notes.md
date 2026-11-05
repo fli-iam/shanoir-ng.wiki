@@ -2,7 +2,6 @@
 
 # Release notes
 (put latest release always on top of the page)
-fix(solr): soft auto-commit instead of per-update hard commits - #3981
 
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
@@ -12,7 +11,8 @@ fix(solr): soft auto-commit instead of per-update hard commits - #3981
 - Feature: send import email in case of extra-data upload
 - Feature: harmonization of examinationDate/Comment handling, cross-imports
 - Feature: stow-rs import: better handle existing instances
-- Feature: blacklist emails, that are not academic
+- Feature: blacklist emails, that are not academic - #3656
+- Performance optimization: fix(solr): soft auto-commit instead of per-update hard commits - #3981
 - Bug fix: ShUp: existing subject other study (profile OFSEP)
 
 ## Release Notes v2.17.0, 2026-11-03
