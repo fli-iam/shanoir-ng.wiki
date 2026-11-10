@@ -13,7 +13,6 @@
 - Feature: harmonization of examinationDate/comment handling, cross-imports - #4011
 - Feature: stow-rs import: better handle existing instances - #4010
 - Feature: blacklist emails, that are not academic - #3656
-- Feature: set up mail supplier black list + related env var - #3656
 - Performance optimization: fix(solr): soft auto-commit instead of per-update hard commits - #3981
 - Bug fix: ShUp: fix out of bound exception thrown when no rule is applied to datasetAcquisition - #4015
 - Bug fix: ShUp: existing subject other study (profile OFSEP) - #4014
