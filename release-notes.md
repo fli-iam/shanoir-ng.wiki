@@ -6,14 +6,17 @@
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
-## Release Notes v2.18.0?, 2026-11-10?
-- Feature: study statistics, now fully integrated in Shanoir server
-- Feature: send import email in case of extra-data upload
-- Feature: harmonization of examinationDate/Comment handling, cross-imports
-- Feature: stow-rs import: better handle existing instances
+## Release Notes v2.18.0, 2026-11-09
+- Feature: **study statistics**, now fully integrated into Shanoir web - #3759
+- Feature: send import email in case of extra-data upload - #3974
+- Feature: send import email in case of copy-datasets - #3977
+- Feature: harmonization of examinationDate/comment handling, cross-imports - #4011
+- Feature: stow-rs import: better handle existing instances - #4010
 - Feature: blacklist emails, that are not academic - #3656
+- Feature: set up mail supplier black list + related env var - #3656
 - Performance optimization: fix(solr): soft auto-commit instead of per-update hard commits - #3981
-- Bug fix: ShUp: existing subject other study (profile OFSEP)
+- Bug fix: ShUp: fix out of bound exception thrown when no rule is applied to datasetAcquisition - #4015
+- Bug fix: ShUp: existing subject other study (profile OFSEP) - #4014
 
 ## Release Notes v2.17.0, 2026-11-03
 - Feature: full Neurobagel integration - #3902, #3903, #3907, #3941
