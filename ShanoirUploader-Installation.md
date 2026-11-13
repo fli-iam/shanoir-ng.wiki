@@ -141,10 +141,8 @@ il fonctionne sur Windows, MacOS et Linux.
 
 - Une fois l'installation terminée, lancez ShanoirUploader. Vous devriez voir l'écran ShanoirUploader vous demandant de choisir un profil utilisateur.
 
-
 > [!WARNING]
 > Les fichiers .exe and .dmg ne sont pas encore signés par l'INRIA, sur Windows, si Microsoft Defender Smartscreen vous met en garde lors de l'installation vous devez cliquer sur "Informations complémentaires" puis sur "Exécuter quand même".
-
 
 > [!IMPORTANT] 
 > Pour l'étude OFSEP et pour les utilisateurs avec Mac OSX ou Linux, veuillez utiliser la commande:
