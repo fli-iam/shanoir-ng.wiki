@@ -8,9 +8,12 @@
 
 ## Release Notes v2.18.1, 2026-xx-xx
 
+- Bug fix: fix study_user.expiration_date update in micro services users and import when updating a study - #4038
+
+
 **db-changes to apply**:
--docker-compose/database-migrations/db-changes/import/0005_fix_study_user_expiration_date.sql
--docker-compose/database-migrations/db-changes/users/0008_fix_study_user_expiration_date.sql
+- docker-compose/database-migrations/db-changes/import/0005_fix_study_user_expiration_date.sql
+- docker-compose/database-migrations/db-changes/users/0008_fix_study_user_expiration_date.sql
 
 
 ## Release Notes v2.18.0, 2026-11-09
