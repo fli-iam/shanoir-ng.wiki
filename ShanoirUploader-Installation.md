@@ -69,13 +69,16 @@ Your PACS admin will have to enter a new AET on using either your IP address OR 
 The name of the local machine is better in case of dynamic IP usage.
 Please do not forget to activate "c-move", that ShanoirUploader can actually download the images from the Pacs.
 
-**Hint:** always set the local IP address as local.dicom.server.host, instead of localhost!
+> [!TIP]
+> Always set the local IP address as local.dicom.server.host, instead of localhost!
 
-**Hint:** if your PACS does not support PatientRoot queries, e.g. like Telemis PACS, please use studyDescription or
+> [!TIP]
+> If your PACS does not support PatientRoot queries, e.g. like Telemis PACS, please use studyDescription or
 studyDate for the query. ShanoirUploader sends a StudyRoot query in case study attributes only are used, PatientRoot
 otherwise.
 
-**Hint:** for GE Healthcare PACS it might happen, that the DICOM server echo does NOT work, even with the correct
+> [!TIP] 
+> For GE Healthcare PACS it might happen, that the DICOM server echo does NOT work, even with the correct
 configuration. In that case please edit the file dicom_server.properties and test with querying the pacs directly.
 
 ## Old versions of ShanoirUploader (from v6.0.3 to v9.0.0)
