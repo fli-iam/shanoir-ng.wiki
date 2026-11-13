@@ -1,8 +1,8 @@
 **[English and French version below]**
 
 # Installation Guide
-This page describes the installation of ShanoirUploader,
-starting from version **v6.0.3** (includes v6.0.4, v7.0.0, v7.0.1, v8.0.0, v9.0.0 and later versions 2.6+).
+This page describes the installation of ShanoirUploader (shup),
+starting from version **[v2.6.5](https://github.com/fli-iam/shanoir-ng/releases/tag/SHUP_v2.6.5)** (previous versions from v6.0.3 to v9.0.0 are mentioned at the bottom of the page).
 
 ## Introduction
 ShanoirUploader is written in Java. Following the slogan of Java, write once run everywhere,
@@ -10,71 +10,31 @@ it runs on Windows, MacOS and Linux.
 
 ## Requirements
 * You may require Administrator rights on your machine to do the installation.
-* If you use executables files (.exe, .dmg, or .deb) you do not have to install Java as it is already contained by the executable package.
-
-**Otherwise**
-* ShanoirUploader 9.0.0 or later v2.6.+ requires **Java 21** installed.
-* ShanoirUploader 8.0.0 requires **Java 17** installed.
-* ShanoirUploader 7.0.1 requires Java 8 or 11 (depending on date).
-* ShanoirUploader 6.0.0 requires Java 8.
-* Until today the choice of the Java Runtime
-Environment (JRE) from OpenJDK is recommended as it supports our SSL certificates provider. See here an example how to
-install: [OpenJDK Installation](https://openjdk.org/install/).
-* **ATTENTION**: for the **[OFSEP project](https://ofsep.org)**, using version **"shanoir-uploader-v7.0.1_2021_04_13"** of ShanoirUploader PLEASE INSTALL **Java 8**!!!
-Java 21 is required for the latest version on GitHub. The OFSEP version will not work with Java 11; and require extra
-configuration with Java 9 or Java 10 ("--add-modules java.xml.bind"). This is related to the evolution of Java:
-JAXB libraries, used by ShUp, have been deactivated by default in Java 9 and Java 10 and entirely removed in Java 11+.
-* Please set your **JAVA_HOME** (System Preferences - Env variables) to the folder of the Java installation.
-* Please verify, e.g. with _**java -version**_, that you are using a supported version.
-
-## Installation Package (replace x.x.x with your version)
-ShanoirUploader is shared in the file: **shanoir-uploader-x.x.x.zip**. The zip file contains 3 files:
-* shanoir-uploader-x.x.x-jar-with-dependencies.jar
-* start-shup-**linux-mac**-java.sh
-* start-shup-**windows**-java.bat
-![](https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install_1.png)
+* Executables files (.exe, .dmg, or .deb) already contain Java environment in their packaging, no need to install Java.
 
 ## Installation Procedure
-The installation procedure is very easy and does normally not require administration rights.
+- Download the ShanoirUploader-x.x.x packaging file corresponding to your system (.exe for Windows, .deb for Linux/Debian and .dmg for Mac OS) from the [release page](https://github.com/fli-iam/shanoir-ng/releases).
 
-### Using the executables files
-Download one of the ShanoirUploader-x.x.x file corresponding to your system (.exe for Windows, .deb for Linux/Debian and .dmg for Mac OS) from the [release page](https://github.com/fli-iam/shanoir-ng/releases).
-
-Run the executable file and follow the instructions.
+- Run the executable file and follow the instructions.
 
 **ATTENTION**: The .exe and .dmg executables are not yet signed by INRIA, on Windows systems, if Microsoft Defender Smartscreen shows a warning pop-up you may need to click on "More info" and then "Run anyway".
 
-### Using the .zip archive
-Just copy the folder with the 3 files to any place on your machine, as examples:
-- Windows: _**C:∖Users∖your_user∖**_
-- MacOS: _**/Applications**_
+- When the installation is finished, open ShanoirUploader, you should see the startup screen asking you to choose a profile. 
 
-Depending on your operating system you can now run ShanoirUploader using either:
-- Windows: start-shup-**windows**-java.bat (double-click on .bat)
-- MacOS/Linux: start-shup-**linux-mac**-java.sh
-
-**ATTENTION: on Windows!!** do not click on JAR shanoir-uploader-6.0.3-jar-with-dependencies.jar, but on .BAT
-
-**Special**: for the OFSEP study and for users with Mac OSX or Linux, please use the command:
-
-/{user.home}/.su_v6.0.x/pseudonymus/MacOSX/**chmod 755 PseudonymusShanoir**
-
-Now you should see the StartupDialog of ShanoirUploader. The installation is finished, now the
-configuration starts.
+Now the configuration starts.
 
 # Configuration
 All configurations for ShUp can be done using the graphical user interface.
 
 ## Proxy
 While starting ShUp tries to reach an outside URL, e.g. https://shanoir-ofsep.irisa.fr to access to
-Shanoir server. If this access fails (error found) the proxy configuration window appears:
-
-<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-2-EN.png" width="320">
+Shanoir Ofsep server. If this access fails (error found) the proxy configuration window appears:
+<img width="413" height="434" alt="Capture d’écran 2026-11-13 à 15 31 33" src="https://github.com/user-attachments/assets/be12edb5-fb6a-4052-8f18-12267cb797d2" />
 
 Please enter your proxy properties and click on save.
 
 ## Profile Selection
-<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-3-EN.png" width="320">
+<img width="400" height="364" alt="Capture d’écran 2026-11-13 à 15 30 00" src="https://github.com/user-attachments/assets/81d9c984-3cf6-42cb-98c4-2787cf3926e1" />
 
 Profile OFSEP: https://shanoir-ofsep.irisa.fr
 Profile Neurinfo: https://shanoir.irisa.fr
@@ -105,6 +65,40 @@ otherwise.
 
 **Hint:** for GE Healthcare PACS it might happen, that the DICOM server echo does NOT work, even with the correct
 configuration. In that case please edit the file dicom_server.properties and test with querying the pacs directly.
+
+## Old versions of ShanoirUploader (from v6.0.3 to v9.0.0)
+* ShanoirUploader 9.0.0 or later v2.6.+ requires **Java 21** installed.
+* ShanoirUploader 8.0.0 requires **Java 17** installed.
+* ShanoirUploader 7.0.1 requires Java 8 or 11 (depending on date).
+* ShanoirUploader 6.0.0 requires Java 8.
+* Until today the choice of the Java Runtime
+Environment (JRE) from OpenJDK is recommended as it supports our SSL certificates provider. See here an example how to
+install: [OpenJDK Installation](https://openjdk.org/install/).
+* **ATTENTION**: for the **[OFSEP project](https://ofsep.org)**, using version **"shanoir-uploader-v7.0.1_2021_04_13"** of ShanoirUploader PLEASE INSTALL **Java 8**!!!
+Java 21 is required for the latest version on GitHub. The OFSEP version will not work with Java 11; and require extra
+configuration with Java 9 or Java 10 ("--add-modules java.xml.bind"). This is related to the evolution of Java:
+JAXB libraries, used by ShUp, have been deactivated by default in Java 9 and Java 10 and entirely removed in Java 11+.
+* Please set your **JAVA_HOME** (System Preferences - Env variables) to the folder of the Java installation.
+* Please verify, e.g. with _**java -version**_, that you are using a supported version.
+
+### Installation Package (replace x.x.x with your version)
+ShanoirUploader is shared in the archive : **shanoir-uploader-x.x.x.zip**. The zip file contains 3 files:
+* shanoir-uploader-x.x.x-jar-with-dependencies.jar
+* start-shup-**linux-mac**-java.sh
+* start-shup-**windows**-java.bat
+![](https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install_1.png)
+
+Just copy the folder with the 3 files to any place on your machine, as examples:
+- Windows: _**C:∖Users∖your_user∖**_
+- MacOS: _**/Applications**_
+
+Depending on your operating system you can now run ShanoirUploader using either:
+- Windows: start-shup-**windows**-java.bat (double-click on .bat)
+- MacOS/Linux: start-shup-**linux-mac**-java.sh
+
+**ATTENTION: on Windows!!** do not click on JAR shanoir-uploader-6.0.3-jar-with-dependencies.jar, but on .BAT
+
+------------------------------------------------------------------------------------------------------------------------------------------
 
 # Guide d'installation
 Cette page décrit l'installation de ShanoirUploader, à partir de la version **v6.0.3**  (v6.0.4, v7.0.0, v7.0.1, v8.0.0, v9.0.0 et les versions les plus récentes 2.6+ incluses).
