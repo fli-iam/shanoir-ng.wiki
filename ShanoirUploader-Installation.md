@@ -13,7 +13,7 @@ it runs on Windows, MacOS and Linux.
 * Executables files (.exe, .dmg, or .deb) already contain Java environment in their packaging, no need to install Java.
 
 ## Installation Procedure
-<img width="1234" height="284" alt="Capture d’écran 2026-11-13 à 16 18 28" src="https://github.com/user-attachments/assets/280c6a12-1c4b-478c-a9f5-5102d9b6a87b" />
+<img width="939" height="332" alt="Capture d’écran 2026-11-13 à 16 20 18" src="https://github.com/user-attachments/assets/53b8588a-251c-42ad-b945-ccabca3190c0" />
 
 - Download the ShanoirUploader-x.x.x packaging file corresponding to your system (.exe for Windows, .deb for Linux/Debian and .dmg for Mac OS) from the [release page](https://github.com/fli-iam/shanoir-ng/releases).
 
@@ -130,7 +130,7 @@ il fonctionne sur Windows, MacOS et Linux.
 * Les fichiers exécutables (.exe, .dmg, or .deb) contiennent un environnement Java, vous n'avez pas besoin d'installer Java.
 
 ## Procédure d'installation
-<img width="1234" height="284" alt="Capture d’écran 2026-11-13 à 16 18 28" src="https://github.com/user-attachments/assets/9e5cf235-4346-42dc-adac-532e1f21b21a" />
+<img width="939" height="332" alt="Capture d’écran 2026-11-13 à 16 20 18" src="https://github.com/user-attachments/assets/834d9a65-8071-42e8-85ce-47cfeaa1a820" />
 
 - Téléchargez un des fichiers ShanoirUploader-x.x.x correspondant à votre système d'exploitation (.exe pour Windows, .deb pour Linux/Debian et .dmg pour Mac OS) depuis la [page des releases](https://github.com/fli-iam/shanoir-ng/releases).
 
