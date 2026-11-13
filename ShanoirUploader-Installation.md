@@ -17,7 +17,11 @@ it runs on Windows, MacOS and Linux.
 
 - Run the executable file and follow the instructions.
 
+- When the installation is finished, open ShanoirUploader, you should see the startup screen asking you to choose a profile. 
+
+
 **ATTENTION**: The .exe and .dmg executables are not yet signed by INRIA, on Windows systems, if Microsoft Defender Smartscreen shows a warning pop-up you may need to click on "More info" and then "Run anyway".
+
 
 **SPECIAL**: for the **OFSEP studies** and for users with Mac OSX or Linux, please use the following command:
 
@@ -25,7 +29,6 @@ it runs on Windows, MacOS and Linux.
 
 This allows PseudonymusShanoir program to be executed by ShanoirUploader.
 
-- When the installation is finished, open ShanoirUploader, you should see the startup screen asking you to choose a profile. 
 
 **Now the configuration starts.**
 
@@ -44,8 +47,8 @@ Please enter your proxy properties and click on save.
 ## Profile Selection
 <img width="400" height="364" alt="Capture d’écran 2026-11-13 à 15 30 00" src="https://github.com/user-attachments/assets/81d9c984-3cf6-42cb-98c4-2787cf3926e1" />
 
-Profile OFSEP: https://shanoir-ofsep.irisa.fr
-Profile Neurinfo: https://shanoir.irisa.fr
+- Profile OFSEP: https://shanoir-ofsep.irisa.fr
+- Profile Neurinfo: https://shanoir.irisa.fr
 
 We can configure a default profile to use every time by adding e.g. "profile=Neurinfo" to _basic.properties_.
 
