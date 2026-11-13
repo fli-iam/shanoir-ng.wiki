@@ -53,7 +53,7 @@ Please enter your proxy properties and click on save.
 We can configure a default profile to use every time by adding e.g. "profile=Neurinfo" to _basic.properties_.
 
 ## Shanoir Server
-<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-4-EN.png" width="320">
+<img width="400" height="545" alt="Capture d’écran 2026-11-13 à 15 46 24" src="https://github.com/user-attachments/assets/5ffb6c81-4b8b-495b-b666-74a5bba0de59" />
 
 Please enter the login and password of your Shanoir server account depending on the profile selected.
 Now ShUp is up and running and you will see the full window.
