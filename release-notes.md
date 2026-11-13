@@ -6,6 +6,13 @@
 
 **!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
 
+## Release Notes v2.18.1, 2026-xx-xx
+
+**db-changes to apply**:
+-docker-compose/database-migrations/db-changes/import/0005_fix_study_user_expiration_date.sql
+-docker-compose/database-migrations/db-changes/users/0008_fix_study_user_expiration_date.sql
+
+
 ## Release Notes v2.18.0, 2026-11-09
 - Feature: **study statistics**, now fully integrated into Shanoir web - #3759
 - Feature: send import email in case of extra-data upload - #3974
