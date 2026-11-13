@@ -116,7 +116,8 @@ Depending on your operating system you can now run ShanoirUploader using either:
 - Windows: start-shup-**windows**-java.bat (double-click on .bat)
 - MacOS/Linux: start-shup-**linux-mac**-java.sh
 
-**ATTENTION: on Windows!!** do not click on JAR shanoir-uploader-6.0.3-jar-with-dependencies.jar, but on .BAT
+> [!WARNING]
+> On Windows!!** do not click on JAR shanoir-uploader-6.0.3-jar-with-dependencies.jar, but on .BAT
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -141,14 +142,14 @@ il fonctionne sur Windows, MacOS et Linux.
 - Une fois l'installation terminée, lancez ShanoirUploader. Vous devriez voir l'écran ShanoirUploader vous demandant de choisir un profil utilisateur.
 
 
-**ATTENTION**: Les fichiers .exe and .dmg ne sont pas encore signés par l'INRIA, sur Windows, si Microsoft Defender Smartscreen vous met en garde lors de l'installation vous devez cliquer sur "Informations complémentaires" puis sur "Exécuter quand même".
+> [!WARNING]
+> Les fichiers .exe and .dmg ne sont pas encore signés par l'INRIA, sur Windows, si Microsoft Defender Smartscreen vous met en garde lors de l'installation vous devez cliquer sur "Informations complémentaires" puis sur "Exécuter quand même".
 
 
-**SPECIAL**: pour l'étude OFSEP et pour les utilisateurs avec Mac OSX ou Linux, veuillez utiliser la commande:
-
-`chmod 755 ~/.su_v{x.x.x}/pseudonymus/MacOSX/PseudonymusShanoir`
-
-Cela permet au programme PseudonymusShanoir d'être exécuté par ShanoirUploader.
+> [!IMPORTANT] 
+> Pour l'étude OFSEP et pour les utilisateurs avec Mac OSX ou Linux, veuillez utiliser la commande:
+> `chmod 755 ~/.su_v{x.x.x}/pseudonymus/MacOSX/PseudonymusShanoir`
+> Cela permet au programme PseudonymusShanoir d'être exécuté par ShanoirUploader.
 
 **Maintenant la configuration démarre.**
 
@@ -187,13 +188,15 @@ Votre administrateur PACS devra entrer un nouvel AET en utilisant soit votre adr
 Le nom de la machine locale est meilleur en cas d'utilisation IP dynamique.
 N'oubliez pas d'activer "c-move" pour que ShanoirUploader puisse réellement télécharger les images depuis les Pacs.
 
-**Astuce:** définissez toujours l'adresse IP locale comme local.dicom.server.host, au lieu de localhost!
+> [!TIP]
+> Définissez toujours l'adresse IP locale comme local.dicom.server.host, au lieu de localhost!
 
-**Astuce:** si votre PACS ne prend pas en charge les requêtes PatientRoot, par ex. comme Telemis PACS, veuillez utiliser studyDescription ou
-studyDate pour la requête. ShanoirUploader envoie une requête StudyRoot dans le cas où seuls les attributs d'étude sont utilisés, PatientRoot
-autrement.
+> [!TIP]
+> Si votre PACS ne prend pas en charge les requêtes PatientRoot, par ex. comme Telemis PACS, veuillez utiliser studyDescription ou
+studyDate pour la requête. ShanoirUploader envoie une requête StudyRoot dans le cas où seuls les attributs d'étude sont utilisés, PatientRoot autrement.
 
-**Astuce :** pour GE Healthcare PACS, il peut arriver que l'écho du serveur DICOM ne fonctionne PAS, même avec le bon
+> [!TIP]
+> Pour GE Healthcare PACS, il peut arriver que l'écho du serveur DICOM ne fonctionne PAS, même avec le bon
 configuration. Dans ce cas, veuillez éditer le fichier dicom_server.properties et tester en interrogeant directement les pacs.
 
 ## Anciennes versions de ShanoirUploader (de la v2.6.5 à la v9.0.0)
@@ -228,4 +231,5 @@ En fonction de votre système d'exploitation, vous pouvez désormais exécuter S
 - Windows: start-shup-**windows**-java.bat (double-clique sur Windows)
 - MacOS/Linux: start-shup-**linux-mac**-java.sh
 
-**ATTENTION : sous Windows !!** ne cliquez pas sur JAR shanoir-uploader-6.0.3-jar-with-dependencies.jar, mais sur .BAT
+> [!WARNING]
+> Sous Windows !!** ne cliquez pas sur JAR shanoir-uploader-6.0.3-jar-with-dependencies.jar, mais sur .BAT
