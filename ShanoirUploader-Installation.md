@@ -22,14 +22,13 @@ it runs on Windows, MacOS and Linux.
 - When the installation is finished, open ShanoirUploader, you should see the startup screen asking you to choose a profile. 
 
 
-**ATTENTION**: The .exe and .dmg executables are not yet signed by INRIA, on Windows systems, if Microsoft Defender Smartscreen shows a warning pop-up you may need to click on "More info" and then "Run anyway".
+> [!WARNING]
+> The .exe and .dmg executables are not yet signed by INRIA, on Windows systems, if Microsoft Defender Smartscreen shows a warning pop-up you may need to click on "More info" and then "Run anyway".
 
-
-**SPECIAL**: for the **OFSEP studies** and for users with Mac OSX or Linux, please use the following command:
-
-`chmod 755 ~/.su_v{x.x.x}/pseudonymus/MacOSX/PseudonymusShanoir`
-
-This allows PseudonymusShanoir program to be executed by ShanoirUploader.
+> [!IMPORTANT]
+> for the **OFSEP studies** and for users with Mac OSX or Linux, please use the following command:
+> `chmod 755 ~/.su_v{x.x.x}/pseudonymus/MacOSX/PseudonymusShanoir`
+> This allows PseudonymusShanoir program to be executed by ShanoirUploader.
 
 
 **Now the configuration starts.**
