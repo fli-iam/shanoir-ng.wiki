@@ -170,7 +170,7 @@ Veuillez entrer vos propriétés de proxy et cliquez sur enregistrer.
 
 Cliquez sur "Sauvegarder le profil" afin de choisir un profil par défaut et passer cette étape au prochain lancement.
 
-## Server Shanoir
+## Serveur Shanoir
 <img width="400" height="545" alt="Capture d’écran 2026-11-13 à 15 46 24" src="https://github.com/user-attachments/assets/5ffb6c81-4b8b-495b-b666-74a5bba0de59" />
 
 Veuillez saisir l'identifiant et le mot de passe de votre compte serveur Shanoir en fonction du profil sélectionné.
