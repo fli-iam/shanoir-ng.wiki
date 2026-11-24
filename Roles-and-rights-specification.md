@@ -70,25 +70,23 @@ We assume that an ADMIN has every right
 |                  |                   |                                          |                                            |
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL                                |
 |     DATASET      | Download          | CAN_DOWNLOAD                             | CAN_DOWNLOAD                               |
+|                  | Edit / Delete     | ✗                                        | CAN_ADMINISTRATE                           |
 |                  | Delete all NIfTIs | ✗                                        | ✗                                          |
 |                  |                   |                                          |                                            |
 |   DATASET ACQ    | Create (ds acq)   | CAN_IMPORT                               | CAN_IMPORT                                 |
-|                  | Execute a pipeline| ✗                                        | CAN_ADMINISTRATE                           | 
-|                  | Edit / Delete     | ✗                                        | CAN_ADMINISTRATE                           | 
+|                  | Edit fields (1)   | ✗                                        | CAN_ADMINISTRATE                           |
+|                  | Extra data (1)    | CAN_IMPORT                               | CAN_IMPORT                                 |
+|                  | Delete            | ✗                                        | CAN_ADMINISTRATE                           |
 |                  |                   |                                          |                                            |
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL or only names                  |
-|     SUBJECT      | Create            | CAN_IMPORT                               | CAN_IMPORT                                 |
-|                  | Edit              | ✗                                        | ✗                                          |
+|     SUBJECT      | Create            | CAN_IMPORT                               | CAN_IMPORT            |
+|                  | Edit              | CAN_IMPORT                               | CAN_ADMINISTRATE           |
 |                  | Delete            | ✗                                        | CAN_ADMINISTRATE                           |
 |                  |                   |                                          |                                            |
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL or only names                  |
 |   EXAMINATION    | Create            | CAN_IMPORT                               | CAN_IMPORT                                 |
-|                  | Edit              | CAN_IMPORT                               | CAN_IMPORT                                 |
-|                  | Delete            | ✗                                        | CAN_ADMINISTRATE                           |
-|                  |                   |                                          |                                            |
-|                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL                                |
-|  SUBJECT-STUDY   | Create            | CAN_IMPORT                               | CAN_IMPORT \|\| CAN_ADMINISTRATE           |
-|                  | Edit              | CAN_IMPORT                               | CAN_IMPORT \|\| CAN_ADMINISTRATE           |
+|                  | Edit fields (1)   | CAN_IMPORT                                        | CAN_ADMINISTRATE                           |
+|                  | Extra data (1)    | CAN_IMPORT                               | CAN_IMPORT                                 |
 |                  | Delete            | ✗                                        | CAN_ADMINISTRATE                           |
 |                  |                   |                                          |                                            |
 |                  | View details      | ✔                                        | ✔                                          |
