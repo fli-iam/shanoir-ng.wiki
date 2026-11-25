@@ -17,7 +17,6 @@
 - Bug fix: fix OHIF viewer URL - #4033
 - Bug fix: fix type check for executions to pick correct compression according to pipeline - #4032 
 - Bug fix: fix examination with extra files deletion when stored on S3 - #4029
-- Bug fix: fix study_user.expiration_date update in micro services users and import when updating a study - #4038
 - Bug fix: fix misalignements between specifications and existing code - #3993
 - Bug fix: fix study import list by removing some studies in which users could not import - #4000
 
