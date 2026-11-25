@@ -3,7 +3,7 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.18.1, 2026-11-24
+## Release Notes v2.19.0, 2026-11-24
 
 - Feature: clear 422 when DICOM ZIP contains no patient- #4051
 - Feature: Solr indexation trims values - #4022 #4023
