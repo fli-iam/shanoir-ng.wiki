@@ -10,7 +10,6 @@
 - Feature: allowing any dicom modality type at import, not only specific ones anymore - #4009
 - Feature: allowing an external import sender to send import request in parallel - #4008
 - Feature: users checking imports now receive mail when a dataset is copied - #3977
-- Feature: better study data alignement/parity when STOW-RS import - #3950
 - Optimization: better exception management/clarity for HTTP endpoints - #3991
 - Bug fix: fix empty pseudonymus hashs when copying datasets - #4039
 - Bug fix: fix user expiration_dates correctly set - #4038
@@ -19,9 +18,10 @@
 - Bug fix: fix examination with extra files deletion when stored on S3 - #4029
 - Bug fix: fix misalignements between specifications and existing code - #3993
 - Bug fix: fix study import list by removing some studies in which users could not import - #4000
+- Bug fix: better study data alignement/parity when STOW-RS import - #3950
 
 
-## Release Notes v2.18.1, 2026-xx-xx
+## Release Notes v2.18.1, 2026-11-16
 - Bug fix: fix study_user.expiration_date update in micro services users and import when updating a study - #4038
 
 **db-changes to apply**:
