@@ -3,10 +3,7 @@
 # Release notes
 (put latest release always on top of the page)
 
-
-**!!! DO NOT FORGET TO ADD DB-CHANGES!!!**
-
-## Release Notes v2.18.1, 2026-xx-xx
+## Release Notes v2.18.1, 2026-11-24
 
 - Feature: clear 422 when DICOM ZIP contains no patient- #4051
 - Feature: Solr indexation trims values - #4022 #4023
@@ -23,6 +20,10 @@
 - Bug fix: fix study_user.expiration_date update in micro services users and import when updating a study - #4038
 - Bug fix: fix misalignements between specifications and existing code - #3993
 - Bug fix: fix study import list by removing some studies in which users could not import - #4000
+
+
+## Release Notes v2.18.1, 2026-xx-xx
+- Bug fix: fix study_user.expiration_date update in micro services users and import when updating a study - #4038
 
 **db-changes to apply**:
 - docker-compose/database-migrations/db-changes/import/0005_fix_study_user_expiration_date.sql
