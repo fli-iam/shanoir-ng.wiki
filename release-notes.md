@@ -3,6 +3,12 @@
 # Release notes
 (put latest release always on top of the page)
 
+## Release Notes v2.20.0, 2026-12-XX
+
+- Optimization: datasets microservice upgraded to Spring Boot 4 and Java 25 - #4049
+- Optimization: ShanoirUploader logs exceptions with context instead of printing stack traces - #4055
+- Bug fix: fix ShanoirUploader mass import, broken since v2.14.1 (null pointer on selectedSeries, import job not readable by the import microservice) - #4043
+
 ## Release Notes v2.19.0, 2026-11-24
 
 - Feature: clear 422 when DICOM ZIP contains no patient- #4051
