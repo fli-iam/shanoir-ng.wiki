@@ -3,7 +3,15 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.20.0, 2026-12-XX
+## Release Notes v2.20.0, 2026-12-09
+
+- Hotfix: Fixed study membership changes (new members, rights and removals) not reaching the datasets service ([#4085](https://github.com/fli-iam/shanoir-ng/pull/4085))
+
+**db-changes to apply**:
+- docker-compose/database-migrations/db-changes/datasets/0088_study_users_update.sql
+
+
+## Release Notes v2.20.0, 2026-12-02
 
 - Optimization: datasets microservice upgraded to Spring Boot 4 and Java 25 - #4049
 - Optimization: ShanoirUploader logs exceptions with context instead of printing stack traces - #4055
