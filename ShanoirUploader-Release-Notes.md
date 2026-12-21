@@ -1,6 +1,5 @@
 # v2.6.5 - 2025-05-19
-[!WARNING]
-Starting from version 2.6.5 ShanoirUploader's version is synchronized with Shanoir-NG releases.
+**Starting from version 2.6.5 ShanoirUploader's version is synchronized with Shanoir-NG releases.**
 
 - Fixes a bug where compatible Study and Study Card are not selected by default
 - Improve the display of DICOM series in ShanoirUploader's DICOM tree
