@@ -1,3 +1,12 @@
+# v2.6.5 - 2025-05-19
+[!WARNING]
+Starting from version 2.6.5 ShanoirUploader's version is synchronized with Shanoir-NG releases.
+
+- Fixes a bug where compatible Study and Study Card are not selected by default
+- Improve the display of DICOM series in ShanoirUploader's DICOM tree
+- Fixes a bug in Mass Import since XML files are not used anymore
+- Pseudonymization update for respecting international standards
+
 # v9.0.0 - 2025-03-17
 (shanoir-uploader-9.0.0-2025-03-17T15:45:21Z_ofsep.zip) compiled with Java 17
 - Fix for special chars (like square character): always trust DICOM files over DICOM Q/R answer
